@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://enjoy-sonsa.github.io/sitemap.xml
