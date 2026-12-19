@@ -1,0 +1,27 @@
+name: Validate Jekyll site (test branch)
+
+on:
+  push:
+    branches:
+      - cms-admin-test
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 내려받기
+        uses: actions/checkout@v4
+      - name: Jekyll 사이트 빌드
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: .
+          destination: ./_site
+      - name: 빌드 결과 업로드 (배포하지 않음)
+        uses: actions/upload-artifact@v4
+        with:
+          name: jekyll-test-site
+          path: ./_site
