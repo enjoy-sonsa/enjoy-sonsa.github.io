@@ -16,15 +16,15 @@
 
 ## Cloudflare Worker 인증 설정
 Worker 소스는 `cloudflare-worker/worker.js`입니다.
-Cloudflare 대시보드의 해당 Worker 코드 편집기에 이 파일 내용을 반영한 뒤 다음 두 값을 **일반 텍스트 변수가 아닌 Secret(비밀)** 로 등록해야 합니다.
-- `GITHUB_OAUTH_ID`
-- `GITHUB_OAUTH_SECRET`
+Cloudflare 대시보드의 해당 Worker 코드 편집기에 이 파일 내용을 반영한 뒤 다음 환경변수 이름이 Worker 코드와 일치해야 합니다.
+- `GITHUB_CLIENT_ID`: 일반 변수로 등록
+- `GITHUB_CLIENT_SECRET`: Secret(비밀)로 등록
 
 비밀값은 GitHub 저장소나 공개 설정 파일에 절대 기록하지 않습니다.
 
 GitHub OAuth 앱 설정:
 - Homepage URL: `https://enjoysonsa-cms-auth.skyleap-45b.workers.dev`
-- Authorization callback URL: `https://enjoysonsa-cms-auth.skyleap-45b.workers.dev/callback?provider=github`
+- Authorization callback URL: `https://enjoysonsa-cms-auth.skyleap-45b.workers.dev/callback`
 
 ## 주의
 - 현재 테스트 브랜치의 설정입니다. 이 브랜치만으로 운영 홈페이지의 관리자 화면이 활성화되지는 않습니다.
