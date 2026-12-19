@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }} | 즐기는 손해사정사 이동윤</title>
+  <meta name="description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta name="theme-color" content="#101d32">
+  <style>
+    :root{--navy:#101d32;--gold:#c9a66b;--ink:#202b3a;--muted:#637083;--paper:#f6f7f9;--line:#e3e7ed}
+    *{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.85}
+    a{color:inherit}.wrap{width:min(900px,calc(100% - 40px));margin:auto}.top{background:var(--navy);color:#fff}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;text-decoration:none}.brand span{color:var(--gold)}
+    .hero{background:linear-gradient(115deg,#101d32,#243c5d);color:#fff;padding:58px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.13em}.hero h1{font-size:clamp(29px,5vw,44px);line-height:1.35;letter-spacing:-.04em;margin:12px 0}.meta{font-size:13px;color:#c5cfdd;margin-top:18px}
+    main{padding:42px 0 70px}.article{font-size:16px}.article h2{font-size:25px;line-height:1.4;margin:42px 0 12px}.article h3{font-size:19px;margin:28px 0 8px}.article img{max-width:100%;height:auto}.article blockquote{margin:22px 0;padding:14px 20px;border-left:4px solid var(--gold);background:#faf8f3}.article table{width:100%;border-collapse:collapse}.article th,.article td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.article th{background:var(--paper)}
+    .notice{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:45px}.footer{background:#0b1525;color:#aeb8c7;padding:22px 0;font-size:12px}
+    @media(max-width:640px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.hero{padding:42px 0}main{padding-top:30px}}
+  </style>
+</head>
+<body>
+<header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="/#cases">홈페이지로 돌아가기</a></div></header>
+<section class="hero"><div class="wrap"><div class="eyebrow">{{ page.category | default: "손해사정 실무 노트" | escape }}</div><h1>{{ page.title | escape }}</h1><div class="meta">즐기는 손해사정사 이동윤 · {{ page.date | date: "%Y년 %-m월 %-d일" }}</div></div></section>
+<main class="wrap">
+  <article class="article">{{ content }}</article>
+  <p class="notice">이 글은 일반적인 정보 제공을 위한 자료입니다. 개별 사고의 책임과 보험금 지급 여부는 구체적인 사실관계, 증빙자료 및 보험약관에 따라 달라질 수 있습니다.</p>
+</main>
+<footer class="footer"><div class="wrap">© 즐기는 손해사정사 이동윤 · <a href="/">홈페이지</a></div></footer>
+</body>
+</html>
