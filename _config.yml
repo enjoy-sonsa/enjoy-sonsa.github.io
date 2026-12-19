@@ -1,0 +1,25 @@
+title: "즐기는 손해사정사 이동윤"
+description: "20년 이상 실무 경력의 손해사정사 이동윤이 정리하는 배상책임보험과 실제 보상 사례"
+url: "https://enjoysonsa.com"
+baseurl: ""
+lang: "ko-KR"
+timezone: "Asia/Seoul"
+markdown: kramdown
+permalink: /articles/:year/:month/:day/:title/
+plugins: []
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - .github
+  - admin/README.md
+defaults:
+  - scope:
+      path: ""
+      type: "posts"
+    values:
+      layout: "post"
+      author: "즐기는 손해사정사 이동윤"
+      lang: "ko-KR"
