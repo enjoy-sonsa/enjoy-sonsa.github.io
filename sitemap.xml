@@ -5,4 +5,9 @@
   <url><loc>https://enjoysonsa.com/facility-liability.html</loc></url>
   <url><loc>https://enjoysonsa.com/public-facility-liability.html</loc></url>
   <url><loc>https://enjoysonsa.com/workers-compensation-liability.html</loc></url>
+  <url>
+    <loc>https://enjoysonsa.com/articles/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
