@@ -1,0 +1,44 @@
+---
+layout: null
+title: "보상 사례와 손해사정 실무 노트"
+description: "배상책임보험과 사고 보상 사례를 손해사정 실무 관점에서 정리합니다."
+permalink: /articles/
+---
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title }} | 즐기는 손해사정사 이동윤</title>
+  <meta name="description" content="{{ page.description }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <style>
+    :root{--navy:#101d32;--gold:#c9a66b;--ink:#202b3a;--muted:#637083;--paper:#f6f7f9;--line:#e3e7ed}
+    *{box-sizing:border-box}body{margin:0;color:var(--ink);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Noto Sans KR","Malgun Gothic",sans-serif;line-height:1.75}
+    a{color:inherit}.wrap{width:min(1000px,calc(100% - 40px));margin:auto}.top,.footer{background:var(--navy);color:#fff}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;text-decoration:none}.brand span{color:var(--gold)}
+    .hero{background:linear-gradient(115deg,#101d32,#243c5d);color:white;padding:54px 0}.hero h1{font-size:clamp(30px,5vw,44px);margin:0 0 8px}.hero p{color:#d6deea;margin:0}
+    main{padding:38px 0 70px}.post{padding:22px 0;border-bottom:1px solid var(--line)}.post time,.category{font-size:12px;color:#8c6a35;font-weight:700}.post h2{font-size:21px;line-height:1.4;margin:6px 0}.post h2 a{text-decoration:none}.post h2 a:hover{color:#9b7840}.post p{color:var(--muted);margin:5px 0}.empty{background:var(--paper);padding:24px;border-radius:8px;color:var(--muted)}
+    .footer{padding:22px 0;font-size:12px;background:#0b1525;color:#aeb8c7}
+  </style>
+</head>
+<body>
+<header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="/">홈페이지</a></div></header>
+<section class="hero"><div class="wrap"><h1>보상 사례와 손해사정 실무 노트</h1><p>사고의 원인과 책임, 보험 담보, 손해액 및 후유장해 쟁점을 사례 중심으로 정리합니다.</p></div></section>
+<main class="wrap">
+{% assign published_posts = site.posts | sort: "date" | reverse %}
+{% if published_posts.size > 0 %}
+  {% for post in published_posts %}
+  <article class="post">
+    <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y년 %-m월 %-d일" }}</time>
+    {% if post.category %}<span class="category"> · {{ post.category | escape }}</span>{% endif %}
+    <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+    <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p>
+  </article>
+  {% endfor %}
+{% else %}
+  <div class="empty">아직 공개된 글이 없습니다. 새 글은 검토와 승인 절차를 거친 뒤 이곳에 게시됩니다.</div>
+{% endif %}
+</main>
+<footer class="footer"><div class="wrap">© 즐기는 손해사정사 이동윤</div></footer>
+</body>
+</html>
