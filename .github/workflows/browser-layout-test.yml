@@ -1,0 +1,38 @@
+name: Validate responsive layout (test branch)
+
+on:
+  push:
+    branches: [cms-admin-test]
+    paths:
+      - 'index.html'
+      - 'articles/**'
+      - '_layouts/**'
+      - '_includes/**'
+      - '_config.yml'
+      - 'scripts/validate_browser.cjs'
+      - '.github/workflows/browser-layout-test.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - run: bundle install
+      - run: bundle exec jekyll build --destination ./_site
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Playwright install
+        run: |
+          npm install --prefix "$RUNNER_TEMP/site-browser" playwright@1.51.1
+          "$RUNNER_TEMP/site-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Desktop, tablet and mobile smoke checks
+        run: NODE_PATH="$RUNNER_TEMP/site-browser/node_modules" node scripts/validate_browser.cjs _site

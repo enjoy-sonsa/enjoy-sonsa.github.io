@@ -63,7 +63,7 @@
 <main class="wrap">
   <article class="article">
     {{ content }}
-    {% include article-video.html %}
+    {% unless content contains 'youtube-nocookie.com/embed/' %}{% include article-video.html %}{% endunless %}
   </article>
   {% include article-contact.html %}
   <nav class="article-nav" aria-label="게시글 이동"><a href="/articles/">← 보상 사례 전체 보기</a><a href="/">홈페이지</a></nav>

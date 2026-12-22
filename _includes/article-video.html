@@ -15,8 +15,8 @@
     {% assign video_id = youtube_url | remove_first: "https://www.youtube.com/shorts/" | split: "?" | first | split: "#" | first %}
   {% endif %}
   {% if video_id.size == 11 %}
-    <h2>관련 유튜브 영상</h2>
-    <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ video_id | url_encode }}" title="{{ page.title | escape }} 관련 유튜브 영상" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    {% unless include.heading == false %}<h2>관련 유튜브 영상</h2>{% endunless %}
+    <div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ video_id | url_encode }}" title="{{ page.title | escape }} 관련 유튜브 영상 - 즐거운 보상TV" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
     <p class="video-caption"><a href="https://youtu.be/{{ video_id | url_encode }}" target="_blank" rel="noopener noreferrer">유튜브에서 영상 보기</a> · 즐거운 보상TV</p>
   {% endif %}
 {% endif %}

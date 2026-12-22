@@ -97,6 +97,14 @@ for file in article_files:
             fail("Expected exactly one consultation link: " + page_path + " " + contact)
     if any(link.startswith("mailto:") for link in page.links):
         fail("Unexpected email link in article: " + page_path)
+    youtube_frames = [src for src in page.frames if "youtube-nocookie.com/embed/" in src]
+    if len(youtube_frames) != len(set(youtube_frames)):
+        fail("Duplicate YouTube video: " + page_path)
+    if page_path == "/articles/2026/12/22/commercial-sidewalk-fall-liability/":
+        if youtube_frames != ["https://www.youtube-nocookie.com/embed/l68BVLShwJk"]:
+            fail("Existing case YouTube embed missing or duplicated")
+        if len(page.images) != 11:
+            fail("Existing case must include its 11 approved photos")
     for src in page.images:
         path = local_path(src, page_path)
         if path and not file_for(path).is_file():

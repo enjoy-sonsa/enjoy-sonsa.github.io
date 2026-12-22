@@ -4,6 +4,7 @@ date: 2026-12-22T15:00:00+09:00
 description: "상가 건물 앞 사유지 보행로에서 발생한 양측 발목 골절 사고를 통해 시설물 관리 책임, CCTV 영상, 피해자 과실 및 후유장해 손해배상 쟁점을 살펴봅니다."
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/sidewalk-fall/photo-14.jpg
+youtube_url: https://youtu.be/l68BVLShwJk
 tags:
   - 상가 보행로 사고
   - 보행로 침하
@@ -56,18 +57,7 @@ tags:
 
 이번 사례의 사고 경위와 손해배상 쟁점을 설명한 영상입니다. 글과 함께 시청하시면 사고 내용과 보상 검토 과정을 이해하는 데 도움이 됩니다.
 
-<div class="video-embed">
-  <iframe
-    src="https://www.youtube-nocookie.com/embed/l68BVLShwJk"
-    title="상가 앞 보행로 침하 사고 및 손해배상 사례 - 즐거운 보상TV"
-    loading="lazy"
-    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-    referrerpolicy="strict-origin-when-cross-origin"
-    allowfullscreen
-    style="position:absolute;inset:0;width:100%;height:100%;border:0;">
-  </iframe>
-</div>
-<p style="font-size:13px;color:#637083;text-align:center;"><a href="https://youtu.be/l68BVLShwJk" target="_blank" rel="noopener noreferrer">유튜브에서 영상 보기</a> · 즐거운 보상TV</p>
+{% include article-video.html heading=false %}
 
 이 사건에서 CCTV 영상은 양쪽 주장의 근거가 되었습니다. 영상에는 피해자가 휴대전화를 보며 걷는 모습이 담겨 있었고, 보험사는 이를 피해자 부주의의 근거로 들었습니다.
 
