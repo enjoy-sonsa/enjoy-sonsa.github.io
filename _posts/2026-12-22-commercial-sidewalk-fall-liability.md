@@ -37,7 +37,22 @@ tags:
 
 사고와 부상 사이의 인과관계를 검토할 때에는 진단명만 보는 것이 아니라 사고 직후 작성된 초진기록, 영상검사 판독, 치료 과정 및 의료진의 소견을 함께 확인해야 합니다. 특히 사고 전 동일 부위의 질환이나 손상 이력이 있다면 기존 상태와 이번 사고로 새롭게 발생하거나 악화된 부분을 구분하는 작업이 중요합니다.
 
-## 3. CCTV 영상은 사고 장면과 보행 상태를 함께 보여줍니다
+## 3. 관련 유튜브 영상과 CCTV로 사고 상황을 확인합니다
+
+이번 사례의 사고 경위와 손해배상 쟁점을 설명한 영상입니다. 글과 함께 시청하시면 사고 내용과 보상 검토 과정을 이해하는 데 도움이 됩니다.
+
+<div class="video-embed">
+  <iframe
+    src="https://www.youtube-nocookie.com/embed/l68BVLShwJk"
+    title="상가 앞 보행로 침하 사고 및 손해배상 사례 - 즐거운 보상TV"
+    loading="lazy"
+    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+    referrerpolicy="strict-origin-when-cross-origin"
+    allowfullscreen
+    style="position:absolute;inset:0;width:100%;height:100%;border:0;">
+  </iframe>
+</div>
+<p style="font-size:13px;color:#637083;text-align:center;"><a href="https://youtu.be/l68BVLShwJk" target="_blank" rel="noopener noreferrer">유튜브에서 영상 보기</a> · 즐거운 보상TV</p>
 
 이 사건에서 CCTV 영상은 양쪽 주장의 근거가 되었습니다. 영상에는 피해자가 휴대전화를 보며 걷는 모습이 담겨 있었고, 보험사는 이를 피해자 부주의의 근거로 들었습니다.
 
