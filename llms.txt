@@ -1,0 +1,28 @@
+---
+layout: null
+permalink: /llms.txt
+---
+# 즐기는 손해사정사 이동윤
+
+> 20년 이상 실무 경력의 손해사정사 이동윤이 운영하는 한국어 배상책임보험 전문 홈페이지입니다. 실제 사고 사례, 시설물 관리 책임, 보험 담보, 과실, 후유장해 및 손해액 산정에 대한 실무 정보를 제공합니다.
+
+공식 홈페이지는 https://enjoysonsa.com/ 입니다. 작성자는 이동윤 손해사정사입니다. 주요 자격과 경력은 홈페이지의 전문가 소개에서 확인할 수 있습니다. 글은 개별 사고의 검토 사례 또는 일반적인 실무 정보이며, 유사 사고에 대한 책임 인정이나 보험금 지급을 보장하지 않습니다.
+
+## 전문가 및 전문 분야
+- [공식 홈페이지 및 전문가 소개](https://enjoysonsa.com/): 배상책임보험 중심의 전문 분야, 자격 및 상담 안내.
+- [영업배상책임보험](https://enjoysonsa.com/liability-insurance.html): 영업시설 사고와 담보 범위, 보상 검토 사항.
+- [시설소유관리자배상책임](https://enjoysonsa.com/facility-liability.html): 건물·상가 등 시설물의 설치·관리상 하자와 책임.
+- [영조물배상책임](https://enjoysonsa.com/public-facility-liability.html): 도로·공원 등 공공시설 사고와 책임.
+- [산재·근재보험](https://enjoysonsa.com/workers-compensation-liability.html): 업무상 재해, 사용자배상책임 및 초과 손해.
+
+## 보상 사례
+- [전체 보상 사례 및 실무 노트](https://enjoysonsa.com/articles/): 공개 게시글을 제목, 사고 내용, 분야별로 탐색하는 목록.
+- [XML 사이트맵](https://enjoysonsa.com/sitemap.xml): 전체 공개 웹페이지의 정식 URL 목록.
+
+## 최근 공개 사례
+{% for post in site.posts limit:30 %}- [{{ post.title | strip_html | replace: "[", "(" | replace: "]", ")" | normalize_whitespace }}]({{ post.url | absolute_url }}): {{ post.category | default: "손해사정 실무 노트" | normalize_whitespace }}, {{ post.date | date: "%Y-%m-%d" }}.
+{% endfor %}
+## 공식 채널 및 상담
+- [전화·카카오톡 1:1 상담 안내](https://enjoysonsa.com/#contact): 사고 경위와 부상 내용을 바탕으로 상담.
+- [즐거운 보상TV](https://www.youtube.com/@enjoy-sonsa): 영상으로 설명하는 보상 사례와 실무 정보.
+- [네이버 블로그](https://blog.naver.com/enjoy-sonsa): 기존 자료. 홈페이지로 이전된 사례는 홈페이지의 정식 URL이 최신 공개본입니다.
