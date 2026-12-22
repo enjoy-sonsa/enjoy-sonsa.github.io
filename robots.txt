@@ -1,3 +1,16 @@
+# Public site: search discovery and user-requested assistant access are allowed.
+# OAI-SearchBot is for ChatGPT Search. Training crawler permissions are unchanged.
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Googlebot
+User-agent: Bingbot
+User-agent: Yeti
+User-agent: Daum
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Allow: /
+
 User-agent: *
 Allow: /
+
 Sitemap: https://enjoysonsa.com/sitemap.xml
