@@ -1,11 +1,12 @@
 // Browser smoke checks for the locally built site; never contact external services.
 const { chromium } = require("playwright");
 const { createServer } = require("node:http");
-const { readFile, stat } = require("node:fs/promises");
+const { readFile, stat, mkdir } = require("node:fs/promises");
 const { resolve, extname, sep } = require("node:path");
 const assert = require("node:assert/strict");
 
 const root = resolve(process.argv[2] || "_site");
+const previewDir = process.argv[3] ? resolve(process.argv[3]) : null;
 const mime = { ".html":"text/html; charset=utf-8", ".jpg":"image/jpeg", ".png":"image/png", ".webp":"image/webp", ".css":"text/css", ".js":"text/javascript", ".xml":"application/xml" };
 const server = createServer(async (req, res) => {
   try {
@@ -31,19 +32,48 @@ const server = createServer(async (req, res) => {
       };
       await page.goto(origin + "/");
       await fits("Homepage");
+      assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
+      assert.equal(await page.locator('footer a[href="https://blog.naver.com/enjoy-sonsa"]').count(),1);
+      assert.equal(await page.locator('.expertise-card').count(),4);
+      assert(await page.locator('.case-highlight a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').isVisible());
+      assert(await page.locator(".hero-portrait img").evaluate(img=>img.complete && img.naturalWidth>0));
+      const mobileContact = page.locator(".mobile-contact");
+      assert.equal(await mobileContact.isVisible(),width<=760);
+      if (width<=760) assert.equal(await mobileContact.locator("a").count(),2);
+      if (previewDir && [390,1440].includes(width)) {
+        await mkdir(previewDir,{recursive:true});
+        await page.locator('.case-image img').first().scrollIntoViewIfNeeded();
+        await page.locator('.case-image img').first().evaluate(img => img.decode());
+        await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
+        await page.screenshot({path:resolve(previewDir,"homepage-"+width+".png"),fullPage:true,animations:"disabled"});
+        await page.screenshot({path:resolve(previewDir,"first-screen-"+width+".png"),animations:"disabled"});
+      }
+      // Guide pages link to the internal case index with preselected categories.
+      await page.locator('.expertise-card[href="/facility-liability.html"]').click();
+      await page.waitForURL(origin+"/facility-liability.html");
+      assert.equal(await page.locator('a[href*="blog.naver.com"]').count(),0);
+      await page.getByRole("link",{name:"관련 보상 사례 보기"}).click();
+      await page.waitForURL(url=>url.pathname==="/articles/" && url.searchParams.get("category")==="시설소유관리자배상책임");
+      assert.equal(await page.locator("#article-category").inputValue(),"시설소유관리자배상책임");
+      await page.goto(origin+"/");
       assert.equal(await page.locator('#contact a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
       assert.equal(await page.locator('#contact a[href^="mailto:"]').count(),0);
       assert.equal(await page.locator("#contact h2").evaluate(el=>getComputedStyle(el).color),"rgb(255, 255, 255)");
-      await page.getByRole("link",{name:"홈페이지 보상 사례 전체 보기"}).click();
+      await page.getByRole("link",{name:"전체 보상 사례 보기"}).click();
       await page.waitForURL(origin + "/articles/");
       await fits("Article index");
       const input = page.getByRole("searchbox");
       await input.fill("보행로");
       assert(await page.locator("article.post:visible").count() >= 1);
       assert(await page.locator('article.post h2 a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').isVisible());
+      if (previewDir && [390,1440].includes(width)) {
+        await page.screenshot({path:resolve(previewDir,"cases-"+width+".png"),fullPage:true,animations:"disabled"});
+      }
       await input.fill("검색결과없음테스트");
       assert.equal(await page.locator("article.post:visible").count(),0);
       assert(await page.locator("#no-results").isVisible());
+      await page.getByRole("button",{name:"전체 사례 보기"}).click();
+      assert(await page.locator("article.post:visible").count() >= 1);
       await input.fill("");
       await page.locator("#article-category").selectOption("시설소유관리자배상책임");
       assert(await page.locator("article.post:visible").count() >= 1);
@@ -63,7 +93,7 @@ const server = createServer(async (req, res) => {
         const bounds = await item.boundingBox();
         assert(bounds && bounds.height >= 44 && bounds.x >= 0 && bounds.x + bounds.width <= width + 1);
       }
-      console.log("PASS " + width + "px: homepage, filters, article, images, video embeds, contact buttons; no horizontal overflow");
+      console.log("PASS " + width + "px: redesigned homepage, internal guide links, searchable archive, article, images, video embeds, contact buttons; no horizontal overflow");
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }

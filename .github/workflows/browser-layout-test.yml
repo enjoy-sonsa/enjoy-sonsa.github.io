@@ -6,6 +6,10 @@ on:
     paths:
       - 'index.html'
       - 'articles/**'
+      - 'assets/css/**'
+      - '_data/**'
+      - '*-liability.html'
+      - 'liability-insurance.html'
       - '_layouts/**'
       - '_includes/**'
       - '_config.yml'
@@ -35,4 +39,11 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/site-browser" playwright@1.51.1
           "$RUNNER_TEMP/site-browser/node_modules/.bin/playwright" install --with-deps chromium
       - name: Desktop, tablet and mobile smoke checks
-        run: NODE_PATH="$RUNNER_TEMP/site-browser/node_modules" node scripts/validate_browser.cjs _site
+        run: NODE_PATH="$RUNNER_TEMP/site-browser/node_modules" node scripts/validate_browser.cjs _site site-preview
+      - name: Upload design previews (not deployed)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: design-preview
+          path: site-preview
+          if-no-files-found: warn
