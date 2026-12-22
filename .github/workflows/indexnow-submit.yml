@@ -1,31 +1,71 @@
-name: Submit site URLs to IndexNow
+name: Submit updated site URLs to IndexNow
 
 on:
   push:
     branches:
       - main
     paths:
-      - ".github/workflows/indexnow-submit.yml"
-  workflow_dispatch:
+      - "_posts/**"
+      - "*.html"
+      - "articles/**"
+      - "sitemap.xml"
+      - "assets/**"
+      - "_layouts/**"
+      - "_includes/**"
+      - "_config.yml"
+
+permissions:
+  contents: read
 
 jobs:
   submit:
     runs-on: ubuntu-latest
     steps:
-      - name: Submit website URLs to IndexNow
+      - name: 저장소 내려받기
+        uses: actions/checkout@v4
+
+      - name: Jekyll 사이트 빌드
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: .
+          destination: ./_site
+
+      - name: 사이트맵의 전체 URL을 IndexNow에 제출
         run: |
-          curl --fail-with-body --silent --show-error \
-            -X POST "https://api.indexnow.org/indexnow" \
-            -H "Content-Type: application/json; charset=utf-8" \
-            --data '{
+          python - <<'PY'
+          import json
+          import urllib.request
+          from urllib.parse import urlsplit
+          import xml.etree.ElementTree as ET
+
+          sitemap = ET.parse("_site/sitemap.xml").getroot()
+          ns = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+          urls = [
+              node.text.strip()
+              for node in sitemap.findall("sm:url/sm:loc", ns)
+              if node.text and node.text.strip()
+          ]
+
+          if not urls:
+              raise SystemExit("사이트맵에서 제출할 URL을 찾지 못했습니다.")
+
+          if any(urlsplit(url).scheme != "https" or urlsplit(url).netloc != "enjoysonsa.com" for url in urls):
+              raise SystemExit("사이트맵에 잘못된 URL이 있어 제출을 중단합니다.")
+          urls = list(dict.fromkeys(urls))
+
+          payload = {
               "host": "enjoysonsa.com",
               "key": "4087ac2c6782477e938c48d9c3285086",
               "keyLocation": "https://enjoysonsa.com/4087ac2c6782477e938c48d9c3285086.txt",
-              "urlList": [
-                "https://enjoysonsa.com/",
-                "https://enjoysonsa.com/liability-insurance.html",
-                "https://enjoysonsa.com/facility-liability.html",
-                "https://enjoysonsa.com/public-facility-liability.html",
-                "https://enjoysonsa.com/workers-compensation-liability.html"
-              ]
-            }'
+              "urlList": urls,
+          }
+          request = urllib.request.Request(
+              "https://api.indexnow.org/indexnow",
+              data=json.dumps(payload).encode("utf-8"),
+              headers={"Content-Type": "application/json; charset=utf-8"},
+              method="POST",
+          )
+          with urllib.request.urlopen(request, timeout=30) as response:
+              print(f"IndexNow 응답: HTTP {response.status}")
+              print(f"제출 URL 수: {len(urls)}")
+          PY

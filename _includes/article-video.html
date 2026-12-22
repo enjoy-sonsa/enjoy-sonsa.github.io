@@ -1,0 +1,22 @@
+{% if page.youtube_url and page.youtube_url != empty %}
+{% assign youtube_url = page.youtube_url | strip %}
+{% assign short_prefix = youtube_url | slice: 0, 17 %}
+{% assign watch_prefix = youtube_url | slice: 0, 32 %}
+{% assign watch_prefix_bare = youtube_url | slice: 0, 28 %}
+{% assign shorts_prefix = youtube_url | slice: 0, 31 %}
+{% assign video_id = "" %}
+{% if short_prefix == "https://youtu.be/" %}
+{% assign video_id = youtube_url | remove_first: "https://youtu.be/" | split: "?" | first | split: "#" | first %}
+{% elsif watch_prefix == "https://www.youtube.com/watch?v=" %}
+{% assign video_id = youtube_url | remove_first: "https://www.youtube.com/watch?v=" | split: "&" | first | split: "#" | first %}
+{% elsif watch_prefix_bare == "https://youtube.com/watch?v=" %}
+{% assign video_id = youtube_url | remove_first: "https://youtube.com/watch?v=" | split: "&" | first | split: "#" | first %}
+{% elsif shorts_prefix == "https://www.youtube.com/shorts/" %}
+{% assign video_id = youtube_url | remove_first: "https://www.youtube.com/shorts/" | split: "?" | first | split: "#" | first %}
+{% endif %}
+{% if video_id.size == 11 %}
+{% unless include.heading == false %}<h2>관련 유튜브 영상</h2>{% endunless %}
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ video_id | url_encode }}" title="{{ page.title | escape }} 관련 유튜브 영상 - 즐거운 보상TV" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+<p class="video-caption"><a href="https://youtu.be/{{ video_id | url_encode }}" target="_blank" rel="noopener noreferrer">유튜브에서 영상 보기</a> · 즐거운 보상TV</p>
+{% endif %}
+{% endif %}

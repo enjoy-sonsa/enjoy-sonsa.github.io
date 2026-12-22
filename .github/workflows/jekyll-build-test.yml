@@ -1,0 +1,33 @@
+name: Validate Jekyll site (test branch)
+
+on:
+  push:
+    branches:
+      - cms-admin-test
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 내려받기
+        uses: actions/checkout@v4
+      - name: Ruby 설정
+        uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+      - name: Gem 의존성 설치
+        run: bundle install
+      - name: Jekyll 사이트 빌드
+        run: bundle exec jekyll build --destination ./_site
+      - name: 생성된 사이트맵·게시글·상담 링크 검증
+        run: python3 scripts/validate_site.py _site
+      - name: 빌드 결과 업로드 (배포하지 않음)
+        if: ${{ always() }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: jekyll-test-site
+          path: ./_site
