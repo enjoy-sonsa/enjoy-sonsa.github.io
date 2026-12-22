@@ -10,6 +10,9 @@ on:
       - "articles/**"
       - "sitemap.xml"
       - "assets/**"
+      - "_layouts/**"
+      - "_includes/**"
+      - "_config.yml"
 
 permissions:
   contents: read
@@ -32,6 +35,7 @@ jobs:
           python - <<'PY'
           import json
           import urllib.request
+          from urllib.parse import urlsplit
           import xml.etree.ElementTree as ET
 
           sitemap = ET.parse("_site/sitemap.xml").getroot()
@@ -44,6 +48,10 @@ jobs:
 
           if not urls:
               raise SystemExit("사이트맵에서 제출할 URL을 찾지 못했습니다.")
+
+          if any(urlsplit(url).scheme != "https" or urlsplit(url).netloc != "enjoysonsa.com" for url in urls):
+              raise SystemExit("사이트맵에 잘못된 URL이 있어 제출을 중단합니다.")
+          urls = list(dict.fromkeys(urls))
 
           payload = {
               "host": "enjoysonsa.com",

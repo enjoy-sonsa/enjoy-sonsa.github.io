@@ -33,10 +33,6 @@ collections:
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     summary: "{{title}} · {{date}}"
     sortable_fields: ["date", "title"]
-    view_filters:
-      - label: "최근 게시글"
-        field: "date"
-        pattern: ".*"
     fields:
       - label: "제목"
         name: "title"
@@ -74,6 +70,13 @@ collections:
         name: "thumbnail"
         widget: "image"
         required: false
+      - label: "관련 유튜브 영상 주소 (선택)"
+        name: "youtube_url"
+        widget: "string"
+        required: false
+        hint: "유튜브 공유 링크 또는 watch?v= 주소를 붙여넣으면 글 하단에 영상이 자동으로 나타납니다."
+        pattern: ['^https://(youtu\.be/[A-Za-z0-9_-]{11}([?#].*)?|(www\.)?youtube\.com/watch\?v=[A-Za-z0-9_-]{11}([&#].*)?|www\.youtube\.com/shorts/[A-Za-z0-9_-]{11}([?#].*)?)$', "유튜브 공유 링크 또는 일반 영상 주소를 입력해 주세요."]
       - label: "본문"
         name: "body"
         widget: "markdown"
+        hint: "전화·카카오톡 상담 안내 및 작성자 소개는 글 하단에 자동으로 표시됩니다. 본문에 따로 입력하지 않아도 됩니다. 사례 사진은 개인정보를 확인하고 공개 가능한 자료만 등록하세요."

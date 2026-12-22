@@ -12,6 +12,7 @@
   <meta property="og:title" content="{{ page.title | escape }}">
   <meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
+  {% if page.thumbnail %}<meta property="og:image" content="{{ page.thumbnail | absolute_url | escape }}">{% endif %}
   <meta name="theme-color" content="#101d32">
   <script type="application/ld+json">
   {
@@ -22,18 +23,21 @@
     "datePublished": {{ page.date | date_to_xmlschema | jsonify }},
     "dateModified": {{ page.last_modified_at | default: page.date | date_to_xmlschema | jsonify }},
     "inLanguage": "ko-KR",
+    {% if page.thumbnail %}"image": {{ page.thumbnail | absolute_url | jsonify }},{% endif %}
     "mainEntityOfPage": {
       "@type": "WebPage",
       "@id": {{ page.url | absolute_url | jsonify }}
     },
     "author": {
       "@type": "Person",
+      "@id": "https://enjoysonsa.com/#person",
       "name": "이동윤",
       "jobTitle": "손해사정사",
       "url": "https://enjoysonsa.com/"
     },
     "publisher": {
       "@type": "Person",
+      "@id": "https://enjoysonsa.com/#person",
       "name": "즐기는 손해사정사 이동윤",
       "url": "https://enjoysonsa.com/"
     }
@@ -46,14 +50,23 @@
     .hero{background:linear-gradient(115deg,#101d32,#243c5d);color:#fff;padding:58px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.13em}.hero h1{font-size:clamp(29px,5vw,44px);line-height:1.35;letter-spacing:-.04em;margin:12px 0}.meta{font-size:13px;color:#c5cfdd;margin-top:18px}
     main{padding:42px 0 70px}.article{font-size:16px}.article h2{font-size:25px;line-height:1.4;margin:42px 0 12px}.article h3{font-size:19px;margin:28px 0 8px}.article img{max-width:100%;height:auto}.article blockquote{margin:22px 0;padding:14px 20px;border-left:4px solid var(--gold);background:#faf8f3}.article table{width:100%;border-collapse:collapse}.article th,.article td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.article th{background:var(--paper)}
     .notice{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:45px}.footer{background:#0b1525;color:#aeb8c7;padding:22px 0;font-size:12px}
+    .article .video-embed{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;margin:24px 0}.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-caption{font-size:13px;color:var(--muted);text-align:center}
+    .case-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.case-gallery.single{grid-template-columns:minmax(0,1fr);max-width:650px;margin:24px auto}.case-gallery figure{margin:0;min-width:0;align-self:start}.case-gallery img{display:block;width:auto;max-width:100%;height:auto;margin:auto;border-radius:5px}.case-gallery figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px}
+    .contact-cta{margin:40px 0 24px;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.contact-cta h2{margin:0 0 8px;font-size:22px;line-height:1.4}.contact-cta p{margin:0 0 14px}.contact-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.contact-buttons a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;border-radius:7px;padding:12px;font-weight:700;text-decoration:none}.contact-phone{background:var(--navy);color:#fff}.contact-kakao{background:#fee500;color:#201b00}.contact-cta .contact-tip{margin:15px 0 0;font-size:13px;color:var(--muted)}.article-nav{display:flex;gap:16px;flex-wrap:wrap;margin:22px 0}.article-nav a{color:var(--navy);font-weight:700}.article{overflow-wrap:anywhere}.article pre{overflow-x:auto}a:focus-visible{outline:3px solid #9b7840;outline-offset:3px}
+    @media(max-width:640px){.case-gallery,.contact-buttons{grid-template-columns:minmax(0,1fr)}.article .video-embed{width:calc(100% + 40px);margin-left:-20px;border-radius:0}.contact-cta{padding:18px}.article table{display:block;overflow-x:auto}}
     @media(max-width:640px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.hero{padding:42px 0}main{padding-top:30px}}
   </style>
 </head>
 <body>
-<header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="/#cases">홈페이지로 돌아가기</a></div></header>
+<header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="/articles/">보상 사례 전체 보기</a></div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">{{ page.category | default: "손해사정 실무 노트" | escape }}</div><h1>{{ page.title | escape }}</h1><div class="meta">즐기는 손해사정사 이동윤 · {{ page.date | date: "%Y년 %-m월 %-d일" }}</div></div></section>
 <main class="wrap">
-  <article class="article">{{ content }}</article>
+  <article class="article">
+    {{ content }}
+    {% include article-video.html %}
+  </article>
+  {% include article-contact.html %}
+  <nav class="article-nav" aria-label="게시글 이동"><a href="/articles/">← 보상 사례 전체 보기</a><a href="/">홈페이지</a></nav>
   <p class="notice">이 글은 일반적인 정보 제공을 위한 자료입니다. 개별 사고의 책임과 보험금 지급 여부는 구체적인 사실관계, 증빙자료 및 보험약관에 따라 달라질 수 있습니다.</p>
 </main>
 <footer class="footer"><div class="wrap">© 즐기는 손해사정사 이동윤 · <a href="/">홈페이지</a></div></footer>

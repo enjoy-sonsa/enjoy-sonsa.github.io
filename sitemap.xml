@@ -1,22 +1,25 @@
+---
+layout: null
+---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>{{ '/' | absolute_url }}</loc>
+    <loc>{{ '/' | absolute_url | xml_escape }}</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  <url><loc>{{ '/liability-insurance.html' | absolute_url }}</loc></url>
-  <url><loc>{{ '/facility-liability.html' | absolute_url }}</loc></url>
-  <url><loc>{{ '/public-facility-liability.html' | absolute_url }}</loc></url>
-  <url><loc>{{ '/workers-compensation-liability.html' | absolute_url }}</loc></url>
+  <url><loc>{{ '/liability-insurance.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/facility-liability.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/public-facility-liability.html' | absolute_url | xml_escape }}</loc></url>
+  <url><loc>{{ '/workers-compensation-liability.html' | absolute_url | xml_escape }}</loc></url>
   <url>
-    <loc>{{ '/articles/' | absolute_url }}</loc>
+    <loc>{{ '/articles/' | absolute_url | xml_escape }}</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   {% for post in site.posts %}
   <url>
-    <loc>{{ post.url | absolute_url }}</loc>
+    <loc>{{ post.url | absolute_url | xml_escape }}</loc>
     <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
   </url>
   {% endfor %}

@@ -3,6 +3,7 @@ title: "상가 앞 보행로 침하 사고, 건물주 책임과 손해배상은 
 date: 2026-12-22T15:00:00+09:00
 description: "상가 건물 앞 사유지 보행로에서 발생한 양측 발목 골절 사고를 통해 시설물 관리 책임, CCTV 영상, 피해자 과실 및 후유장해 손해배상 쟁점을 살펴봅니다."
 category: "시설소유관리자배상책임"
+thumbnail: /assets/images/sidewalk-fall/photo-14.jpg
 tags:
   - 상가 보행로 사고
   - 보행로 침하
@@ -21,6 +22,13 @@ tags:
 
 사고는 상가 건물 앞 보행로에서 발생했습니다. 피해자는 보행 중 바닥이 낮아지고 경사가 형성된 구간에서 발목을 접질리며 넘어졌다고 설명했습니다.
 
+<div class="case-gallery">
+  <figure><img src="/assets/images/sidewalk-fall/photo-14.jpg" alt="사고 현장 보행로 상태 1" width="847" height="555" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 1</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-15.jpg" alt="사고 현장 보행로 상태 2" width="852" height="570" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 2</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-16.jpg" alt="사고 현장 보행로 상태 3" width="852" height="567" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 3</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-17.jpg" alt="사고 현장 보행로 상태 4" width="848" height="565" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 4</figcaption></figure>
+</div>
+
 보행로 사고에서는 먼저 해당 구간이 공공도로인지, 상가 건물의 대지 안에 설치된 사유지 보행로인지 구분할 필요가 있습니다. 공공시설물 사고와 사유지 시설물 사고는 책임을 검토할 상대방과 적용될 수 있는 법적 근거, 보험 담보가 달라질 수 있기 때문입니다.
 
 다만 사유지 보행로라는 사실만으로 건물주나 관리자의 책임이 곧바로 인정되는 것은 아닙니다. 누가 해당 시설을 설치·보존·관리했는지, 통상적인 안전성을 갖추었는지, 사고와 시설 상태 사이에 인과관계가 있는지 등을 구체적으로 살펴야 합니다.
@@ -34,6 +42,13 @@ tags:
 - 좌측 발목 외측 복사 골절
 
 피해자는 우측 발목에 관혈적 정복 및 금속판·강선 고정술을 받았고, 좌측 발목에는 골절 정복과 인대 봉합술(MBO)을 받았습니다. 이후 입원 치료와 재활을 이어갔습니다.
+
+<div class="case-gallery">
+  <figure><img src="/assets/images/sidewalk-fall/photo-03.jpg" alt="부상 및 수술 관련 자료 1" width="400" height="672" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 1</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-05.jpg" alt="부상 및 수술 관련 자료 2" width="400" height="599" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 2</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-06.jpg" alt="부상 및 수술 관련 자료 3" width="400" height="455" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 3</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-07.jpg" alt="부상 및 수술 관련 자료 4" width="400" height="576" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 4</figcaption></figure>
+</div>
 
 사고와 부상 사이의 인과관계를 검토할 때에는 진단명만 보는 것이 아니라 사고 직후 작성된 초진기록, 영상검사 판독, 치료 과정 및 의료진의 소견을 함께 확인해야 합니다. 특히 사고 전 동일 부위의 질환이나 손상 이력이 있다면 기존 상태와 이번 사고로 새롭게 발생하거나 악화된 부분을 구분하는 작업이 중요합니다.
 
@@ -60,12 +75,6 @@ tags:
 
 아래 영상은 사고 당시 상황을 확인하기 위한 자료입니다.
 
-<style>
-  .article .video-embed{position:relative;width:100%;padding-top:56.25%;overflow:hidden;border-radius:10px;background:#111;margin:24px 0}
-  @media(max-width:640px){
-    .article .video-embed{width:calc(100% + 40px);margin-left:-20px;border-radius:0}
-  }
-</style>
 <div class="video-embed">
   <iframe
     src="https://drive.google.com/file/d/1mKEzr3gPZs2TK7CfnN7N_fwIvQ0yOgzK/preview"
@@ -78,6 +87,10 @@ tags:
   </iframe>
 </div>
 <p style="font-size:13px;color:#637083;text-align:center;">사고 당시 CCTV 영상 · 영상은 Google Drive에서 제공됩니다.</p>
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/sidewalk-fall/photo-10.jpg" alt="사고 당시 CCTV 정지 화면" width="600" height="389" loading="lazy" decoding="async"><figcaption>사고 당시 CCTV 정지 화면</figcaption></figure>
+</div>
 
 영상은 현장 사진과 함께 검토해야 의미가 분명해집니다. 보행로의 침하 정도와 경사 방향, 보행자가 실제로 지나간 위치를 현장 사진 및 측정 자료로 보완하면 사고 경위를 더 구체적으로 설명할 수 있습니다.
 
@@ -93,9 +106,17 @@ tags:
 
 피해자는 수술과 재활 이후에도 양측 발목 관절의 운동 제한을 호소했습니다. 사고 후 약 6개월이 지난 시점에 발목 운동 제한에 관한 후유장해 평가를 진행했고, 보험사 의료자문에서는 양측 발목 각각 노동능력상실률 14%, 한시 장해 기간을 우측 5년 및 좌측 3년으로 판단했습니다.
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/sidewalk-fall/photo-20.jpg" alt="후유장해 평가 관련 자료" width="600" height="508" loading="lazy" decoding="async"><figcaption>후유장해 평가 관련 자료</figcaption></figure>
+</div>
+
 최종 손해액을 산정할 때에는 치료비 등 적극적 손해뿐 아니라 후유장해에 따른 일실수입, 향후 치료 관련 항목 등 인정 가능한 손해를 자료에 따라 검토해야 합니다. 또한 CCTV에 나타난 보행 모습 등 사고 당시의 구체적인 사정은 피해자 과실 판단에 영향을 줄 수 있습니다.
 
 이 사례에서는 휴대전화를 보며 보행한 사정 등이 반영되어 피해자 과실 50%가 적용되었고, 최종 손해배상금은 **33,390,000원(3,339만 원)**으로 정리되었습니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/sidewalk-fall/photo-21.jpg" alt="손해배상 결과 관련 자료" width="568" height="380" loading="lazy" decoding="async"><figcaption>손해배상 결과 관련 자료</figcaption></figure>
+</div>
 
 ## 6. 보행로 사고에서 확인할 실무 쟁점
 
@@ -110,18 +131,3 @@ tags:
 
 보행로 사고는 사고 장소의 관리 주체, 시설 상태, 사고 영상, 의료기록을 함께 검토해야 하는 사안입니다. 어느 한 가지 자료만으로 책임이나 보상 범위를 단정하기보다는 서로 다른 자료가 같은 사고 경위를 뒷받침하는지 확인하는 과정이 중요합니다.
 
----
-
-**즐기는 손해사정사 이동윤**
-
-20년 이상 실무 경력을 바탕으로 사고의 원인과 책임, 손해액 및 후유장해 쟁점을 검토합니다.
-
-<div class="contact-cta" style="margin:28px 0;padding:22px;border:1px solid #d9e0e8;border-radius:12px;background:#f7f9fc;">
-  <h2 style="margin:0 0 8px;font-size:20px;color:#17263d;">사고 보상 상담이 필요하신가요?</h2>
-  <p style="margin:0 0 16px;color:#4b596b;">사고 경위와 부상 내용을 알려주시면 검토에 필요한 사항을 안내해 드리겠습니다.</p>
-  <p style="margin:8px 0;"><strong>전화 상담</strong> · <a href="tel:01028717188">010-2871-7188</a></p>
-  <p style="margin:8px 0;"><strong>카카오톡 채널 상담</strong> · <a href="https://pf.kakao.com/_IBZAxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담하기</a></p>
-  <p style="margin:16px 0 0;font-size:13px;color:#637083;">상담 시 사고일자, 사고 장소, 부상 내용 및 보험사 진행 상황을 함께 알려주시면 도움이 됩니다.</p>
-</div>
-
-※ 이 글은 실제 사례를 바탕으로 일반적인 손해사정 실무 쟁점을 설명한 자료입니다. 개별 사고의 법률상 책임 및 보험금 지급 여부는 구체적인 사실관계, 증빙자료와 보험약관에 따라 달라질 수 있습니다.

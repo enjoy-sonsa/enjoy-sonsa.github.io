@@ -18,6 +18,8 @@ permalink: /articles/
     a{color:inherit}.wrap{width:min(1000px,calc(100% - 40px));margin:auto}.top,.footer{background:var(--navy);color:#fff}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;text-decoration:none}.brand span{color:var(--gold)}
     .hero{background:linear-gradient(115deg,#101d32,#243c5d);color:white;padding:54px 0}.hero h1{font-size:clamp(30px,5vw,44px);margin:0 0 8px}.hero p{color:#d6deea;margin:0}
     main{padding:38px 0 70px}.post{padding:22px 0;border-bottom:1px solid var(--line)}.post time,.category{font-size:12px;color:#8c6a35;font-weight:700}.post h2{font-size:21px;line-height:1.4;margin:6px 0}.post h2 a{text-decoration:none}.post h2 a:hover{color:#9b7840}.post p{color:var(--muted);margin:5px 0}.empty{background:var(--paper);padding:24px;border-radius:8px;color:var(--muted)}
+    .post{display:grid;grid-template-columns:112px minmax(0,1fr);gap:18px;align-items:start}.post:not(:has(.post-thumbnail)){grid-template-columns:minmax(0,1fr)}.post-thumbnail{display:block;width:112px;aspect-ratio:4/3;object-fit:cover;border-radius:6px}.post[hidden]{display:none}.filters{display:flex;gap:12px;flex-wrap:wrap;align-items:end;margin:0 0 12px}.filters label{flex:1 1 180px;font-weight:700;font-size:14px}.filters input,.filters select{display:block;width:100%;border:1px solid var(--line);padding:11px;font:inherit;border-radius:6px;background:white;color:var(--ink)}.results{font-size:13px;color:var(--muted);margin:8px 0}.filters[hidden],.results[hidden],#no-results[hidden]{display:none}
+    @media(max-width:640px){.nav{flex-wrap:wrap;gap:8px;padding:12px 0}.post{grid-template-columns:88px minmax(0,1fr);gap:12px}.post-thumbnail{width:88px}.post h2{font-size:18px}}
     .footer{padding:22px 0;font-size:12px;background:#0b1525;color:#aeb8c7}
   </style>
 </head>
@@ -27,18 +29,52 @@ permalink: /articles/
 <main class="wrap">
 {% assign published_posts = site.posts | sort: "date" | reverse %}
 {% if published_posts.size > 0 %}
+  <div class="filters" id="article-filters" hidden>
+    <label>사례 검색<input type="search" id="article-query" placeholder="제목·분야·사고 내용 검색"></label>
+    <label>분야<select id="article-category"><option value="">전체 분야</option>{% assign categories = published_posts | map: "category" | compact | uniq | sort %}{% for category in categories %}<option value="{{ category | escape }}">{{ category | escape }}</option>{% endfor %}</select></label>
+  </div>
+  <p id="article-count" class="results" role="status" hidden></p>
   {% for post in published_posts %}
-  <article class="post">
+  <article class="post" data-category="{{ post.category | escape }}" data-tags="{{ post.tags | join: ' ' | escape }}">
+    {% if post.thumbnail %}<a href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}"><img class="post-thumbnail" src="{{ post.thumbnail | relative_url | escape }}" alt="" loading="lazy" decoding="async"></a>{% endif %}
+    <div>
     <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y년 %-m월 %-d일" }}</time>
     {% if post.category %}<span class="category"> · {{ post.category | escape }}</span>{% endif %}
     <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-    <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 }}</p>
+    <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 180 | escape }}</p>
+    </div>
   </article>
   {% endfor %}
+  <p id="no-results" class="empty" hidden>검색 조건에 맞는 사례가 없습니다. 다른 검색어나 분야를 선택해 주세요.</p>
 {% else %}
   <div class="empty">아직 공개된 글이 없습니다. 새 글은 검토와 승인 절차를 거친 뒤 이곳에 게시됩니다.</div>
 {% endif %}
 </main>
 <footer class="footer"><div class="wrap">© 즐기는 손해사정사 이동윤</div></footer>
+<script>
+(() => {
+  const controls = document.getElementById("article-filters");
+  if (!controls) return;
+  const query = document.getElementById("article-query");
+  const category = document.getElementById("article-category");
+  const count = document.getElementById("article-count");
+  const empty = document.getElementById("no-results");
+  const posts = [...document.querySelectorAll("article.post")];
+  const normalize = value => value.normalize("NFKC").toLocaleLowerCase("ko-KR");
+  function apply() {
+    const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+    let visible = 0;
+    for (const post of posts) {
+      const haystack = normalize(post.textContent + " " + post.dataset.tags);
+      post.hidden = (category.value && post.dataset.category !== category.value) || !words.every(word => haystack.includes(word));
+      if (!post.hidden) visible++;
+    }
+    count.textContent = visible + "개 사례";
+    empty.hidden = visible !== 0;
+  }
+  controls.hidden = false; count.hidden = false;
+  query.addEventListener("input", apply); category.addEventListener("change", apply); apply();
+})();
+</script>
 </body>
 </html>
