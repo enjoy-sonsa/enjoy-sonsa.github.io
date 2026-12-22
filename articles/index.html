@@ -20,6 +20,28 @@ permalink: /articles/
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   <meta property="og:image" content="https://enjoysonsa.com/assets/profile.jpg">
   <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": "https://enjoysonsa.com/articles/#collection",
+    "url": "https://enjoysonsa.com/articles/",
+    "name": {{ page.title | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "inLanguage": "ko-KR",
+    "isPartOf": {"@id": "https://enjoysonsa.com/#website"},
+    "publisher": {"@type":"Person","@id":"https://enjoysonsa.com/#person","name":"이동윤","url":"https://enjoysonsa.com/"},
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": {{ site.posts.size }},
+      "itemListElement": [
+        {% for post in site.posts %}
+        {"@type":"ListItem","position":{{ forloop.index }},"name":{{ post.title | jsonify }},"url":{{ post.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }
+  }
+  </script>
 </head>
 <body class="archive-page">
 {% include site-header.html %}
