@@ -37,6 +37,11 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('.expertise-card').count(),4);
       assert(await page.locator('.case-highlight a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').isVisible());
       assert(await page.locator(".hero-portrait img").evaluate(img=>img.complete && img.naturalWidth>0));
+      const featureImage = await page.locator(".featured-case .case-image").boundingBox();
+      const featureCopy = await page.locator(".featured-case .case-copy").boundingBox();
+      assert(featureImage && featureCopy);
+      if (width>760) assert(featureImage.x + featureImage.width <= featureCopy.x + 1, "Featured case image overlaps title");
+      else assert(featureImage.y + featureImage.height <= featureCopy.y + 1, "Featured case image overlaps title on mobile");
       const mobileContact = page.locator(".mobile-contact");
       assert.equal(await mobileContact.isVisible(),width<=760);
       if (width<=760) assert.equal(await mobileContact.locator("a").count(),2);
@@ -45,7 +50,7 @@ const server = createServer(async (req, res) => {
         await page.locator('.case-image img').first().scrollIntoViewIfNeeded();
         await page.locator('.case-image img').first().evaluate(img => img.decode());
         await page.evaluate(()=>window.scrollTo({top:0,behavior:"instant"}));
-        await page.screenshot({path:resolve(previewDir,"homepage-"+width+".png"),fullPage:true,animations:"disabled"});
+        await page.screenshot({path:resolve(previewDir,"homepage-"+width+".png"),fullPage:true,animations:"disabled",style:".mobile-contact{visibility:hidden!important}"});
         await page.screenshot({path:resolve(previewDir,"first-screen-"+width+".png"),animations:"disabled"});
       }
       // Guide pages link to the internal case index with preselected categories.
@@ -63,12 +68,12 @@ const server = createServer(async (req, res) => {
       await page.waitForURL(origin + "/articles/");
       await fits("Article index");
       const input = page.getByRole("searchbox");
-      await input.fill("보행로");
-      assert(await page.locator("article.post:visible").count() >= 1);
-      assert(await page.locator('article.post h2 a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').isVisible());
       if (previewDir && [390,1440].includes(width)) {
         await page.screenshot({path:resolve(previewDir,"cases-"+width+".png"),fullPage:true,animations:"disabled"});
       }
+      await input.fill("보행로");
+      assert(await page.locator("article.post:visible").count() >= 1);
+      assert(await page.locator('article.post h2 a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').isVisible());
       await input.fill("검색결과없음테스트");
       assert.equal(await page.locator("article.post:visible").count(),0);
       assert(await page.locator("#no-results").isVisible());
