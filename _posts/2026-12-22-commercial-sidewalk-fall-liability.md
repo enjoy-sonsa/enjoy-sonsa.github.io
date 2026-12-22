@@ -103,7 +103,7 @@ tags:
 
 <div class="contact-cta" style="margin:28px 0;padding:22px;border:1px solid #d9e0e8;border-radius:12px;background:#f7f9fc;">
   <h2 style="margin:0 0 8px;font-size:20px;color:#17263d;">사고 보상 상담이 필요하신가요?</h2>
-  <p style="margin:0 0 16px;color:#4b596b;">사고 경위와 현재 치료 상황을 알려주시면 검토에 필요한 사항을 안내해 드리겠습니다.</p>
+  <p style="margin:0 0 16px;color:#4b596b;">사고 경위와 부상 내용을 알려주시면 검토에 필요한 사항을 안내해 드리겠습니다.</p>
   <p style="margin:8px 0;"><strong>전화 상담</strong> · <a href="tel:01028717188">010-2871-7188</a></p>
   <p style="margin:8px 0;"><strong>이메일 문의</strong> · <a href="mailto:skyleap@naver.com">skyleap@naver.com</a></p>
   <p style="margin:16px 0 0;font-size:13px;color:#637083;">상담 시 사고일자, 사고 장소, 부상 내용 및 보험사 진행 상황을 함께 알려주시면 도움이 됩니다.</p>
