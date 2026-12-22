@@ -45,7 +45,13 @@ tags:
 
 아래 영상은 사고 당시 상황을 확인하기 위한 자료입니다.
 
-<div style="position:relative;width:100%;padding-top:56.25%;overflow:hidden;border-radius:10px;background:#111;margin:24px 0;">
+<style>
+  .article .video-embed{position:relative;width:100%;padding-top:56.25%;overflow:hidden;border-radius:10px;background:#111;margin:24px 0}
+  @media(max-width:640px){
+    .article .video-embed{width:calc(100% + 40px);margin-left:-20px;border-radius:0}
+  }
+</style>
+<div class="video-embed">
   <iframe
     src="https://drive.google.com/file/d/1mKEzr3gPZs2TK7CfnN7N_fwIvQ0yOgzK/preview"
     title="상가 앞 보행로 침하 사고 CCTV 영상"
