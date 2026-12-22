@@ -125,7 +125,91 @@ for path in ("/", "/articles/"):
             if article_path not in listed:
                 fail("Article not linked from index: " + article_path)
 
+# Discoverability regression checks for public pages and AI/search crawler guides.
+from urllib.robotparser import RobotFileParser
+import re
+
+robots = (root / "robots.txt").read_text(encoding="utf-8")
+rp = RobotFileParser()
+rp.parse(robots.splitlines())
+if "https://enjoysonsa.com/sitemap.xml" not in (rp.site_maps() or []):
+    fail("robots.txt does not advertise the sitemap")
+for agent in ("OAI-SearchBot", "ChatGPT-User", "Googlebot", "Bingbot", "Yeti", "Daum", "PerplexityBot", "Perplexity-User", "Claude-SearchBot", "Claude-User"):
+    for url in urls + ["https://enjoysonsa.com/llms.txt"]:
+        if not rp.can_fetch(agent, url):
+            fail("Public URL blocked for " + agent + ": " + url)
+
+guide = (root / "llms.txt").read_text(encoding="utf-8")
+if "{{" in guide or "{%" in guide or guide.startswith("---"):
+    fail("llms.txt contains unrendered template syntax")
+guide_links = re.findall(r"\]\((https://enjoysonsa\.com/[^\s)]*)\)", guide)
+guide_paths = {local_path(link) for link in guide_links}
+for link in guide_links:
+    if not file_for(local_path(link)).is_file():
+        fail("Broken llms.txt reference: " + link)
+public_article_paths = {"/" + file.relative_to(root).parent.as_posix() + "/" for file in article_files}
+for path in {"/", "/liability-insurance.html", "/facility-liability.html", "/public-facility-liability.html", "/workers-compensation-liability.html", "/articles/", "/sitemap.xml"}:
+    if path not in guide_paths:
+        fail("Main route missing from llms.txt: " + path)
+if len(guide_paths & public_article_paths) != min(30, len(public_article_paths)):
+    fail("llms.txt must include the latest public articles (up to 30)")
+if any(path and path.startswith("/admin") for path in guide_paths | paths):
+    fail("Administration pages must not appear in discovery lists")
+
+class SearchMetadata(HTMLParser):
+    def __init__(self, html):
+        super().__init__()
+        self.meta = {}
+        self.title = ""
+        self.read_title = False
+        self.feed(html)
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "meta" and "name" in attrs:
+            self.meta[attrs["name"].lower()] = attrs.get("content", "")
+        if tag == "title":
+            self.read_title = True
+    def handle_data(self, data):
+        if self.read_title:
+            self.title += data
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self.read_title = False
+
+person_id = "https://enjoysonsa.com/#person"
+for path in paths:
+    html = file_for(path).read_text(encoding="utf-8")
+    metadata = SearchMetadata(html)
+    page = Page(html)
+    if not metadata.title.strip() or not metadata.meta.get("description", "").strip():
+        fail("Missing title or description: " + path)
+    if any("noindex" in metadata.meta.get(agent, "").lower() for agent in ("robots", "googlebot", "bingbot", "oai-searchbot")):
+        fail("Noindex on public page: " + path)
+    if page.canonicals != ["https://enjoysonsa.com" + path]:
+        fail("Incorrect canonical for public page: " + path)
+    if not page.structured:
+        fail("Missing structured data: " + path)
+    if path not in ("/", "/articles/"):
+        article = next((node for node in page.structured if isinstance(node, dict) and node.get("@type") == "Article"), {})
+        author = article.get("author", {})
+        if author.get("@id") != person_id or author.get("name") != "이동윤":
+            fail("Author entity mismatch: " + path)
+        if path in public_article_paths and not any(node.get("@type") == "BreadcrumbList" for node in page.structured if isinstance(node, dict)):
+            fail("Missing case breadcrumb data: " + path)
+
+home = Page(file_for("/").read_text(encoding="utf-8"))
+home_graph = [node for schema in home.structured if isinstance(schema, dict) for node in schema.get("@graph", [])]
+if not any(node.get("@type") == "Person" and node.get("@id") == person_id for node in home_graph):
+    fail("Homepage author entity missing")
+collection = next((node for node in Page(file_for("/articles/").read_text(encoding="utf-8")).structured if isinstance(node, dict) and node.get("@type") == "CollectionPage"), {})
+items = collection.get("mainEntity", {}).get("itemListElement", [])
+if {local_path(item.get("url", "")) for item in items} != public_article_paths:
+    fail("Structured case index does not match published cases")
+admin = root / "admin" / "index.html"
+if admin.exists() and "noindex" not in SearchMetadata(admin.read_text(encoding="utf-8")).meta.get("robots", "").lower():
+    fail("Administration page must remain noindex")
+
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(1)
-print(f"Validated {len(urls)} sitemap URLs and {len(article_files)} articles, including canonical URLs, structured data, local images and consultation links.")
+print(f"Validated {len(urls)} sitemap URLs and {len(article_files)} articles, including canonical URLs, structured data, local images, consultation links, search crawler access, author identity and llms.txt.")
