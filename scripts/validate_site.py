@@ -102,7 +102,9 @@ for file in article_files:
         fail("Duplicate YouTube video: " + page_path)
     if page_path == "/articles/2026/12/22/commercial-sidewalk-fall-liability/":
         if youtube_frames != ["https://www.youtube-nocookie.com/embed/l68BVLShwJk"]:
-            fail("Existing case YouTube embed missing or duplicated")
+            fail("Existing case YouTube embed missing or duplicated: " + repr(youtube_frames))
+        if "&lt;iframe" in html or "include article-video.html" in html:
+            fail("Video template appeared as escaped code instead of embedded HTML")
         if len(page.images) != 11:
             fail("Existing case must include its 11 approved photos")
     for src in page.images:
