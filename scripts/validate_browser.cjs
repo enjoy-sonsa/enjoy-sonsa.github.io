@@ -39,6 +39,15 @@ const server = createServer(async (req, res) => {
         const size = await page.evaluate(() => ({scroll:document.documentElement.scrollWidth, viewport:window.innerWidth}));
         assert(size.scroll <= size.viewport + 1, label + " overflows at " + width + "px: " + JSON.stringify(size));
       };
+      const verifyCompensation = async (expected) => {
+        const amount = page.locator("article .case-compensation");
+        assert.equal(await amount.count(), 1, "Final compensation must be highlighted once");
+        assert.equal((await amount.innerText()).trim(), expected);
+        assert(await amount.evaluate(el => {
+          const style = getComputedStyle(el), parent = getComputedStyle(el.parentElement);
+          return style.color === "rgb(185, 28, 28)" && parseFloat(style.fontSize) > parseFloat(parent.fontSize) && parseInt(style.fontWeight) >= 700;
+        }), "Final compensation style missing");
+      };
       await page.goto(origin + "/");
       await fits("Homepage");
       assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
@@ -95,6 +104,7 @@ const server = createServer(async (req, res) => {
       await page.locator('article.post h2 a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').click();
       await page.waitForURL(origin + "/articles/2026/12/22/commercial-sidewalk-fall-liability/");
       await fits("Case detail");
+      await verifyCompensation("33,390,000원");
       assert.equal(await page.locator("article img").count(),11);
       assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/l68BVLShwJk"]').count(),1);
       assert.equal(await page.locator('iframe[src*="drive.google.com"]').count(),0);
@@ -145,6 +155,7 @@ const server = createServer(async (req, res) => {
       await workshopLink.click();
       await page.waitForURL(origin + workshopPath);
       await fits("Workshop case detail");
+      await verifyCompensation("45,819,000원");
       assert.equal(await page.locator("article img").count(),10);
       assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/03tLuDtq0ps"]').count(),1);
       assert.equal(await page.locator('iframe[src*="drive.google.com"], article a[href*="drive.google.com"]').count(),0);
@@ -179,6 +190,23 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('.contact-cta a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
       console.log("PASS "+width+"px: workshop case, 10 photos, YouTube, native dashcam, contacts and archive search");
 
+      await page.goto(origin + "/articles/2026/12/23/ski-resort-collision-liability/");
+      await fits("Ski resort case detail");
+      await verifyCompensation("16,090,000원");
+      assert.equal(await page.locator("article img").count(), 7);
+      const skiVideo = page.locator("video.case-video");
+      assert.equal(await skiVideo.count(),1);
+      const skiBox = await skiVideo.boundingBox();
+      assert(skiBox && skiBox.x>=0 && skiBox.x+skiBox.width<=width+1 && Math.abs(skiBox.width/skiBox.height - 4/3)<0.03);
+      assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/ZnYnjc6y1io"]').count(),1);
+      if (width===390) {
+        await page.setViewportSize({width:320,height:740});
+        await fits("Ski resort case detail at 320px");
+        await verifyCompensation("16,090,000원");
+        const narrow = await skiVideo.boundingBox();
+        assert(narrow && narrow.x>=0 && narrow.x+narrow.width<=321 && Math.abs(narrow.width/narrow.height-4/3)<0.03);
+      }
+      console.log("PASS "+width+"px: all three final compensation amounts, ski video layout, images and YouTube");
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }

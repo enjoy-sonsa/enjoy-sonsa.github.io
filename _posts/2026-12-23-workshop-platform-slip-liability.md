@@ -2,6 +2,7 @@
 title: "자동차 공업사 작업발판 미끄러짐 사고, 횡돌기 골절과 4,580만 원대 손해배상 사례"
 date: 2026-12-23T10:00:00+09:00
 description: "자동차 공업사 고객 휴게실 출입구의 정비용 작업발판에 미끄러진 실제 사례. 블랙박스와 119 기록으로 사고 경위를 확인하고 흉·요추 횡돌기 골절 후유장해를 검토해 45,819,000원을 지급받은 과정을 소개합니다."
+final_compensation: "45,819,000원"
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/workshop-platform-slip/photo-05.jpg
 youtube_url: https://youtu.be/03tLuDtq0ps
@@ -77,7 +78,7 @@ tags:
   <figure><img src="/assets/images/workshop-platform-slip/photo-08.jpg" alt="척추 횡돌기 골절 후유장해 진단서의 맥브라이드 평가와 한시 5년 장해 기재" width="600" height="326" loading="lazy" decoding="async"><figcaption>후유장해 평가 자료</figcaption></figure>
 </div>
 
-치료비, 위자료 및 후유장해에 따른 일실수입 등을 검토한 결과, 피해자는 최종적으로 45,819,000원의 손해배상금을 지급받았습니다.
+치료비, 위자료 및 후유장해에 따른 일실수입 등을 검토한 결과, 피해자는 최종적으로 {% include article-compensation.html %}의 손해배상금을 지급받았습니다.
 
 <div class="case-gallery">
   <figure><img src="/assets/images/workshop-platform-slip/photo-09.jpg" alt="최종 손해배상금 45,819,000원이 기재된 합의서" width="600" height="442" loading="lazy" decoding="async"><figcaption>최종 손해배상금 45,819,000원</figcaption></figure>

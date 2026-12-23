@@ -2,6 +2,7 @@
 title: "스키장 충돌사고, 경추 극돌기 골절로 1,609만 원 보상받은 일상생활배상책임 사례"
 date: 2026-12-23T10:38:00+09:00
 description: "스키장 중급 슬로프에서 스노보더 간 충돌로 경추 6·7번 극돌기 골절을 입은 실제 일상생활배상책임보험 사례. CCTV와 후유장해 평가를 통해 피해자 과실을 50%에서 40%로 조정하고 16,090,000원을 지급받은 과정을 소개합니다."
+final_compensation: "16,090,000원"
 category: "일상생활배상책임"
 thumbnail: /assets/images/ski-resort-collision/photo-01.jpg
 youtube_url: https://youtu.be/ZnYnjc6y1io
@@ -80,7 +81,7 @@ CCTV, 의료자료 및 유사 판례에 대한 검토 결과를 바탕으로 손
 - 후유장해: 노동능력상실률 18%, 한시 3년 반영
 - 손해배상 항목: 치료비, 후유장해에 따른 일실수입 및 위자료 등
 
-최종적으로 피해자는 16,090,000원의 손해배상금을 지급받았습니다.
+최종적으로 피해자는 {% include article-compensation.html %}의 손해배상금을 지급받았습니다.
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/ski-resort-collision/photo-07.jpg" alt="스키장 스노보드 충돌사고에 대한 최종 손해배상금 16,090,000원이 기재된 합의서" width="600" height="332" loading="lazy" decoding="async"><figcaption>최종 손해배상금 16,090,000원</figcaption></figure>

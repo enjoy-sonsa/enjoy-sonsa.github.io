@@ -3,6 +3,7 @@ title: "상가 앞 보행로 침하 사고, 건물주 책임과 손해배상은 
 date: 2026-12-22T15:00:00+09:00
 last_modified_at: 2026-12-23
 description: "상가 건물 앞 사유지 보행로에서 발생한 양측 발목 골절 사고를 통해 시설물 관리 책임, CCTV 영상, 피해자 과실 및 후유장해 손해배상 쟁점을 살펴봅니다."
+final_compensation: "33,390,000원"
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/sidewalk-fall/photo-14.jpg
 youtube_url: https://youtu.be/l68BVLShwJk
@@ -98,7 +99,7 @@ tags:
 
 최종 손해액을 산정할 때에는 치료비 등 적극적 손해뿐 아니라 후유장해에 따른 일실수입, 향후 치료 관련 항목 등 인정 가능한 손해를 자료에 따라 검토해야 합니다. 또한 CCTV에 나타난 보행 모습 등 사고 당시의 구체적인 사정은 피해자 과실 판단에 영향을 줄 수 있습니다.
 
-이 사례에서는 휴대전화를 보며 보행한 사정 등이 반영되어 피해자 과실 50%가 적용되었고, 최종 손해배상금은 **33,390,000원(3,339만 원)**으로 정리되었습니다.
+이 사례에서는 휴대전화를 보며 보행한 사정 등이 반영되어 피해자 과실 50%가 적용되었고, 최종 손해배상금은 {% include article-compensation.html %}(3,339만 원)으로 정리되었습니다.
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/sidewalk-fall/photo-21.jpg" alt="손해배상 결과 관련 자료" width="568" height="380" loading="lazy" decoding="async"><figcaption>손해배상 결과 관련 자료</figcaption></figure>

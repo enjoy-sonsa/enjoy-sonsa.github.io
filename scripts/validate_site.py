@@ -166,6 +166,17 @@ for file in article_files:
             fail("Workshop case must not expose the private Drive original")
         if "45,819,000" not in html:
             fail("Workshop case settlement amount missing")
+    expected_compensation = {
+        "/articles/2026/12/22/commercial-sidewalk-fall-liability/": "33,390,000원",
+        "/articles/2026/12/23/workshop-platform-slip-liability/": "45,819,000원",
+        "/articles/2026/12/23/ski-resort-collision-liability/": "16,090,000원",
+    }.get(page_path)
+    if expected_compensation:
+        expected_markup = '<strong class="case-compensation">' + expected_compensation + '</strong>'
+        if html.count(expected_markup) != 1 or html.count('class="case-compensation"') != 1:
+            fail("Final compensation missing, incorrect or duplicated: " + page_path)
+    if "include article-compensation.html" in html:
+        fail("Final compensation template was not rendered: " + page_path)
     for src in page.sources:
         path = local_path(src, page_path)
         if not path or not file_for(path).is_file():

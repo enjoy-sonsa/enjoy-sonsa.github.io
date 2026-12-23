@@ -63,6 +63,7 @@
     a{color:inherit}.wrap{width:min(900px,calc(100% - 40px));margin:auto}.top{background:var(--navy);color:#fff}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;text-decoration:none}.brand span{color:var(--gold)}
     .hero{background:linear-gradient(115deg,#101d32,#243c5d);color:#fff;padding:58px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.13em}.hero h1{font-size:clamp(29px,5vw,44px);line-height:1.35;letter-spacing:-.04em;margin:12px 0}.meta{font-size:13px;color:#c5cfdd;margin-top:18px}
     main{padding:42px 0 70px}.article{font-size:16px}.article h2{font-size:25px;line-height:1.4;margin:42px 0 12px}.article h3{font-size:19px;margin:28px 0 8px}.article img{max-width:100%;height:auto}.article blockquote{margin:22px 0;padding:14px 20px;border-left:4px solid var(--gold);background:#faf8f3}.article table{width:100%;border-collapse:collapse}.article th,.article td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.article th{background:var(--paper)}
+    .article .case-compensation{color:#b91c1c;font-size:1.25em;font-weight:800;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
     .notice{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:45px}.footer{background:#0b1525;color:#aeb8c7;padding:22px 0;font-size:12px}
     .article .video-embed{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;margin:24px 0}.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-caption{font-size:13px;color:var(--muted);text-align:center}.case-video-frame{margin:24px 0;max-width:100%}.article .case-video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:10px}.case-video-frame figcaption{margin-top:8px}.case-video-frame a{color:var(--navy);text-underline-offset:3px}
     .case-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.case-gallery.single{grid-template-columns:minmax(0,1fr);max-width:650px;margin:24px auto}.case-gallery figure{margin:0;min-width:0;align-self:start}.case-gallery img{display:block;width:auto;max-width:100%;height:auto;margin:auto;border-radius:5px}.case-gallery figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px}
@@ -77,6 +78,8 @@
 <main class="wrap">
   <article class="article">
     {{ content }}
+    {% assign compensation_value = page.final_compensation | default: "" | strip %}
+    {% if compensation_value != empty %}{% unless content contains 'class="case-compensation"' %}<p>최종 손해배상금: {% include article-compensation.html %}</p>{% endunless %}{% endif %}
     {% unless content contains 'src="https://www.youtube-nocookie.com/embed/' %}{% include article-video.html %}{% endunless %}
   </article>
   {% include article-contact.html %}
