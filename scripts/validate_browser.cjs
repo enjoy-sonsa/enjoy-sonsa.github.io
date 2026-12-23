@@ -53,6 +53,10 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
       assert.equal(await page.locator('footer a[href="https://blog.naver.com/enjoy-sonsa"]').count(),1);
       assert.equal(await page.locator('.expertise-card').count(),4);
+      const additional = page.locator("#additional-expertise");
+      assert(await additional.isVisible());
+      assert(await additional.evaluate(el => parseFloat(getComputedStyle(el).fontSize)>=15 && parseInt(getComputedStyle(el).fontWeight)>=700));
+      assert(await additional.locator("span").evaluate(el => {const s=getComputedStyle(el);return parseFloat(s.fontSize)>=16 && parseInt(s.fontWeight)>=700;}), "Additional expertise text must be legible and bold");
       const featuredPath = await page.locator(".featured-case a.case-link").getAttribute("href");
       assert(featuredPath && featuredPath.startsWith("/articles/"), "Latest featured case missing");
       assert(await page.locator(".hero-portrait img").evaluate(img=>img.complete && img.naturalWidth>0));
@@ -207,6 +211,47 @@ const server = createServer(async (req, res) => {
         assert(narrow && narrow.x>=0 && narrow.x+narrow.width<=321 && Math.abs(narrow.width/narrow.height-4/3)<0.03);
       }
       console.log("PASS "+width+"px: all three final compensation amounts, ski video layout, images and YouTube");
+      await page.setViewportSize({width,height:850});
+      await page.goto(origin + "/articles/");
+      await page.locator("#article-category").selectOption("영업배상책임보험");
+      await page.getByRole("searchbox").fill("맨홀");
+      const manholePath="/articles/2026/12/23/road-manhole-height-difference/";
+      const manholeLink=page.locator('article.post h2 a[href="'+manholePath+'"]');
+      assert(await manholeLink.isVisible(),"Manhole case missing from commercial liability archive");
+      await manholeLink.click();
+      await page.waitForURL(origin+manholePath);
+      await fits("Manhole case detail");
+      await verifyCompensation("33,961,000원");
+      assert.equal(await page.locator("article img").count(),15);
+      await page.locator("article img").evaluateAll(async imgs=>{for(const img of imgs){img.loading="eager";await img.decode();if(!img.naturalWidth)throw new Error("Manhole image broken");}});
+      assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/Z26XqQepguk"]').count(),1);
+      const manholeVideo=page.locator("video.case-video");
+      assert.equal(await manholeVideo.count(),1);
+      const manholeBox=await manholeVideo.boundingBox();
+      assert(manholeBox && manholeBox.x>=0 && manholeBox.x+manholeBox.width<=width+1 && Math.abs(manholeBox.width/manholeBox.height-16/9)<0.03);
+      assert(await manholeVideo.evaluate(v=>v.controls && v.playsInline && getComputedStyle(v).objectFit==="contain"));
+      const manholeClip="/assets/videos/road-manhole-height-difference/cctv.mp4";
+      assert.equal(await manholeVideo.locator('source[src="'+manholeClip+'"]').count(),1);
+      const clipResponse=await page.request.get(origin+manholeClip,{headers:{Range:"bytes=0-1023"}});
+      assert.equal(clipResponse.status(),206);
+      assert.equal((await clipResponse.body()).length,1024);
+      if(await manholeVideo.evaluate(v=>v.canPlayType('video/mp4; codecs="avc1.64001f"')!=="")){
+        await manholeVideo.evaluate(v=>{v.muted=true;v.load();});
+        await page.waitForFunction(()=>document.querySelector("video.case-video").readyState>=1);
+        assert.deepEqual(await manholeVideo.evaluate(v=>[v.videoWidth,v.videoHeight]),[1920,1080]);
+        await manholeVideo.evaluate(v=>v.play());
+        await page.waitForFunction(()=>document.querySelector("video.case-video").currentTime>0.1);
+        await manholeVideo.evaluate(v=>v.pause());
+      } else console.log("MP4 codec unavailable; manhole clip range delivery and layout verified.");
+      if(width===390){
+        await page.setViewportSize({width:320,height:740});
+        await fits("Manhole case detail at 320px");
+        const narrow=await manholeVideo.boundingBox();
+        assert(narrow && narrow.x>=0 && narrow.x+narrow.width<=321 && Math.abs(narrow.width/narrow.height-16/9)<0.03);
+      }
+      assert.equal(await page.locator('.contact-cta a[href="tel:01028717188"]').count(),1);
+      assert.equal(await page.locator('.contact-cta a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
+      console.log("PASS "+width+"px: contractor liability archive, 15 photos, final compensation, 16:9 native CCTV, YouTube, consultation links and larger bold expertise text");
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }
