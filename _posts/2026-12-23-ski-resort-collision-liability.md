@@ -4,7 +4,7 @@ date: 2026-12-23T10:38:00+09:00
 description: "스키장 중급 슬로프에서 스노보더 간 충돌로 경추 6·7번 극돌기 골절을 입은 실제 일상생활배상책임보험 사례. CCTV와 후유장해 평가를 통해 피해자 과실을 50%에서 40%로 조정하고 16,090,000원을 지급받은 과정을 소개합니다."
 final_compensation: "16,090,000원"
 category: "일상생활배상책임"
-thumbnail: /assets/images/ski-resort-collision/photo-01.jpg
+thumbnail: /assets/images/ski-resort-collision/accident-reconstruction.webp
 youtube_url: https://youtu.be/ZnYnjc6y1io
 tags:
   - 스키장 충돌사고
@@ -28,7 +28,7 @@ tags:
 충격으로 순간 의식을 잃고 쓰러진 피해자는 스키장 패트롤(구조대)의 도움으로 의무실로 이송됐으며 정밀검사를 권유받았습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/ski-resort-collision/photo-01.jpg" alt="스키장 슬로프에서 두 스노보더의 이동 방향과 충돌 지점을 표시한 사고 상황도" width="504" height="457" loading="lazy" decoding="async"><figcaption>피해자 진술을 바탕으로 작성된 사고 상황도</figcaption></figure>
+  <figure><img src="/assets/images/ski-resort-collision/accident-reconstruction.webp" alt="야간 스키장 슬로프에서 빨간색 상대방과 파란색 피해자의 S자 이동 경로 및 충돌 지점을 표시한 AI 재현 이미지" width="1448" height="1086" loading="lazy" decoding="async"><figcaption>피해자 진술을 바탕으로 제작한 AI 사고 재현 이미지 · 실제 사고 사진이 아닙니다.</figcaption></figure>
 </div>
 
 ## 2. 부상 내용: 경추 6·7번 극돌기 골절
