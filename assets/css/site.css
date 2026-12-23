@@ -54,8 +54,8 @@ a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,b
 .expertise-card h3{font-size:19px;line-height:1.4;letter-spacing:-.04em;color:var(--navy)}
 .expertise-card p{margin-top:7px;font-size:14px;color:var(--muted);line-height:1.55}
 .expertise-card>span{color:var(--gold);font-size:21px;line-height:1;align-self:flex-end}
-.secondary-expertise{font-size:13px;color:#6d655a;margin-top:18px;display:flex;column-gap:12px;row-gap:4px;flex-wrap:wrap}
-.secondary-expertise span{color:var(--muted)}
+.secondary-expertise{font-size:16px;font-weight:700;color:#6d655a;margin-top:18px;display:flex;align-items:baseline;column-gap:12px;row-gap:6px;flex-wrap:wrap;line-height:1.65}
+.secondary-expertise span{font-size:18px;font-weight:800;color:var(--navy);min-width:0;word-break:keep-all;overflow-wrap:anywhere}
 .cases-section{background:var(--paper)}
 .case-highlights{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
 .case-highlight{min-width:0;border:1px solid var(--line);border-radius:7px;background:white;overflow:hidden;transition:box-shadow .2s,border-color .2s}
@@ -165,7 +165,7 @@ a:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,b
   .expertise-card h3{font-size:16px;line-height:1.45}
   .expertise-card p{font-size:12px;line-height:1.5}
   .expertise-card>span{font-size:18px}
-  .secondary-expertise{font-size:12px;margin-top:15px}
+  .secondary-expertise{font-size:15px;margin-top:15px}.secondary-expertise span{font-size:16px;line-height:1.65}
   .case-highlights{grid-template-columns:minmax(0,1fr);gap:14px}
   .featured-case .case-link{display:block}
   .featured-case .case-image{min-height:0;aspect-ratio:3/2}
