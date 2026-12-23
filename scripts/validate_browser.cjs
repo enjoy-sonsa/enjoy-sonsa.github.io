@@ -44,7 +44,8 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
       assert.equal(await page.locator('footer a[href="https://blog.naver.com/enjoy-sonsa"]').count(),1);
       assert.equal(await page.locator('.expertise-card').count(),4);
-      assert(await page.locator('.case-highlight a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').isVisible());
+      const featuredPath = await page.locator(".featured-case a.case-link").getAttribute("href");
+      assert(featuredPath && featuredPath.startsWith("/articles/"), "Latest featured case missing");
       assert(await page.locator(".hero-portrait img").evaluate(img=>img.complete && img.naturalWidth>0));
       const featureImage = await page.locator(".featured-case .case-image").boundingBox();
       const featureCopy = await page.locator(".featured-case .case-copy").boundingBox();
@@ -134,6 +135,50 @@ const server = createServer(async (req, res) => {
         assert(bounds && bounds.height >= 44 && bounds.x >= 0 && bounds.x + bounds.width <= width + 1);
       }
       console.log("PASS " + width + "px: redesigned homepage, internal guide links, searchable archive, article, images, video embeds, contact buttons; no horizontal overflow");
+      await page.goto(origin + "/articles/");
+      await fits("Article index after loading cases");
+      assert.equal(await page.locator(".archive-list article.post h2 a").first().getAttribute("href"), featuredPath, "Featured case does not match newest archive case");
+      await page.getByRole("searchbox").fill("작업발판");
+      const workshopPath = "/articles/2026/12/23/workshop-platform-slip-liability/";
+      const workshopLink = page.locator('article.post h2 a[href="/articles/2026/12/23/workshop-platform-slip-liability/"]');
+      assert(await workshopLink.isVisible(), "Workshop case missing from filtered archive");
+      await workshopLink.click();
+      await page.waitForURL(origin + workshopPath);
+      await fits("Workshop case detail");
+      assert.equal(await page.locator("article img").count(),10);
+      assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/03tLuDtq0ps"]').count(),1);
+      assert.equal(await page.locator('iframe[src*="drive.google.com"], article a[href*="drive.google.com"]').count(),0);
+      assert((await page.locator("article").innerText()).includes("45,819,000원"));
+      const dashcam = page.locator("video.case-video");
+      assert.equal(await dashcam.count(),1);
+      await dashcam.scrollIntoViewIfNeeded();
+      const dashcamBox = await dashcam.boundingBox();
+      assert(dashcamBox && dashcamBox.x>=0 && dashcamBox.x+dashcamBox.width<=width+1);
+      assert(Math.abs(dashcamBox.width/dashcamBox.height-16/9)<0.03, "Workshop dashcam ratio is not 16:9");
+      assert(await dashcam.evaluate(v=>v.controls && v.playsInline && getComputedStyle(v).objectFit==="contain"));
+      const dashcamPath = "/assets/videos/workshop-platform-slip/dashcam.mp4";
+      assert.equal(await dashcam.locator('source[src="'+dashcamPath+'"]').count(),1);
+      const dashcamResponse = await page.request.get(origin+dashcamPath,{headers:{Range:"bytes=0-1023"}});
+      assert.equal(dashcamResponse.status(),206);
+      assert.equal((await dashcamResponse.body()).length,1024);
+      if(await dashcam.evaluate(v=>v.canPlayType('video/mp4; codecs="avc1.64001f"')!=="")){
+        await dashcam.evaluate(v=>{ v.muted=true;v.load(); });
+        await page.waitForFunction(()=>document.querySelector("video.case-video").readyState>=1);
+        assert.deepEqual(await dashcam.evaluate(v=>[v.videoWidth,v.videoHeight]),[1280,720]);
+        await dashcam.evaluate(v=>v.play());
+        await page.waitForFunction(()=>document.querySelector("video.case-video").currentTime>0.1);
+        await dashcam.evaluate(v=>v.pause());
+      } else console.log("MP4 codec unavailable in this test browser; workshop dashcam range delivery and layout verified.");
+      if(width===390){
+        await page.setViewportSize({width:320,height:740});
+        const narrow = await dashcam.boundingBox();
+        assert(narrow && narrow.x>=0 && narrow.x+narrow.width<=321 && Math.abs(narrow.width/narrow.height-16/9)<0.03);
+        await page.setViewportSize({width,height:850});
+      }
+      assert.equal(await page.locator('.contact-cta a[href="tel:01028717188"]').count(),1);
+      assert.equal(await page.locator('.contact-cta a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
+      console.log("PASS "+width+"px: workshop case, 10 photos, YouTube, native dashcam, contacts and archive search");
+
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }

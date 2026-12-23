@@ -150,6 +150,22 @@ for file in article_files:
             fail("Original CCTV fallback link missing")
         if any("drive.google.com" in src for src in page.frames):
             fail("CCTV should not use the third-party iframe")
+    if page_path == "/articles/2026/12/23/workshop-platform-slip-liability/":
+        if youtube_frames != ["https://www.youtube-nocookie.com/embed/03tLuDtq0ps"]:
+            fail("Workshop case YouTube embed missing or duplicated")
+        if "&lt;iframe" in html or "include article-video.html" in html:
+            fail("Workshop video template was not rendered")
+        expected_photos = {f"/assets/images/workshop-platform-slip/photo-{i:02d}.jpg" for i in range(1, 11)}
+        if len(page.images) != 10 or set(page.images) != expected_photos:
+            fail("Workshop case must include its 10 approved photos")
+        if len(page.videos) != 1 or not all(k in page.videos[0] for k in ("controls", "playsinline")):
+            fail("Workshop case requires a single inline dashcam player")
+        if page.sources != ["/assets/videos/workshop-platform-slip/dashcam.mp4"]:
+            fail("Approved workshop dashcam source missing or duplicated")
+        if any("drive.google.com" in src for src in page.frames + page.links):
+            fail("Workshop case must not expose the private Drive original")
+        if "45,819,000" not in html:
+            fail("Workshop case settlement amount missing")
     for src in page.sources:
         path = local_path(src, page_path)
         if not path or not file_for(path).is_file():
