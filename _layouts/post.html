@@ -13,7 +13,7 @@
   <meta property="og:description" content="{{ page.description | default: page.excerpt | strip_html | normalize_whitespace | truncate: 155 | escape }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   {% if page.thumbnail %}<meta property="og:image" content="{{ page.thumbnail | absolute_url | escape }}">{% endif %}
-  <meta name="theme-color" content="#101d32">
+  <meta name="theme-color" content="#091a32">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -70,6 +70,53 @@
     .contact-cta{margin:40px 0 24px;padding:24px;border:1px solid var(--line);border-radius:12px;background:var(--paper)}.contact-cta h2{margin:0 0 8px;font-size:22px;line-height:1.4}.contact-cta p{margin:0 0 14px}.contact-buttons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.contact-buttons a{display:flex;align-items:center;justify-content:center;text-align:center;min-height:48px;border-radius:7px;padding:12px;font-weight:700;text-decoration:none}.contact-phone{background:var(--navy);color:#fff}.contact-kakao{background:#fee500;color:#201b00}.contact-cta .contact-tip{margin:15px 0 0;font-size:13px;color:var(--muted)}.article-nav{display:flex;gap:16px;flex-wrap:wrap;margin:22px 0}.article-nav a{color:var(--navy);font-weight:700}.article{overflow-wrap:anywhere}.article pre{overflow-x:auto}a:focus-visible{outline:3px solid #9b7840;outline-offset:3px}
     @media(max-width:640px){.case-gallery,.contact-buttons{grid-template-columns:minmax(0,1fr)}.article .video-embed{width:calc(100% + 40px);margin-left:-20px;border-radius:0}.contact-cta{padding:18px}.article table{display:block;overflow-x:auto}}
     @media(max-width:640px){.nav{padding:14px 0;align-items:flex-start;flex-direction:column}.hero{padding:42px 0}main{padding-top:30px}}
+  
+    /* Comfortable long-form reading, matching the navy/gold homepage. */
+    :root{--navy:#0d213b;--gold:#e7bd72;--ink:#101010;--muted:#484848;--paper:#f6f6f4;--line:#dedfdd}
+    body{font-family:"Pretendard Variable",Pretendard,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#101010;line-height:1.9;letter-spacing:.015em;word-break:keep-all;overflow-wrap:anywhere}
+    .top{background:#091a32}
+    .hero{background:linear-gradient(120deg,#091a32,#1e3958);padding:64px 0}
+    .eyebrow{color:#e7bd72;letter-spacing:.055em;font-size:13px}
+    .hero h1{letter-spacing:-.008em;line-height:1.48;font-weight:800;font-size:clamp(31px,4.6vw,45px)}
+    .meta{color:#d5dce8;font-size:14px;letter-spacing:.02em}
+    main{padding:53px 0 78px}
+    .article{color:#101010;font-size:18px;font-weight:400;line-height:1.96;letter-spacing:.025em;word-break:keep-all;overflow-wrap:anywhere}
+    .article p{margin:0 0 1.3em;line-height:inherit}
+    .article h2{color:#101010;font-weight:800;font-size:27px;line-height:1.48;letter-spacing:.005em;margin:52px 0 19px;word-break:keep-all}
+    .article h3{color:#101010;font-weight:750;font-size:21px;line-height:1.55;letter-spacing:.012em;margin:34px 0 14px}
+    .article ul,.article ol{margin:1em 0 1.4em;padding-left:1.55em}
+    .article li{padding-left:.12em;margin:.36em 0}
+    .article blockquote{margin:29px 0;padding:18px 23px;line-height:1.9;color:#171717;border-left-color:#b28b4e}
+    .article blockquote p:last-child{margin-bottom:0}
+    .article th,.article td{line-height:1.8;padding:12px}
+    .article strong:not(.case-compensation){color:#101010;font-weight:750}
+    .article .case-compensation{color:#b91c1c;font-size:1.25em;font-weight:800;line-height:1.45}
+    .case-gallery{gap:22px;margin:31px 0 35px}
+    .case-gallery.single{margin:31px auto 35px}
+    .case-gallery figcaption,.video-caption{color:#454545;line-height:1.65;letter-spacing:.015em;font-size:14px}
+    .case-gallery figcaption{margin-top:10px}
+    .case-video-frame,.article .video-embed{margin-top:31px;margin-bottom:35px}
+    .case-video-frame figcaption{margin-top:10px}
+    .contact-cta{margin-top:49px;padding:28px;line-height:1.8}
+    .contact-cta h2{color:#111;letter-spacing:.005em}
+    .contact-cta p{color:#181818}
+    .contact-cta .contact-tip,.notice{color:#454545}
+    .notice{line-height:1.75}
+    @media(max-width:640px){
+      body{letter-spacing:.01em}
+      .hero{padding:44px 0}
+      .hero h1{font-size:clamp(27px,6.8vw,35px);line-height:1.48}
+      main{padding:34px 0 56px}
+      .article{font-size:16.5px;line-height:1.94;letter-spacing:.018em}
+      .article p{margin-bottom:1.25em}
+      .article h2{font-size:23px;line-height:1.52;margin:40px 0 16px}
+      .article h3{font-size:19px;line-height:1.55;margin:29px 0 13px}
+      .case-gallery,.case-gallery.single{gap:18px;margin-top:26px;margin-bottom:28px}
+      .case-video-frame,.article .video-embed{margin-top:27px;margin-bottom:29px}
+      .case-gallery figcaption,.video-caption{font-size:13px}
+      .contact-cta{padding:20px}
+    }
+
   </style>
   {% include photo-protection.html %}
 </head>
@@ -90,3 +137,4 @@
 <footer class="footer"><div class="wrap">© 즐기는 손해사정사 이동윤 · <a href="/">홈페이지</a></div></footer>
 </body>
 </html>
+

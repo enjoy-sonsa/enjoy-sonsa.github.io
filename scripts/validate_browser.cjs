@@ -48,6 +48,15 @@ const server = createServer(async (req, res) => {
           return style.color === "rgb(185, 28, 28)" && parseFloat(style.fontSize) > parseFloat(parent.fontSize) && parseInt(style.fontWeight) >= 700;
         }), "Final compensation style missing");
       };
+      const verifyArticleTypography = async () => {
+        const para=page.locator("article.article > p").first();
+        assert(await para.evaluate(el=>{
+          const s=getComputedStyle(el);
+          return s.color==="rgb(16, 16, 16)" && parseFloat(s.fontSize)>=16.5 &&
+            parseFloat(s.lineHeight)/parseFloat(s.fontSize)>=1.9 && parseFloat(s.letterSpacing)>=0.25 &&
+            parseFloat(s.marginBottom)>=19;
+        }), "Article reading typography not applied");
+      };
       const verifyPhotoProtection = async (selector) => {
         const img = page.locator(selector).first();
         assert(await img.count(), "No photo for protection test: " + selector);
@@ -69,6 +78,23 @@ const server = createServer(async (req, res) => {
       await fits("Homepage");
       await verifyPhotoProtection(".hero-portrait img");
       await verifyPhotoProtection(".case-image img");
+      assert.equal((await page.locator(".hero-copy h1 span").innerText()).trim(),"즐기는 손해사정사");
+      assert.equal((await page.locator(".hero-copy h1 em").innerText()).trim(),"이동윤");
+      assert(await page.locator(".hero-copy h1 em").evaluate(el=>{const s=getComputedStyle(el);return s.color==="rgb(237, 199, 126)"&&parseFloat(s.fontSize)>parseFloat(getComputedStyle(el.parentElement).fontSize);}));
+      assert.deepEqual(await page.locator(".about-emphasis").allTextContents(),["20년 이상","보상의 핵심"]);
+      for(const el of await page.locator(".about-emphasis").all()) assert.equal(await el.evaluate(n=>getComputedStyle(n).color),"rgb(146, 102, 33)");
+      assert.deepEqual(await page.locator(".qualification-list li").allTextContents(),["1종 손해사정사","신체손해사정사","손해평가사","건축기사"]);
+      assert.equal(await page.locator("#resources").getAttribute("href"),"https://www.youtube.com/@enjoy-sonsa");
+      assert.equal(await page.locator("#resources .youtube-icon").count(),1);
+      assert(await page.locator("#resources img").evaluate(async im=>{im.loading="eager";await im.decode();return im.naturalWidth>0;}));
+      assert(await page.locator("#resources .youtube-icon").evaluate(el=>getComputedStyle(el).backgroundColor==="rgb(255, 0, 51)"));
+      assert.deepEqual(await page.locator(".case-result strong").allTextContents(),["33,961,000원","16,090,000원","45,819,000원","33,390,000원"]);
+      assert(await page.locator(".case-result strong").first().evaluate(el=>getComputedStyle(el).color==="rgb(185, 28, 28)"));
+      if(width===390){
+        await page.setViewportSize({width:320,height:740});
+        await fits("Brand homepage at 320px");
+        await page.setViewportSize({width,height:850});
+      }
       assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
       assert.equal(await page.locator('footer a[href="https://blog.naver.com/enjoy-sonsa"]').count(),1);
       assert.equal(await page.locator('.expertise-card').count(),4);
@@ -129,6 +155,7 @@ const server = createServer(async (req, res) => {
       await page.waitForURL(origin + "/articles/2026/12/22/commercial-sidewalk-fall-liability/");
       await fits("Case detail");
       await verifyPhotoProtection("article img");
+      await verifyArticleTypography();
       await verifyCompensation("33,390,000원");
       assert.equal(await page.locator("article img").count(),11);
       assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/l68BVLShwJk"]').count(),1);
@@ -181,6 +208,7 @@ const server = createServer(async (req, res) => {
       await page.waitForURL(origin + workshopPath);
       await fits("Workshop case detail");
       await verifyPhotoProtection("article img");
+      await verifyArticleTypography();
       await verifyCompensation("45,819,000원");
       assert.equal(await page.locator("article img").count(),10);
       assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/03tLuDtq0ps"]').count(),1);
@@ -219,6 +247,7 @@ const server = createServer(async (req, res) => {
       await page.goto(origin + "/articles/2026/12/23/ski-resort-collision-liability/");
       await fits("Ski resort case detail");
       await verifyPhotoProtection("article img");
+      await verifyArticleTypography();
       await verifyCompensation("16,090,000원");
       assert.equal(await page.locator("article img").count(), 7);
       const skiVideo = page.locator("video.case-video");
@@ -245,6 +274,7 @@ const server = createServer(async (req, res) => {
       await page.waitForURL(origin+manholePath);
       await fits("Manhole case detail");
       await verifyPhotoProtection("article img");
+      await verifyArticleTypography();
       await verifyCompensation("33,961,000원");
       assert.equal(await page.locator("article img").count(),15);
       await page.locator("article img").evaluateAll(async imgs=>{for(const img of imgs){img.loading="eager";await img.decode();if(!img.naturalWidth)throw new Error("Manhole image broken");}});
@@ -277,7 +307,9 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('.contact-cta a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
       console.log("PASS "+width+"px: contractor liability archive, 15 photos, final compensation, 16:9 native CCTV, YouTube, consultation links and larger bold expertise text");
       console.log("PASS "+width+"px: homepage/profile, case thumbnails and all 4 case photo protection checks; normal text and navigation remain usable");
+      console.log("PASS "+width+"px: brand navy/gold, two gold emphases, qualifications, YouTube art/icon, case card amounts, dark enlarged article typography and paragraph spacing");
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }
 })().catch(err => { console.error(err); process.exitCode=1; });
+
