@@ -63,11 +63,20 @@ collections:
           - "후유장해"
           - "교통사고"
           - "기타 손해사정"
-      - label: "최종 손해배상금 (선택)"
+      - label: "최종 보상금 (선택)"
         name: "final_compensation"
         widget: "string"
         required: false
         hint: "예: 16,090,000원. 공개할 최종 금액을 넣으면 붉은색으로 자동 강조됩니다. 공개할 금액이 없으면 비워 두세요."
+      - label: "최종 보상금 종류 (선택)"
+        name: "final_compensation_label"
+        widget: "select"
+        options:
+          - "최종 손해배상금"
+          - "최종 후유장해보험금"
+          - "최종 지급보험금"
+        required: false
+        default: "최종 손해배상금"
       - label: "태그"
         name: "tags"
         widget: "list"

@@ -127,7 +127,7 @@
   <article class="article">
     {{ content }}
     {% assign compensation_value = page.final_compensation | default: "" | strip %}
-    {% if compensation_value != empty %}{% unless content contains 'class="case-compensation"' %}<p>최종 손해배상금: {% include article-compensation.html %}</p>{% endunless %}{% endif %}
+    {% if compensation_value != empty %}{% unless content contains 'class="case-compensation"' %}<p>{{ page.final_compensation_label | default: '최종 손해배상금' | escape }}: {% include article-compensation.html %}</p>{% endunless %}{% endif %}
     {% unless content contains 'src="https://www.youtube-nocookie.com/embed/' %}{% include article-video.html %}{% endunless %}
   </article>
   {% include article-contact.html %}

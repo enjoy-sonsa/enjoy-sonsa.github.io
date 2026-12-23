@@ -147,7 +147,7 @@ layout: null
               <p class="case-category">{{ post.category | default: "손해사정 실무 노트" | escape }}</p>
               <h3>{{ post.title | escape }}</h3>
               {% if forloop.first %}<p class="case-description">{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 118 | escape }}</p>{% endif %}
-              {% if post.final_compensation %}<div class="case-result"><span>최종 손해배상금</span><strong>{{ post.final_compensation | escape }}</strong></div>{% endif %}
+              {% if post.final_compensation %}<div class="case-result"><span>{{ post.final_compensation_label | default: '최종 손해배상금' | escape }}</span><strong>{{ post.final_compensation | escape }}</strong></div>{% endif %}
               <div class="case-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time><span>사례 읽기 <span aria-hidden="true">→</span></span></div>
             </div>
           </a>

@@ -88,7 +88,8 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator("#resources .youtube-icon").count(),1);
       assert(await page.locator("#resources img").evaluate(async im=>{im.loading="eager";await im.decode();return im.naturalWidth>0;}));
       assert(await page.locator("#resources .youtube-icon").evaluate(el=>getComputedStyle(el).backgroundColor==="rgb(255, 0, 51)"));
-      assert.deepEqual(await page.locator(".case-result strong").allTextContents(),["33,961,000원","16,090,000원","45,819,000원","33,390,000원"]);
+      assert.deepEqual(await page.locator(".case-result strong").allTextContents(),["450,472,146원","92,000,000원","약 34,700,000원","33,961,000원"]);
+      assert.deepEqual(await page.locator(".case-result > span").allTextContents(),["최종 후유장해보험금","최종 후유장해보험금","최종 손해배상금","최종 손해배상금"]);
       assert(await page.locator(".case-result strong").first().evaluate(el=>getComputedStyle(el).color==="rgb(185, 28, 28)"));
       if(width===390){
         await page.setViewportSize({width:320,height:740});
@@ -306,8 +307,56 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('.contact-cta a[href="tel:01028717188"]').count(),1);
       assert.equal(await page.locator('.contact-cta a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
       console.log("PASS "+width+"px: contractor liability archive, 15 photos, final compensation, 16:9 native CCTV, YouTube, consultation links and larger bold expertise text");
-      console.log("PASS "+width+"px: homepage/profile, case thumbnails and all 4 case photo protection checks; normal text and navigation remain usable");
+      console.log("PASS "+width+"px: homepage/profile, case thumbnails and all four existing case photo protection checks; normal text and navigation remain usable");
       console.log("PASS "+width+"px: brand navy/gold, two gold emphases, qualifications, YouTube art/icon, case card amounts, dark enlarged article typography and paragraph spacing");
+      // Three additional reviewed case posts; preserve all older regression checks.
+      await page.setViewportSize({width,height:850});
+      await page.goto(origin+"/articles/");
+      assert.equal(await page.locator(".archive-list article.post").count(),7,"Total cases should be seven");
+      await page.locator("#article-category").selectOption("후유장해");
+      assert.equal(await page.locator("article.post:visible").count(),2);
+      await page.locator("#article-category").selectOption("일상생활배상책임");
+      assert.equal(await page.locator("article.post:visible").count(),2);
+      const newCases=[
+        ["airport-moving-walkway-luggage-fracture","무빙워크","일상생활배상책임","약 34,700,000원",10,"c2BerbyJoRE"],
+        ["fall-multiple-fractures-disability","추락","후유장해","92,000,000원",13,"TgEdLpEVHyM"],
+        ["highway-collision-tetraplegia-disability","사지마비","후유장해","450,472,146원",11,"zOjf4iwuR2A"]
+      ];
+      for(const [slug,keyword,category,amount,photos,videoId] of newCases) {
+        await page.goto(origin+"/articles/");
+        await page.locator("#article-category").selectOption(category);
+        await page.getByRole("searchbox").fill(keyword);
+        const articlePath="/articles/2026/12/23/"+slug+"/";
+        const link=page.locator('article.post h2 a[href="'+articlePath+'"]');
+        assert(await link.isVisible(),"Missing new case "+slug);
+        await link.click();
+        await page.waitForURL(origin+articlePath);
+        await fits("New case "+slug);
+        await verifyPhotoProtection("article img");
+        await verifyArticleTypography();
+        await verifyCompensation(amount);
+        assert.equal(await page.locator("article img").count(),photos);
+        await page.locator("article img").evaluateAll(async imgs=>{for(const img of imgs){img.loading="eager";await img.decode();if(!img.naturalWidth)throw new Error("Broken image");}});
+        assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/'+videoId+'"]').count(),1);
+        assert.equal(await page.locator('article a[href="https://youtu.be/'+videoId+'"]').count(),1);
+        const iframeBox=await page.locator(".video-embed").boundingBox();
+        assert(iframeBox && iframeBox.x>=-1 && iframeBox.x+iframeBox.width<=width+1 && Math.abs(iframeBox.width/iframeBox.height-16/9)<0.03);
+        assert.equal(await page.locator('.contact-cta a[href="tel:01028717188"]').count(),1);
+        assert.equal(await page.locator('.contact-cta a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
+        assert.equal(await page.locator("article video").count(),0);
+        if(slug==="airport-moving-walkway-luggage-fracture"){
+          assert((await page.locator("article figcaption").first().innerText()).includes("AI 재현 이미지"));
+        }
+        if(width===390){
+          await page.setViewportSize({width:320,height:740});
+          await fits("New case 320px "+slug);
+          await verifyCompensation(amount);
+          const narrow=await page.locator(".video-embed").boundingBox();
+          assert(narrow && narrow.x>=-1 && narrow.x+narrow.width<=321 && Math.abs(narrow.width/narrow.height-16/9)<0.03);
+          await page.setViewportSize({width,height:850});
+        }
+        console.log("PASS "+width+"px new case "+slug+": "+photos+" photos, YouTube URL, responsive layout, red amount, search/category, contact and copying deterrent");
+      }
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }
