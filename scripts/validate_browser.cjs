@@ -48,8 +48,27 @@ const server = createServer(async (req, res) => {
           return style.color === "rgb(185, 28, 28)" && parseFloat(style.fontSize) > parseFloat(parent.fontSize) && parseInt(style.fontWeight) >= 700;
         }), "Final compensation style missing");
       };
+      const verifyPhotoProtection = async (selector) => {
+        const img = page.locator(selector).first();
+        assert(await img.count(), "No photo for protection test: " + selector);
+        assert(await img.evaluate(el => {
+          const ctx = new MouseEvent("contextmenu", {bubbles:true,cancelable:true,button:2});
+          const drag = new Event("dragstart", {bubbles:true,cancelable:true});
+          el.dispatchEvent(ctx);
+          el.dispatchEvent(drag);
+          const style=getComputedStyle(el);
+          return ctx.defaultPrevented && drag.defaultPrevented && !el.draggable && style.userSelect==="none";
+        }), "Photo context menu, dragging or text selection not suppressed");
+        assert(await page.locator("h1").evaluate(el => {
+          const event=new MouseEvent("contextmenu", {bubbles:true,cancelable:true,button:2});
+          el.dispatchEvent(event);
+          return !event.defaultPrevented && getComputedStyle(el).userSelect!=="none";
+        }), "Normal text/context menu must remain usable");
+      };
       await page.goto(origin + "/");
       await fits("Homepage");
+      await verifyPhotoProtection(".hero-portrait img");
+      await verifyPhotoProtection(".case-image img");
       assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
       assert.equal(await page.locator('footer a[href="https://blog.naver.com/enjoy-sonsa"]').count(),1);
       assert.equal(await page.locator('.expertise-card').count(),4);
@@ -90,6 +109,7 @@ const server = createServer(async (req, res) => {
       await page.getByRole("link",{name:"전체 보상 사례 보기"}).click();
       await page.waitForURL(origin + "/articles/");
       await fits("Article index");
+      await verifyPhotoProtection(".post-thumbnail");
       const input = page.getByRole("searchbox");
       if (previewDir && [390,1440].includes(width)) {
         await page.screenshot({path:resolve(previewDir,"cases-"+width+".png"),fullPage:true,animations:"disabled"});
@@ -108,6 +128,7 @@ const server = createServer(async (req, res) => {
       await page.locator('article.post h2 a[href="/articles/2026/12/22/commercial-sidewalk-fall-liability/"]').click();
       await page.waitForURL(origin + "/articles/2026/12/22/commercial-sidewalk-fall-liability/");
       await fits("Case detail");
+      await verifyPhotoProtection("article img");
       await verifyCompensation("33,390,000원");
       assert.equal(await page.locator("article img").count(),11);
       assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/l68BVLShwJk"]').count(),1);
@@ -159,6 +180,7 @@ const server = createServer(async (req, res) => {
       await workshopLink.click();
       await page.waitForURL(origin + workshopPath);
       await fits("Workshop case detail");
+      await verifyPhotoProtection("article img");
       await verifyCompensation("45,819,000원");
       assert.equal(await page.locator("article img").count(),10);
       assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/03tLuDtq0ps"]').count(),1);
@@ -196,6 +218,7 @@ const server = createServer(async (req, res) => {
 
       await page.goto(origin + "/articles/2026/12/23/ski-resort-collision-liability/");
       await fits("Ski resort case detail");
+      await verifyPhotoProtection("article img");
       await verifyCompensation("16,090,000원");
       assert.equal(await page.locator("article img").count(), 7);
       const skiVideo = page.locator("video.case-video");
@@ -221,6 +244,7 @@ const server = createServer(async (req, res) => {
       await manholeLink.click();
       await page.waitForURL(origin+manholePath);
       await fits("Manhole case detail");
+      await verifyPhotoProtection("article img");
       await verifyCompensation("33,961,000원");
       assert.equal(await page.locator("article img").count(),15);
       await page.locator("article img").evaluateAll(async imgs=>{for(const img of imgs){img.loading="eager";await img.decode();if(!img.naturalWidth)throw new Error("Manhole image broken");}});
@@ -252,6 +276,7 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('.contact-cta a[href="tel:01028717188"]').count(),1);
       assert.equal(await page.locator('.contact-cta a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
       console.log("PASS "+width+"px: contractor liability archive, 15 photos, final compensation, 16:9 native CCTV, YouTube, consultation links and larger bold expertise text");
+      console.log("PASS "+width+"px: homepage/profile, case thumbnails and all 4 case photo protection checks; normal text and navigation remain usable");
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }

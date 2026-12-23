@@ -1,0 +1,33 @@
+<!-- Discourage casual copying of public photos. This is not access control. -->
+<style>
+  img, picture {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-user-drag: none;
+  }
+  .case-image, .hero-portrait { -webkit-touch-callout: none; }
+  a:has(> img), a:has(> picture), a:has(> .case-image img) { -webkit-touch-callout: none; }
+</style>
+<script>
+(() => {
+  const photoSurface = (target) => {
+    if (!(target instanceof Element)) return false;
+    if (target.closest('img, picture, .case-image, .hero-portrait')) return true;
+    return target.matches('a') && !!target.querySelector(':scope > img, :scope > picture');
+  };
+  const preventPhotoAction = (event) => {
+    if (photoSurface(event.target)) event.preventDefault();
+  };
+  document.addEventListener('contextmenu', preventPhotoAction, true);
+  document.addEventListener('dragstart', preventPhotoAction, true);
+  const disableImageDragging = () => {
+    document.querySelectorAll('img').forEach((img) => img.setAttribute('draggable', 'false'));
+  };
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', disableImageDragging, { once: true });
+  } else {
+    disableImageDragging();
+  }
+})();
+</script>
