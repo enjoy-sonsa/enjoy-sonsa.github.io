@@ -12,6 +12,8 @@ on:
       - 'liability-insurance.html'
       - '_layouts/**'
       - '_includes/**'
+      - '_posts/**'
+      - 'assets/videos/**'
       - '_config.yml'
       - 'scripts/validate_browser.cjs'
       - '.github/workflows/browser-layout-test.yml'

@@ -7,14 +7,23 @@ const assert = require("node:assert/strict");
 
 const root = resolve(process.argv[2] || "_site");
 const previewDir = process.argv[3] ? resolve(process.argv[3]) : null;
-const mime = { ".html":"text/html; charset=utf-8", ".jpg":"image/jpeg", ".png":"image/png", ".webp":"image/webp", ".css":"text/css", ".js":"text/javascript", ".xml":"application/xml" };
+const mime = { ".html":"text/html; charset=utf-8", ".jpg":"image/jpeg", ".png":"image/png", ".webp":"image/webp", ".css":"text/css", ".js":"text/javascript", ".xml":"application/xml", ".mp4":"video/mp4" };
 const server = createServer(async (req, res) => {
   try {
     let file = resolve(root, "." + decodeURIComponent(new URL(req.url, "http://localhost").pathname));
     if (file !== root && !file.startsWith(root + sep)) { res.writeHead(403).end(); return; }
     if ((await stat(file)).isDirectory()) file = resolve(file, "index.html");
-    res.writeHead(200, {"Content-Type":mime[extname(file)] || "application/octet-stream"});
-    res.end(await readFile(file));
+    const body = await readFile(file);
+    const type = mime[extname(file)] || "application/octet-stream";
+    const range = /^bytes=(\d+)-(\d*)$/.exec(req.headers.range || "");
+    if (range && extname(file) === ".mp4") {
+      const start = Number(range[1]), end = Math.min(range[2] ? Number(range[2]) : body.length - 1, body.length - 1);
+      if (start > end) { res.writeHead(416, {"Content-Range":"bytes */" + body.length}).end(); return; }
+      res.writeHead(206, {"Content-Type":type, "Accept-Ranges":"bytes", "Content-Range":`bytes ${start}-${end}/${body.length}`, "Content-Length":end-start+1});
+      res.end(body.subarray(start,end+1)); return;
+    }
+    res.writeHead(200, {"Content-Type":type, "Content-Length":body.length, ...(extname(file)===".mp4" ? {"Accept-Ranges":"bytes"} : {})});
+    res.end(body);
   } catch { res.writeHead(404).end("Not found"); }
 });
 (async () => {
@@ -87,7 +96,33 @@ const server = createServer(async (req, res) => {
       await fits("Case detail");
       assert.equal(await page.locator("article img").count(),11);
       assert.equal(await page.locator('iframe[src="https://www.youtube-nocookie.com/embed/l68BVLShwJk"]').count(),1);
-      assert.equal(await page.locator('iframe[src*="drive.google.com"]').count(),1);
+      assert.equal(await page.locator('iframe[src*="drive.google.com"]').count(),0);
+      const cctv = page.locator("video.case-video");
+      assert.equal(await cctv.count(),1);
+      await cctv.scrollIntoViewIfNeeded();
+      const bounds = await cctv.boundingBox();
+      assert(bounds && bounds.x >= 0 && bounds.x + bounds.width <= width + 1, "CCTV outside viewport");
+      assert(Math.abs(bounds.width / bounds.height - 16/9) < 0.03, "CCTV ratio is not 16:9");
+      assert(await cctv.evaluate(v => v.controls && v.playsInline && getComputedStyle(v).objectFit === "contain"));
+      assert.equal(await cctv.locator('source[src="/assets/videos/sidewalk-fall/cctv.mp4"]').count(),1);
+      assert.equal(await page.locator('a[href="https://drive.google.com/file/d/1mKEzr3gPZs2TK7CfnN7N_fwIvQ0yOgzK/view"]').count(),1);
+      const response = await page.request.get(origin+"/assets/videos/sidewalk-fall/cctv.mp4",{headers:{Range:"bytes=0-1023"}});
+      assert.equal(response.status(),206);
+      assert.equal((await response.body()).length,1024);
+      if (await cctv.evaluate(v => v.canPlayType('video/mp4; codecs="avc1.64001f"') !== "")) {
+        await cctv.evaluate(v => { v.muted=true; v.load(); });
+        await page.waitForFunction(() => document.querySelector("video.case-video").readyState >= 1);
+        assert.deepEqual(await cctv.evaluate(v=>[v.videoWidth,v.videoHeight]),[1280,720]);
+        await cctv.evaluate(v=>v.play());
+        await page.waitForFunction(()=>document.querySelector("video.case-video").currentTime>0.1);
+        await cctv.evaluate(v=>v.pause());
+      } else console.log("MP4 codec unavailable in this test browser; range delivery and layout verified.");
+      if (width===390) {
+        await page.setViewportSize({width:320,height:740});
+        const narrow = await cctv.boundingBox();
+        assert(narrow && narrow.x>=0 && narrow.x+narrow.width<=321 && Math.abs(narrow.width/narrow.height-16/9)<0.03);
+        await page.setViewportSize({width,height:850});
+      }
       const gallery = page.locator(".case-gallery").first();
       const columns = await gallery.evaluate(el => getComputedStyle(el).gridTemplateColumns.split(" ").length);
       assert.equal(columns, width <= 640 ? 1 : 2);

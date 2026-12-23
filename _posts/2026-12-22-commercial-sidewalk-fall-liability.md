@@ -1,6 +1,7 @@
 ---
 title: "상가 앞 보행로 침하 사고, 건물주 책임과 손해배상은 어떻게 판단할까?"
 date: 2026-12-22T15:00:00+09:00
+last_modified_at: 2026-12-23
 description: "상가 건물 앞 사유지 보행로에서 발생한 양측 발목 골절 사고를 통해 시설물 관리 책임, CCTV 영상, 피해자 과실 및 후유장해 손해배상 쟁점을 살펴봅니다."
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/sidewalk-fall/photo-14.jpg
@@ -24,10 +25,10 @@ tags:
 사고는 상가 건물 앞 보행로에서 발생했습니다. 피해자는 보행 중 바닥이 낮아지고 경사가 형성된 구간에서 발목을 접질리며 넘어졌다고 설명했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sidewalk-fall/photo-14.jpg" alt="사고 현장 보행로 상태 1" width="847" height="555" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 1</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-15.jpg" alt="사고 현장 보행로 상태 2" width="852" height="570" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 2</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-16.jpg" alt="사고 현장 보행로 상태 3" width="852" height="567" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 3</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-17.jpg" alt="사고 현장 보행로 상태 4" width="848" height="565" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 4</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-14.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 1" width="847" height="555" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 1</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-15.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 2" width="852" height="570" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 2</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-16.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 3" width="852" height="567" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 3</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-17.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 4" width="848" height="565" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 4</figcaption></figure>
 </div>
 
 보행로 사고에서는 먼저 해당 구간이 공공도로인지, 상가 건물의 대지 안에 설치된 사유지 보행로인지 구분할 필요가 있습니다. 공공시설물 사고와 사유지 시설물 사고는 책임을 검토할 상대방과 적용될 수 있는 법적 근거, 보험 담보가 달라질 수 있기 때문입니다.
@@ -45,10 +46,10 @@ tags:
 피해자는 우측 발목에 관혈적 정복 및 금속판·강선 고정술을 받았고, 좌측 발목에는 골절 정복과 인대 봉합술(MBO)을 받았습니다. 이후 입원 치료와 재활을 이어갔습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sidewalk-fall/photo-03.jpg" alt="부상 및 수술 관련 자료 1" width="400" height="672" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 1</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-05.jpg" alt="부상 및 수술 관련 자료 2" width="400" height="599" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 2</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-06.jpg" alt="부상 및 수술 관련 자료 3" width="400" height="455" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 3</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-07.jpg" alt="부상 및 수술 관련 자료 4" width="400" height="576" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 4</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-03.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 1" width="400" height="672" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 1</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-05.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 2" width="400" height="599" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 2</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-06.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 3" width="400" height="455" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 3</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-07.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 4" width="400" height="576" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 4</figcaption></figure>
 </div>
 
 사고와 부상 사이의 인과관계를 검토할 때에는 진단명만 보는 것이 아니라 사고 직후 작성된 초진기록, 영상검사 판독, 치료 과정 및 의료진의 소견을 함께 확인해야 합니다. 특히 사고 전 동일 부위의 질환이나 손상 이력이 있다면 기존 상태와 이번 사고로 새롭게 발생하거나 악화된 부분을 구분하는 작업이 중요합니다.
@@ -65,18 +66,13 @@ tags:
 
 아래 영상은 사고 당시 상황을 확인하기 위한 자료입니다.
 
-<div class="video-embed">
-  <iframe
-    src="https://drive.google.com/file/d/1mKEzr3gPZs2TK7CfnN7N_fwIvQ0yOgzK/preview"
-    title="상가 앞 보행로 침하 사고 CCTV 영상"
-    loading="lazy"
-    allow="autoplay"
-    allowfullscreen
-    referrerpolicy="strict-origin-when-cross-origin"
-    style="position:absolute;inset:0;width:100%;height:100%;border:0;">
-  </iframe>
-</div>
-<p style="font-size:13px;color:#637083;text-align:center;">사고 당시 CCTV 영상 · 영상은 Google Drive에서 제공됩니다.</p>
+<figure class="case-video-frame">
+  <video class="case-video" controls playsinline preload="metadata" width="1280" height="720" aria-label="상가 앞 보행로 침하 사고 CCTV 영상">
+    <source src="/assets/videos/sidewalk-fall/cctv.mp4" type="video/mp4">
+    이 브라우저에서는 동영상을 재생할 수 없습니다.
+  </video>
+  <figcaption class="video-caption">사고 당시 CCTV 영상 · <a href="https://drive.google.com/file/d/1mKEzr3gPZs2TK7CfnN7N_fwIvQ0yOgzK/view" target="_blank" rel="noopener noreferrer">Google Drive에서 영상 보기</a></figcaption>
+</figure>
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/sidewalk-fall/photo-10.jpg" alt="사고 당시 CCTV 정지 화면" width="600" height="389" loading="lazy" decoding="async"><figcaption>사고 당시 CCTV 정지 화면</figcaption></figure>

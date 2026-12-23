@@ -33,6 +33,7 @@ class Page(HTMLParser):
         self.links, self.images, self.frames, self.canonicals, self.structured = [], [], [], [], []
         self.in_json = False
         self.buffer = ""
+        self.videos, self.sources = [], []
         self.feed(html)
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
@@ -42,6 +43,10 @@ class Page(HTMLParser):
             self.images.append(attrs["src"])
         if tag == "iframe" and "src" in attrs:
             self.frames.append(attrs["src"])
+        if tag == "video":
+            self.videos.append(attrs)
+        if tag == "source" and attrs.get("type") == "video/mp4":
+            self.sources.append(attrs.get("src", ""))
         if tag == "link" and attrs.get("rel") == "canonical":
             self.canonicals.append(attrs.get("href"))
         if tag == "script" and attrs.get("type") == "application/ld+json":
@@ -57,6 +62,36 @@ class Page(HTMLParser):
                 self.structured.append(json.loads(self.buffer))
             except ValueError as exc:
                 fail("Invalid JSON-LD: " + str(exc))
+
+def check_public_jpeg(file):
+    """Reject EXIF/XMP, IPTC, comments and unknown APP metadata in published JPEGs.
+    JFIF, ICC and Adobe colour tags may be retained for correct display.
+    Check the markers before the first image scan, without altering the evidence.
+    """
+    data = file.read_bytes()
+    if not data.startswith(b"\xff\xd8"):
+        fail("Invalid JPEG: " + str(file.relative_to(root)))
+        return
+    i = 2
+    while i + 4 <= len(data) and data[i] == 0xff:
+        while i < len(data) and data[i] == 0xff:
+            i += 1
+        if i >= len(data):
+            break
+        marker = data[i]
+        i += 1
+        if marker in (0xda, 0xd9):
+            return
+        if marker == 0x01 or 0xd0 <= marker <= 0xd7:
+            continue
+        length = int.from_bytes(data[i:i + 2], "big")
+        if length < 2 or i + length > len(data):
+            fail("Malformed JPEG marker: " + str(file.relative_to(root)))
+            return
+        if marker == 0xfe or (0xe0 <= marker <= 0xef and marker not in (0xe0, 0xe2, 0xee)):
+            fail("Private or unexpected JPEG metadata (review public copy): " + str(file.relative_to(root)))
+            return
+        i += length
 
 sitemap = root / "sitemap.xml"
 text = sitemap.read_text(encoding="utf-8")
@@ -107,10 +142,24 @@ for file in article_files:
             fail("Video template appeared as escaped code instead of embedded HTML")
         if len(page.images) != 11:
             fail("Existing case must include its 11 approved photos")
+        if len(page.videos) != 1 or not all(k in page.videos[0] for k in ("controls", "playsinline")):
+            fail("Existing case requires a single inline CCTV player")
+        if page.sources != ["/assets/videos/sidewalk-fall/cctv.mp4"]:
+            fail("Approved CCTV web video source missing or duplicated")
+        if "https://drive.google.com/file/d/1mKEzr3gPZs2TK7CfnN7N_fwIvQ0yOgzK/view" not in page.links:
+            fail("Original CCTV fallback link missing")
+        if any("drive.google.com" in src for src in page.frames):
+            fail("CCTV should not use the third-party iframe")
+    for src in page.sources:
+        path = local_path(src, page_path)
+        if not path or not file_for(path).is_file():
+            fail("Missing published video: " + src)
     for src in page.images:
         path = local_path(src, page_path)
         if path and not file_for(path).is_file():
             fail("Missing article image: " + src)
+        elif path and Path(path).suffix.lower() in (".jpg", ".jpeg"):
+            check_public_jpeg(file_for(path))
 
 for path in ("/", "/articles/"):
     page = Page(file_for(path).read_text(encoding="utf-8"))
