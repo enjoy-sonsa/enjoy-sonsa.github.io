@@ -69,11 +69,6 @@ tags: [개인보험, 후유장해보험금, 상해후유장해, 추락사고, �
 
 이에 환자의 진료 경과를 알고 있는 주치의의 추가 소견을 확보했습니다. 관절면을 침범한 골절 형태, 향후 외상성 관절염의 가능성과 기존 골밀도 관련 치료 이력, 척추체 변형 등을 자료에 근거해 검토하고 보험사 의견에 대응했습니다.
 
-<div class="case-gallery">
-  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-12.jpg" alt="손해사정 확인서" width="400" height="251" loading="lazy" decoding="async"><figcaption>손해사정 확인서</figcaption></figure>
-  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-13.jpg" alt="후유장해보험금 지급 관련 화해계약서" width="400" height="219" loading="lazy" decoding="async"><figcaption>후유장해보험금 지급 관련 화해계약서</figcaption></figure>
-</div>
-
 ## 5. 최종 후유장해보험금 수령 결과
 
 보험사별 약관과 평가자료를 바탕으로 조정된 지급 결과는 다음과 같습니다.
@@ -87,6 +82,11 @@ tags: [개인보험, 후유장해보험금, 상해후유장해, 추락사고, �
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-11.jpg" alt="보험금 산정 결과 안내 자료 (일부 보험)" width="399" height="479" loading="lazy" decoding="async"><figcaption>보험금 산정 결과 안내 자료 (일부 보험)</figcaption></figure>
+</div>
+
+<div class="case-gallery">
+  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-12.jpg" alt="손해사정 확인서" width="400" height="251" loading="lazy" decoding="async"><figcaption>손해사정 확인서</figcaption></figure>
+  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-13.jpg" alt="후유장해보험금 지급 관련 화해계약서" width="400" height="219" loading="lazy" decoding="async"><figcaption>후유장해보험금 지급 관련 화해계약서</figcaption></figure>
 </div>
 
 ## 6. 다발성 골절과 후유장해보험금에서 확인할 실무 쟁점
