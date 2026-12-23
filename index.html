@@ -148,7 +148,7 @@ layout: null
               <h3>{{ post.title | escape }}</h3>
               {% if forloop.first %}<p class="case-description">{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 118 | escape }}</p>{% endif %}
               {% if post.final_compensation %}<div class="case-result"><span>{{ post.final_compensation_label | default: '최종 손해배상금' | escape }}</span><strong>{{ post.final_compensation | escape }}</strong></div>{% endif %}
-              <div class="case-meta"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time><span>사례 읽기 <span aria-hidden="true">→</span></span></div>
+              <div class="case-meta"><span>사례 읽기 <span aria-hidden="true">→</span></span></div>
             </div>
           </a>
         </article>

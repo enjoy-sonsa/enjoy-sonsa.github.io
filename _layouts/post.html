@@ -64,6 +64,7 @@
     .hero{background:linear-gradient(115deg,#101d32,#243c5d);color:#fff;padding:58px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.13em}.hero h1{font-size:clamp(29px,5vw,44px);line-height:1.35;letter-spacing:-.04em;margin:12px 0}.meta{font-size:13px;color:#c5cfdd;margin-top:18px}
     main{padding:42px 0 70px}.article{font-size:16px}.article h2{font-size:25px;line-height:1.4;margin:42px 0 12px}.article h3{font-size:19px;margin:28px 0 8px}.article img{max-width:100%;height:auto}.article blockquote{margin:22px 0;padding:14px 20px;border-left:4px solid var(--gold);background:#faf8f3}.article table{width:100%;border-collapse:collapse}.article th,.article td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.article th{background:var(--paper)}
     .article .case-compensation{color:#b91c1c;font-size:1.25em;font-weight:800;line-height:1.35;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+    .article-registration{font-size:12px;color:var(--muted);margin:24px 0 0;line-height:1.7}
     .notice{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:45px}.footer{background:#0b1525;color:#aeb8c7;padding:22px 0;font-size:12px}
     .article .video-embed{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;margin:24px 0}.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-caption{font-size:13px;color:var(--muted);text-align:center}.case-video-frame{margin:24px 0;max-width:100%}.article .case-video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:10px}.case-video-frame figcaption{margin-top:8px}.case-video-frame a{color:var(--navy);text-underline-offset:3px}
     .case-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.case-gallery.single{grid-template-columns:minmax(0,1fr);max-width:650px;margin:24px auto}.case-gallery figure{margin:0;min-width:0;align-self:start}.case-gallery img{display:block;width:auto;max-width:100%;height:auto;margin:auto;border-radius:5px}.case-gallery figcaption{text-align:center;font-size:13px;color:var(--muted);margin-top:6px}
@@ -122,7 +123,7 @@
 </head>
 <body>
 <header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="/articles/">보상 사례 전체 보기</a></div></header>
-<section class="hero"><div class="wrap"><div class="eyebrow">{{ page.category | default: "손해사정 실무 노트" | escape }}</div><h1>{{ page.title | escape }}</h1><div class="meta">즐기는 손해사정사 이동윤 · {{ page.date | date: "%Y년 %-m월 %-d일" }}</div></div></section>
+<section class="hero"><div class="wrap"><div class="eyebrow">{{ page.category | default: "손해사정 실무 노트" | escape }}</div><h1>{{ page.title | escape }}</h1><div class="meta">즐기는 손해사정사 이동윤{% if page.content_type == "information" %} · 등록일 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>{% if page.last_modified_at %}{% assign published_day = page.date | date: "%Y-%m-%d" %}{% assign modified_day = page.last_modified_at | date: "%Y-%m-%d" %}{% if modified_day != published_day %} · 최종 수정일 <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y년 %-m월 %-d일" }}</time>{% endif %}{% endif %}{% endif %}</div></div></section>
 <main class="wrap">
   <article class="article">
     {{ content }}
@@ -132,6 +133,7 @@
   </article>
   {% include article-contact.html %}
   <nav class="article-nav" aria-label="게시글 이동"><a href="/articles/">← 보상 사례 전체 보기</a><a href="/">홈페이지</a></nav>
+  {% unless page.content_type == "information" %}<p class="article-registration">홈페이지 등록일: <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time></p>{% endunless %}
   <p class="notice">이 글은 일반적인 정보 제공을 위한 자료입니다. 개별 사고의 책임과 보험금 지급 여부는 구체적인 사실관계, 증빙자료 및 보험약관에 따라 달라질 수 있습니다.</p>
 </main>
 <footer class="footer"><div class="wrap">© 즐기는 손해사정사 이동윤 · <a href="/">홈페이지</a></div></footer>

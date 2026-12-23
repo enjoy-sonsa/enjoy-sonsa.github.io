@@ -64,7 +64,7 @@ permalink: /articles/
         <article class="post" data-category="{{ post.category | escape }}" data-tags="{{ post.tags | join: ' ' | escape }}">
           {% if post.thumbnail %}<a href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}"><img class="post-thumbnail" src="{{ post.thumbnail | relative_url | escape }}" alt="" loading="lazy" decoding="async"></a>{% endif %}
           <div>
-            {% if post.category %}<span class="category">{{ post.category | escape }} · </span>{% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+            {% if post.category %}<span class="category">{{ post.category | escape }}</span>{% endif %}{% if post.content_type == "information" %}{% if post.category %} · {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">등록일 {{ post.date | date: "%Y.%m.%d" }}</time>{% endif %}
             <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
             <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}</p>
           </div>
