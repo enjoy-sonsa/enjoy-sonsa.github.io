@@ -5,6 +5,7 @@ description: "고속도로 재포장 작업 중 화물차 추돌로 경추 골�
 category: "후유장해"
 thumbnail: /assets/images/highway-collision-tetraplegia-disability/photo-03.jpg
 youtube_url: https://youtu.be/zOjf4iwuR2A
+youtube_published_at: "2026-10-01"
 final_compensation: "450,472,146원"
 final_compensation_label: "최종 후유장해보험금"
 tags: [교통사고, 고속도로 추돌, 사지마비, 경부 척수 손상, 경추 골절, 개인보험, 상해후유장해, ADLs, 영구장해, 후유장해보험금]
