@@ -412,3 +412,9 @@ body { color:var(--ink); line-height:1.78; letter-spacing:.005em; }
 .home-page .case-description{color:#191919;letter-spacing:.018em;line-height:1.85}
 
 .home-page .about-heading .about-emphasis{color:#926621;font-weight:800}
+
+/* Online consultation: visible only after configured and enabled. */
+.contact-actions .contact-online{background:#087b40;color:#fff;justify-content:space-between;border:1px solid #087b40}
+.contact-actions .contact-online:hover{background:#066c38}
+.contact-actions .contact-privacy{margin:1px 0 0;font-size:13px;line-height:1.65;color:#e4eaf0}
+.contact-privacy a,.footer-bottom a{text-decoration:underline;text-underline-offset:3px}
