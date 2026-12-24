@@ -6,6 +6,7 @@ final_compensation: "16,090,000원"
 category: "일상생활배상책임"
 thumbnail: /assets/images/ski-resort-collision/accident-reconstruction.webp
 youtube_url: https://youtu.be/ZnYnjc6y1io
+youtube_published_at: "2026-11-05"
 tags:
   - 스키장 충돌사고
   - 스노보드 사고
