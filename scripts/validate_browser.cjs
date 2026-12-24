@@ -1,13 +1,39 @@
 // Browser smoke checks for the locally built site; never contact external services.
 const { chromium } = require("playwright");
 const { createServer } = require("node:http");
-const { readFile, stat, mkdir } = require("node:fs/promises");
+const { readFile, readdir, stat, mkdir } = require("node:fs/promises");
 const { resolve, extname, sep } = require("node:path");
 const assert = require("node:assert/strict");
 
 const root = resolve(process.argv[2] || "_site");
 const previewDir = process.argv[3] ? resolve(process.argv[3]) : null;
 const mime = { ".html":"text/html; charset=utf-8", ".jpg":"image/jpeg", ".png":"image/png", ".webp":"image/webp", ".css":"text/css", ".js":"text/javascript", ".xml":"application/xml", ".mp4":"video/mp4" };
+// Independently derive the most recent linked cases from the source front matter.
+async function expectedVideoCases() {
+  const dir = resolve("_posts");
+  const filenames = await readdir(dir);
+  const posts = [];
+  for (const name of filenames) {
+    const parts = /^(\d{4})-(\d{2})-(\d{2})-(.+)\.md$/.exec(name);
+    if (!parts) continue;
+    const source = await readFile(resolve(dir, name), "utf8");
+    const front = /^---\r?\n([\s\S]*?)\r?\n---(?:\r?\n|$)/.exec(source)?.[1];
+    if (!front) continue;
+    const field = key => {
+      const line = new RegExp("^" + key + ":[ \\t]*(.*?)[ \\t]*$", "m").exec(front)?.[1] || "";
+      return line.replace(/^(["'])(.*)\1$/, "$2").trim();
+    };
+    const date = field("youtube_published_at");
+    if (!field("youtube_url") || !/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
+    if (field("published") === "false") continue;
+    posts.push({
+      date, url: "/articles/" + parts[1] + "/" + parts[2] + "/" + parts[3] + "/" + parts[4] + "/",
+      amount: field("final_compensation"),
+      label: field("final_compensation_label") || "최종 손해배상금"
+    });
+  }
+  return posts.sort((a,b) => b.date.localeCompare(a.date) || a.url.localeCompare(b.url)).slice(0,4);
+}
 const server = createServer(async (req, res) => {
   try {
     let file = resolve(root, "." + decodeURIComponent(new URL(req.url, "http://localhost").pathname));
@@ -31,6 +57,8 @@ const server = createServer(async (req, res) => {
   const origin = "http://127.0.0.1:" + server.address().port;
   let browser;
   try {
+    const expectedHomeCases = await expectedVideoCases();
+    assert.equal(expectedHomeCases.length, 4, "Four linked cases with verified publication dates are required");
     browser = await chromium.launch({ headless: true });
     for (const width of [390, 768, 1440]) {
       const page = await browser.newPage({ viewport:{ width, height:850 } });
@@ -88,8 +116,9 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator("#resources .youtube-icon").count(),1);
       assert(await page.locator("#resources img").evaluate(async im=>{im.loading="eager";await im.decode();return im.naturalWidth>0;}));
       assert(await page.locator("#resources .youtube-icon").evaluate(el=>getComputedStyle(el).backgroundColor==="rgb(255, 0, 51)"));
-      assert.deepEqual(await page.locator(".case-result strong").allTextContents(),["450,472,146원","92,000,000원","약 34,700,000원","33,961,000원"]);
-      assert.deepEqual(await page.locator(".case-result > span").allTextContents(),["최종 후유장해보험금","최종 후유장해보험금","최종 손해배상금","최종 손해배상금"]);
+      assert.deepEqual(await page.locator(".case-highlights a.case-link").evaluateAll(links => links.map(a=>a.getAttribute("href"))), expectedHomeCases.map(p=>p.url), "Homepage must show the four latest linked videos by publication date");
+      assert.deepEqual(await page.locator(".case-result strong").allTextContents(),expectedHomeCases.filter(p=>p.amount).map(p=>p.amount));
+      assert.deepEqual(await page.locator(".case-result > span").allTextContents(),expectedHomeCases.filter(p=>p.amount).map(p=>p.label));
       assert(await page.locator(".case-result strong").first().evaluate(el=>getComputedStyle(el).color==="rgb(185, 28, 28)"));
       if(width===390){
         await page.setViewportSize({width:320,height:740});
@@ -200,7 +229,9 @@ const server = createServer(async (req, res) => {
       console.log("PASS " + width + "px: redesigned homepage, internal guide links, searchable archive, article, images, video embeds, contact buttons; no horizontal overflow");
       await page.goto(origin + "/articles/");
       await fits("Article index after loading cases");
-      assert.equal(await page.locator(".archive-list article.post h2 a").first().getAttribute("href"), featuredPath, "Featured case does not match newest archive case");
+      const archivePaths = await page.locator(".archive-list article.post h2 a").evaluateAll(links => links.map(a=>a.getAttribute("href")));
+      assert(archivePaths.includes(featuredPath), "Featured video-linked case must remain in the full archive");
+      assert(expectedHomeCases.every(p=>archivePaths.includes(p.url)), "Homepage cases must remain accessible in the full archive");
       await page.getByRole("searchbox").fill("작업발판");
       const workshopPath = "/articles/2026/12/23/workshop-platform-slip-liability/";
       const workshopLink = page.locator('article.post h2 a[href="/articles/2026/12/23/workshop-platform-slip-liability/"]');
@@ -312,11 +343,11 @@ const server = createServer(async (req, res) => {
       // Three additional reviewed case posts; preserve all older regression checks.
       await page.setViewportSize({width,height:850});
       await page.goto(origin+"/articles/");
-      assert.equal(await page.locator(".archive-list article.post").count(),7,"Total cases should be seven");
+      assert(await page.locator(".archive-list article.post").count()>=7,"All seven existing cases must remain available");
       await page.locator("#article-category").selectOption("후유장해");
-      assert.equal(await page.locator("article.post:visible").count(),2);
+      assert(await page.locator("article.post:visible").count()>=2);
       await page.locator("#article-category").selectOption("일상생활배상책임");
-      assert.equal(await page.locator("article.post:visible").count(),2);
+      assert(await page.locator("article.post:visible").count()>=2);
       const newCases=[
         ["airport-moving-walkway-luggage-fracture","무빙워크","일상생활배상책임","약 34,700,000원",10,"c2BerbyJoRE"],
         ["fall-multiple-fractures-disability","추락","후유장해","92,000,000원",13,"TgEdLpEVHyM"],
