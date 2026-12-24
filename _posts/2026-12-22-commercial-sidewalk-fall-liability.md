@@ -7,6 +7,7 @@ final_compensation: "33,390,000원"
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/sidewalk-fall/photo-14.jpg
 youtube_url: https://youtu.be/l68BVLShwJk
+youtube_published_at: "2026-12-10"
 tags:
   - 상가 보행로 사고
   - 보행로 침하
