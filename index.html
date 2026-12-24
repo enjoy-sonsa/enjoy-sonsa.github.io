@@ -136,7 +136,7 @@ layout: null
         <div><h2>실제 보상 사례</h2><p>최근 공개한 유튜브 영상과 연결된 실제 보상 사례입니다.</p></div>
         <a class="text-link" href="/articles/">전체 보상 사례 보기 <span aria-hidden="true">→</span></a>
       </div>
-      {% assign recent_posts = site.posts | where_exp: "post", "post.youtube_url and post.youtube_url != empty" | where_exp: "post", "post.youtube_published_at and post.youtube_published_at != empty" | sort: "youtube_published_at" | reverse %}
+      {% assign recent_posts = site.posts | where_exp: "post", "post.youtube_url != nil" | where_exp: "post", "post.youtube_url != empty" | where_exp: "post", "post.youtube_published_at != nil" | where_exp: "post", "post.youtube_published_at != empty" | sort: "youtube_published_at" | reverse %}
       {% if recent_posts.size > 0 %}
       <div class="case-highlights">
         {% for post in recent_posts limit: 4 %}
