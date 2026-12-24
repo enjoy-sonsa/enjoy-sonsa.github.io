@@ -91,6 +91,12 @@ collections:
         required: false
         hint: "유튜브 공유 링크 또는 watch?v= 주소를 붙여넣으면 글 하단에 영상이 자동으로 나타납니다."
         pattern: ['^https://(youtu\.be/[A-Za-z0-9_-]{11}([?#].*)?|(www\.)?youtube\.com/watch\?v=[A-Za-z0-9_-]{11}([&#].*)?|www\.youtube\.com/shorts/[A-Za-z0-9_-]{11}([?#].*)?)$', "유튜브 공유 링크 또는 일반 영상 주소를 입력해 주세요."]
+      - label: "유튜브 영상 공개일 (선택)"
+        name: "youtube_published_at"
+        widget: "string"
+        required: false
+        hint: "유튜브 스튜디오에서 확인한 실제 공개일(YYYY-MM-DD)을 입력하세요. 첫 화면은 영상 공개일이 가장 최근인 연계 사례 4개를 표시합니다. 글 게시일과는 별개입니다."
+        pattern: ['^[0-9]{4}-(0[1-9]|1[0-2])-(0[1-9]|[12][0-9]|3[01])$', "YYYY-MM-DD 형식의 공개일을 입력해 주세요."]
       - label: "본문"
         name: "body"
         widget: "markdown"
