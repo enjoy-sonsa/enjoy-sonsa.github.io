@@ -357,6 +357,32 @@ const server = createServer(async (req, res) => {
         }
         console.log("PASS "+width+"px new case "+slug+": "+photos+" photos, YouTube URL, responsive layout, red amount, search/category, contact and copying deterrent");
       }
+      // Online consultation and privacy: do not load the external form during CI.
+      await page.goto(origin+"/");
+      if (await page.locator('#contact a.contact-online').count()) {
+        await page.locator('#contact a.contact-online').click();
+        await page.waitForURL(origin+"/consultation.html");
+        await fits("Online consultation");
+        const online=page.locator('main a[href="https://naver.me/xfbqvGF3"]');
+        assert.equal(await online.count(),1);
+        assert(await online.isVisible());
+        assert(await online.evaluate(el=>el.getBoundingClientRect().height>=44));
+        assert.equal(await page.locator('main a[href="tel:01028717188"]').count(),1);
+        assert.equal(await page.locator('main a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
+        await page.locator('main a[href="/privacy.html"]').click();
+        await page.waitForURL(origin+"/privacy.html");
+        await fits("Privacy policy");
+        assert((await page.locator("main").innerText()).includes("30일"));
+        assert((await page.locator("main").innerText()).includes("개인정보 처리방침"));
+        if(width===390){
+          await page.setViewportSize({width:320,height:740});
+          await fits("Privacy policy 320px");
+          await page.goto(origin+"/consultation.html");
+          await fits("Online consultation 320px");
+          await page.setViewportSize({width,height:850});
+        }
+        console.log("PASS "+width+"px: consultation and privacy links, touch target and responsive layout");
+      }
       await page.close();
     }
   } finally { if (browser) await browser.close(); server.close(); }

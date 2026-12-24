@@ -2,9 +2,11 @@ name: Validate responsive layout (test branch)
 
 on:
   push:
-    branches: [cms-admin-test]
+    branches: [cms-admin-test, 'review/**']
     paths:
       - 'index.html'
+      - 'consultation.html'
+      - 'privacy.html'
       - 'articles/**'
       - 'assets/css/**'
       - '_data/**'

@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - cms-admin-test
+      - 'review/**'
   workflow_dispatch:
 
 permissions:

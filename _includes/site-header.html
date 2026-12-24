@@ -8,6 +8,6 @@
       <a href="/#about">전문가 소개</a>
       <a href="/#faq">자주 묻는 질문</a>
     </nav>
-    <a class="header-cta" href="/#contact">상담 안내 <span aria-hidden="true">↗</span></a>
+    <a class="header-cta" href="{% if site.data.consultation.enabled and site.data.consultation.form_url != empty %}/consultation.html{% else %}/#contact{% endif %}">상담 안내 <span aria-hidden="true">↗</span></a>
   </div>
 </header>

@@ -1,4 +1,4 @@
-# 공식 계약 문서 확인 및 실제 응답 링크 검증 후에만 true로 변경합니다.
-enabled: false
-form_url: ""
-effective_date: ""
+# 네이버 폼 응답 링크 및 메일 알림 검증 완료 후 활성화합니다.
+enabled: true
+form_url: "https://naver.me/xfbqvGF3"
+effective_date: "2026년 12월 24일"

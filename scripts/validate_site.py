@@ -265,13 +265,25 @@ for path in paths:
         fail("Incorrect canonical for public page: " + path)
     if not page.structured:
         fail("Missing structured data: " + path)
-    if path not in ("/", "/articles/"):
+    if path not in ("/", "/articles/", "/privacy.html", "/consultation.html"):
         article = next((node for node in page.structured if isinstance(node, dict) and node.get("@type") == "Article"), {})
         author = article.get("author", {})
         if author.get("@id") != person_id or author.get("name") != "이동윤":
             fail("Author entity mismatch: " + path)
         if path in public_article_paths and not any(node.get("@type") == "BreadcrumbList" for node in page.structured if isinstance(node, dict)):
             fail("Missing case breadcrumb data: " + path)
+
+if "/consultation.html" in paths:
+    consultation = Page(file_for("/consultation.html").read_text(encoding="utf-8"))
+    for link in ("https://naver.me/xfbqvGF3", "tel:01028717188", "https://pf.kakao.com/_IBZAxj/chat", "/privacy.html"):
+        if link not in consultation.links:
+            fail("Missing consultation page link: " + link)
+    if "/privacy.html" not in paths:
+        fail("Privacy policy missing from sitemap")
+    for path in ["/", "/liability-insurance.html", "/facility-liability.html", "/public-facility-liability.html", "/workers-compensation-liability.html"] + sorted(public_article_paths):
+        page = Page(file_for(path).read_text(encoding="utf-8"))
+        if "/consultation.html" not in page.links or "/privacy.html" not in page.links:
+            fail("Missing consultation or privacy link on " + path)
 
 home = Page(file_for("/").read_text(encoding="utf-8"))
 home_graph = [node for schema in home.structured if isinstance(schema, dict) for node in schema.get("@graph", [])]
