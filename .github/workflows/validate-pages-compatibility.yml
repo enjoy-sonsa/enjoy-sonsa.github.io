@@ -1,0 +1,19 @@
+name: Validate GitHub Pages compatibility (test branch)
+on:
+  push:
+    branches: [cms-admin-test]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pages-compatibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build with the GitHub Pages production Jekyll version
+        uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Verify the generated homepage
+        run: test -s _site/index.html
