@@ -207,6 +207,8 @@ layout: null
       <div class="contact-actions">
         <a class="button contact-phone" href="tel:01028717188">전화 상담 <strong>010-2871-7188</strong></a>
         <a class="button contact-kakao" href="https://pf.kakao.com/_IBZAxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 채널 1:1 상담 <span aria-hidden="true">↗</span></a>
+        {% if site.data.consultation.enabled and site.data.consultation.form_url != empty %}<a class="button contact-online" href="{{ site.data.consultation.form_url | escape }}" target="_blank" rel="noopener noreferrer">온라인 상담 신청 <span aria-hidden="true">↗</span></a>{% endif %}
+        {% if site.data.consultation.enabled and site.data.consultation.form_url != empty %}<p class="contact-privacy"><a href="/privacy.html">개인정보 처리방침</a> · 온라인 양식에는 진단명 또는 의무기록을 입력하지 마세요.</p>{% endif %}
       </div>
     </div>
   </section>
