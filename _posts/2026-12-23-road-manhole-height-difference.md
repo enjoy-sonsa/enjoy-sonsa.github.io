@@ -5,6 +5,7 @@ description: "보도블록 교체공사 중 부직포에 가려진 맨홀 단차
 category: "영업배상책임보험"
 thumbnail: /assets/images/road-manhole-height-difference/photo-09.jpg
 youtube_url: https://youtu.be/Z26XqQepguk
+youtube_published_at: "2026-10-29"
 final_compensation: "33,961,000원"
 tags:
   - 도급업자배상책임보험
