@@ -5,6 +5,7 @@ description: "인천공항 하행 무빙워크에서 위쪽에서 굴러 내려�
 category: "일상생활배상책임"
 thumbnail: /assets/images/airport-moving-walkway-luggage-fracture/photo-01.jpg
 youtube_url: https://youtu.be/c2BerbyJoRE
+youtube_published_at: "2026-06-11"
 final_compensation: "약 34,700,000원"
 tags: [일상생활배상책임보험, 일배책, 공항 무빙워크, 캐리어 충격, 요추 횡돌기 골절, 후유장해, 동시감정, 노동능력상실률]
 ---
