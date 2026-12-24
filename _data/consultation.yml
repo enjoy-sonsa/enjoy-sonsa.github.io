@@ -1,0 +1,4 @@
+# 공식 계약 문서 확인 및 실제 응답 링크 검증 후에만 true로 변경합니다.
+enabled: false
+form_url: ""
+effective_date: ""
