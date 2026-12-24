@@ -343,7 +343,7 @@ const server = createServer(async (req, res) => {
       // Three additional reviewed case posts; preserve all older regression checks.
       await page.setViewportSize({width,height:850});
       await page.goto(origin+"/articles/");
-      assert(await page.locator(".archive-list article.post").count()>=7,"All seven existing cases must remain available");
+      assert(await page.locator(".archive-list article.post").count()>=11,"All eleven reviewed cases must remain available");
       await page.locator("#article-category").selectOption("후유장해");
       assert(await page.locator("article.post:visible").count()>=2);
       await page.locator("#article-category").selectOption("일상생활배상책임");
@@ -351,13 +351,17 @@ const server = createServer(async (req, res) => {
       const newCases=[
         ["airport-moving-walkway-luggage-fracture","무빙워크","일상생활배상책임","약 34,700,000원",10,"c2BerbyJoRE"],
         ["fall-multiple-fractures-disability","추락","후유장해","92,000,000원",13,"TgEdLpEVHyM"],
-        ["highway-collision-tetraplegia-disability","사지마비","후유장해","450,472,146원",11,"zOjf4iwuR2A"]
+        ["highway-collision-tetraplegia-disability","사지마비","후유장해","450,472,146원",11,"zOjf4iwuR2A"],
+        ["footbridge-construction-ankle-ligament","육교","영업배상책임보험","23,572,000원",11,"tC6SP3KNJXY","2026/12/25"],
+        ["apartment-ice-fall-compression-fracture","빙판","시설소유관리자배상책임","21,400,000원",13,"-AATKWFksFQ","2026/12/25"],
+        ["pension-facility-ankle-ligament","펜션","시설소유관리자배상책임","17,100,000원",12,"L4XJnJol26U","2026/12/25"],
+        ["futsal-artificial-turf-achilles-rupture","풋살장","영조물배상책임","28,730,000원",9,"get92J6ZxEw","2026/12/25"]
       ];
-      for(const [slug,keyword,category,amount,photos,videoId] of newCases) {
+      for(const [slug,keyword,category,amount,photos,videoId,datePath='2026/12/23'] of newCases) {
         await page.goto(origin+"/articles/");
         await page.locator("#article-category").selectOption(category);
         await page.getByRole("searchbox").fill(keyword);
-        const articlePath="/articles/2026/12/23/"+slug+"/";
+        const articlePath="/articles/"+datePath+"/"+slug+"/";
         const link=page.locator('article.post h2 a[href="'+articlePath+'"]');
         assert(await link.isVisible(),"Missing new case "+slug);
         await link.click();
