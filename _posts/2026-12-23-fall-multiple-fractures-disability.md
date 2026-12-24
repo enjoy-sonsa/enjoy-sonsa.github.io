@@ -5,6 +5,7 @@ description: "자택 베란다 누수를 확인하다 추락해 좌측 손목과
 category: "후유장해"
 thumbnail: /assets/images/fall-multiple-fractures-disability/photo-05.jpg
 youtube_url: https://youtu.be/TgEdLpEVHyM
+youtube_published_at: "2026-09-01"
 final_compensation: "92,000,000원"
 final_compensation_label: "최종 후유장해보험금"
 tags: [개인보험, 후유장해보험금, 상해후유장해, 추락사고, 다발성 골절, 손목 골절, 삼복사 골절, 요추 압박골절, 시민안전보험, 장해지급률]
