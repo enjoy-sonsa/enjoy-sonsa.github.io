@@ -75,8 +75,8 @@ tags:
 사고 장소와 시설 성격, 관리 주체의 차이를 검토한 뒤 피해자 측에서도 별도의 법률자문을 진행했고, 유사 숙박시설·식당 사고 등을 근거로 20~30% 의견을 제출했습니다. 양측 의견을 검토하고 조정한 결과 최종 피해자 과실은 35%로 결정됐습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-02.jpg" alt="보험사 측 법률자문 내용 발췌" width="600" height="271" loading="lazy" decoding="async"><figcaption>보험사 측 법률자문 내용 발췌</figcaption></figure>
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-07.jpg" alt="피해자 측 법률자문 내용 발췌" width="600" height="247" loading="lazy" decoding="async"><figcaption>피해자 측 법률자문 내용 발췌</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-07.jpg" alt="보험사 측 법률자문 내용 발췌" width="600" height="247" loading="lazy" decoding="async"><figcaption>보험사 측 법률자문 내용 발췌</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-02.jpg" alt="피해자 측 법률자문 내용 발췌" width="600" height="271" loading="lazy" decoding="async"><figcaption>피해자 측 법률자문 내용 발췌</figcaption></figure>
 </div>
 
 ## 5. 후유장해 평가 및 실제 지급 결과
