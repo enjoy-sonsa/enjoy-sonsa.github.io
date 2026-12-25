@@ -1,0 +1,31 @@
+---
+layout: null
+permalink: /rss.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title | xml_escape }}</title>
+    <link>{{ '/' | absolute_url | xml_escape }}</link>
+    <description>{{ site.description | xml_escape }}</description>
+    <language>{{ site.lang | default: 'ko-KR' | xml_escape }}</language>
+    <lastBuildDate>{{ site.time | date_to_rfc822 }}</lastBuildDate>
+    <atom:link href="{{ '/rss.xml' | absolute_url | xml_escape }}" rel="self" type="application/rss+xml" />
+    {% assign root_url = '/' | absolute_url %}
+    {% assign href_prefix = 'href="' | append: root_url %}
+    {% assign src_prefix = 'src="' | append: root_url %}
+    {% assign poster_prefix = 'poster="' | append: root_url %}
+    {% for post in site.posts limit: 20 %}
+    {% assign article_url = post.url | absolute_url %}
+    {% capture rss_body %}{{ post.content | replace: 'href="/', href_prefix | replace: 'src="/', src_prefix | replace: 'poster="/', poster_prefix }}{% assign compensation = post.final_compensation | default: '' | strip %}{% if compensation != empty %}{% unless post.content contains 'class="case-compensation"' %}<p>{{ post.final_compensation_label | default: '최종 손해배상금' | escape }}: {{ compensation | escape }}</p>{% endunless %}{% endif %}{% endcapture %}
+    <item>
+      <title>{{ post.title | xml_escape }}</title>
+      <link>{{ article_url | xml_escape }}</link>
+      <guid isPermaLink="true">{{ article_url | xml_escape }}</guid>
+      <pubDate>{{ post.date | date_to_rfc822 }}</pubDate>
+      {% if post.category %}<category>{{ post.category | xml_escape }}</category>{% endif %}
+      <description>{{ rss_body | strip | xml_escape }}</description>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>

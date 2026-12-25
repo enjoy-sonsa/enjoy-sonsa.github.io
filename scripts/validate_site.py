@@ -224,6 +224,69 @@ for link in guide_links:
     if not file_for(local_path(link)).is_file():
         fail("Broken llms.txt reference: " + link)
 public_article_paths = {"/" + file.relative_to(root).parent.as_posix() + "/" for file in article_files}
+# Verify the public RSS feed used by search engines and feed readers.
+from email.utils import parsedate_to_datetime
+
+rss_file = root / "rss.xml"
+if not rss_file.is_file():
+    fail("RSS feed missing")
+else:
+    if rss_file.stat().st_size > 10 * 1024 * 1024:
+        fail("RSS feed exceeds 10 MB")
+    rss_text = rss_file.read_text(encoding="utf-8")
+    try:
+        rss = ET.fromstring(rss_text)
+        channel = rss.find("channel")
+        if rss.tag != "rss" or rss.get("version") != "2.0" or channel is None:
+            fail("Invalid RSS 2.0 channel")
+        else:
+            if channel.findtext("link") != "https://enjoysonsa.com/" or not channel.findtext("title"):
+                fail("Incorrect RSS channel metadata")
+            entries = channel.findall("item")
+            if len(entries) != min(20, len(public_article_paths)):
+                fail("RSS must include up to 20 recent published articles")
+            seen, dates = set(), []
+            for item in entries:
+                link = item.findtext("link", "")
+                path = urlsplit(link).path
+                if link != "https://enjoysonsa.com" + path or path not in public_article_paths:
+                    fail("Non-canonical or unpublished RSS article: " + link)
+                if link in seen or item.findtext("guid") != link:
+                    fail("Duplicate or mismatched RSS article GUID: " + link)
+                seen.add(link)
+                if not item.findtext("title", "").strip():
+                    fail("RSS article title missing: " + link)
+                try:
+                    dates.append(parsedate_to_datetime(item.findtext("pubDate", "")))
+                except (ValueError, TypeError):
+                    fail("Invalid RSS publication date: " + link)
+                body = item.findtext("description", "")
+                if not body.strip() or not re.search(r"<(?:p|h[1-6]|div|ul|ol)\b", body):
+                    fail("Rendered RSS article body missing: " + link)
+                if "{%" in body or "{{" in body:
+                    fail("Unrendered article content in RSS: " + link)
+                if re.search(r'(?:href|src|poster)="/(?:assets|articles)/', body):
+                    fail("Relative article or asset URL in RSS: " + link)
+                if path in public_article_paths:
+                    # The feed must include a substantial rendered article body, not only a teaser.
+                    html = file_for(path).read_text(encoding="utf-8")
+                    article_match = re.search(r'<article class="article">\s*(.*?)\s*</article>', html, re.S)
+                    if article_match:
+                        article_body = article_match.group(1)
+                        body_normalized = re.sub(r'\s+', ' ', body).strip()
+                        rebuilt_article = re.sub(r'\s+', ' ', article_body).strip()
+                        rebuilt_article = re.sub(r'(href|src|poster)="/', r'\1="https://enjoysonsa.com/', rebuilt_article)
+                        if len(body_normalized) < min(500, len(rebuilt_article)) or body_normalized[:160] != rebuilt_article[:160]:
+                            fail("RSS body differs from published article: " + link)
+            if dates != sorted(dates, reverse=True):
+                fail("RSS entries are not ordered by publication date")
+            if len(public_article_paths) <= 20 and {urlsplit(v).path for v in seen} != public_article_paths:
+                fail("RSS does not include all published articles")
+    except ET.ParseError as exc:
+        fail("Invalid RSS XML: " + str(exc))
+    if not rp.can_fetch("Yeti", "https://enjoysonsa.com/rss.xml"):
+        fail("RSS feed blocked for Naver crawler")
+
 for path in {"/", "/liability-insurance.html", "/facility-liability.html", "/public-facility-liability.html", "/workers-compensation-liability.html", "/articles/", "/sitemap.xml"}:
     if path not in guide_paths:
         fail("Main route missing from llms.txt: " + path)
@@ -300,4 +363,4 @@ if admin.exists() and "noindex" not in SearchMetadata(admin.read_text(encoding="
 if errors:
     print("\n".join(errors), file=sys.stderr)
     raise SystemExit(1)
-print(f"Validated {len(urls)} sitemap URLs and {len(article_files)} articles, including canonical URLs, structured data, local images, consultation links, search crawler access, author identity and llms.txt.")
+print(f"Validated {len(urls)} sitemap URLs and {len(article_files)} articles, including canonical URLs, structured data, local images, consultation links, search crawler access, author identity, RSS and llms.txt.")
