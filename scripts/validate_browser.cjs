@@ -126,7 +126,8 @@ const server = createServer(async (req, res) => {
         await page.setViewportSize({width,height:850});
       }
       assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
-      assert.equal(await page.locator('footer a[href="https://blog.naver.com/enjoy-sonsa"]').count(),1);
+      assert.equal(await page.locator('footer a[href*="blog.naver.com"]').count(),0, "Retired Naver Blog links must not be displayed");
+      assert.equal(await page.locator('footer a[href="https://www.youtube.com/@enjoy-sonsa"]').count(),1);
       assert.equal(await page.locator('.expertise-card').count(),4);
       const additional = page.locator("#additional-expertise");
       assert(await additional.isVisible());

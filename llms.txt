@@ -25,4 +25,3 @@ permalink: /llms.txt
 ## 공식 채널 및 상담
 - [전화·카카오톡 1:1 상담 안내](https://enjoysonsa.com/#contact): 사고 경위와 부상 내용을 바탕으로 상담.
 - [즐거운 보상TV](https://www.youtube.com/@enjoy-sonsa): 영상으로 설명하는 보상 사례와 실무 정보.
-- [네이버 블로그](https://blog.naver.com/enjoy-sonsa): 기존 자료. 홈페이지로 이전된 사례는 홈페이지의 정식 URL이 최신 공개본입니다.
