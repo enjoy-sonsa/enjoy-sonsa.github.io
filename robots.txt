@@ -14,3 +14,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://enjoysonsa.com/sitemap.xml
+
+#DaumWebMasterTool:d3a62ed31b5568ca621c06906055f698f565bd8b5461a890b57c5f332752f640:dh67FadfobRs5bb1vxGG+A==
