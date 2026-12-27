@@ -423,3 +423,16 @@ body { color:var(--ink); line-height:1.78; letter-spacing:.005em; }
 .home-page .qualification-list li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:12px;row-gap:2px;min-width:0}
 .home-page .qualification-list .credential-number{font-size:13px;font-weight:500;color:#555d67;line-height:1.55;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 @media(max-width:640px){.home-page .qualification-list .credential-number{font-size:12px}}
+
+/* Distinct, compact archive navigation and responsive five-item site menu. */
+.site-nav{gap:clamp(12px,2.2vw,30px);min-width:0}
+.site-nav a[aria-current="page"]{color:#f8d798;text-decoration:underline;text-underline-offset:6px}
+.archive-tabs{display:flex;align-items:center;gap:26px;border-bottom:1px solid #dcdedc;margin-bottom:22px}
+.archive-tabs a{display:block;padding:0 2px 12px;color:#555d67;font-weight:700;font-size:16px;line-height:1.5;border-bottom:3px solid transparent;margin-bottom:-1px}
+.archive-tabs a[aria-current="page"]{border-bottom-color:#9a783f;color:#101d32}
+.archive-tabs a:hover{color:#101d32}
+.archive-tabs a:focus-visible{outline:2px solid #9a783f;outline-offset:3px}
+.notes-page .post time{color:#555d67;font-weight:500}
+@media(max-width:1050px){.site-nav{gap:14px}}
+@media(max-width:760px){.site-nav{gap:6px}.site-nav a{word-break:keep-all;overflow-wrap:anywhere}.archive-tabs{gap:20px;margin-bottom:17px}.archive-tabs a{font-size:15px}}
+@media(max-width:360px){.site-nav{font-size:12px;gap:4px}}

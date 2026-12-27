@@ -4,7 +4,8 @@
     <a class="wordmark" href="/" aria-label="즐기는 손해사정사 이동윤 홈"><span>즐기는 손해사정사</span><strong>이동윤</strong></a>
     <nav class="site-nav" aria-label="주요 메뉴">
       <a href="/#expertise">전문 분야</a>
-      <a href="/articles/">보상 사례</a>
+      <a href="/articles/"{% if page.url == "/articles/" %} aria-current="page"{% endif %}>보상 사례</a>
+      <a href="/notes/"{% if page.url == "/notes/" %} aria-current="page"{% endif %}>보상 가이드</a>
       <a href="/#about">전문가 소개</a>
       <a href="/#faq">자주 묻는 질문</a>
     </nav>

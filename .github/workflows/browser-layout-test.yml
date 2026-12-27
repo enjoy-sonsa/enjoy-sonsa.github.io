@@ -8,6 +8,7 @@ on:
       - 'consultation.html'
       - 'privacy.html'
       - 'articles/**'
+      - 'notes/**'
       - 'assets/css/**'
       - '_data/**'
       - '*-liability.html'

@@ -34,9 +34,12 @@ class Page(HTMLParser):
         self.in_json = False
         self.buffer = ""
         self.videos, self.sources = [], []
+        self.content_type = ""
         self.feed(html)
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
+        if tag == "body":
+            self.content_type = attrs.get("data-content-type", "")
         if tag == "a" and "href" in attrs:
             self.links.append(attrs["href"])
         if tag == "img" and "src" in attrs:
@@ -111,16 +114,32 @@ for url in urls:
     paths.add(path)
     if not file_for(path).is_file():
         fail("Missing sitemap page: " + path)
-if "/" not in paths or "/articles/" not in paths:
+if not {"/", "/articles/", "/notes/"}.issubset(paths):
     fail("Required sitemap entries missing")
 
 article_files = sorted((root / "articles").glob("*/*/*/*/index.html"))
 if not article_files:
     fail("No published article pages built")
+public_case_paths, public_note_paths = set(), set()
 for file in article_files:
     page_path = "/" + file.relative_to(root).parent.as_posix() + "/"
     html = file.read_text(encoding="utf-8")
     page = Page(html)
+    if page.content_type == "information":
+        public_note_paths.add(page_path)
+        parent_path = "/notes/"
+    elif page.content_type == "case":
+        public_case_paths.add(page_path)
+        parent_path = "/articles/"
+    else:
+        fail("Missing article content type: " + page_path)
+        parent_path = "/articles/"
+    if parent_path not in page.links:
+        fail("Missing link back to correct archive: " + page_path)
+    breadcrumb = next((node for node in page.structured if isinstance(node, dict) and node.get("@type") == "BreadcrumbList"), {})
+    crumbs = breadcrumb.get("itemListElement", [])
+    if len(crumbs) < 2 or local_path(crumbs[1].get("item", "")) != parent_path:
+        fail("Incorrect content archive breadcrumb: " + page_path)
     if page_path not in paths:
         fail("Article missing from sitemap: " + page_path)
     if len(page.canonicals) != 1 or local_path(page.canonicals[0]) != page_path:
@@ -188,18 +207,21 @@ for file in article_files:
         elif path and Path(path).suffix.lower() in (".jpg", ".jpeg"):
             check_public_jpeg(file_for(path))
 
-for path in ("/", "/articles/"):
+for path in ("/", "/articles/", "/notes/"):
     page = Page(file_for(path).read_text(encoding="utf-8"))
     for src in page.links + page.images:
         target_path = local_path(src, path)
-        if target_path and (target_path.startswith("/articles/") or target_path.startswith("/assets/") or target_path.endswith(".html")) and not file_for(target_path).is_file():
+        if target_path and (target_path.startswith("/articles/") or target_path.startswith("/notes/") or target_path.startswith("/assets/") or target_path.endswith(".html")) and not file_for(target_path).is_file():
             fail("Broken internal link or image: " + src + " on " + path)
-    if path == "/articles/":
+    if path in ("/articles/", "/notes/"):
         listed = {local_path(link, path) for link in page.links}
-        for file in article_files:
-            article_path = "/" + file.relative_to(root).parent.as_posix() + "/"
-            if article_path not in listed:
-                fail("Article not linked from index: " + article_path)
+        expected = public_note_paths if path == "/notes/" else public_case_paths
+        if listed & (public_case_paths | public_note_paths) != expected:
+            fail("Archive does not link exactly its own published posts: " + path)
+        if not {"/articles/", "/notes/"}.issubset(listed):
+            fail("Missing archive navigation: " + path)
+    elif "/notes/" not in page.links:
+        fail("Homepage lacks a link to the guide archive")
 
 # Discoverability regression checks for public pages and AI/search crawler guides.
 from urllib.robotparser import RobotFileParser
@@ -287,7 +309,7 @@ else:
     if not rp.can_fetch("Yeti", "https://enjoysonsa.com/rss.xml"):
         fail("RSS feed blocked for Naver crawler")
 
-for path in {"/", "/liability-insurance.html", "/facility-liability.html", "/public-facility-liability.html", "/workers-compensation-liability.html", "/articles/", "/sitemap.xml"}:
+for path in {"/", "/liability-insurance.html", "/facility-liability.html", "/public-facility-liability.html", "/workers-compensation-liability.html", "/articles/", "/notes/", "/sitemap.xml"}:
     if path not in guide_paths:
         fail("Main route missing from llms.txt: " + path)
 if len(guide_paths & public_article_paths) != min(30, len(public_article_paths)):
@@ -328,7 +350,7 @@ for path in paths:
         fail("Incorrect canonical for public page: " + path)
     if not page.structured:
         fail("Missing structured data: " + path)
-    if path not in ("/", "/articles/", "/privacy.html", "/consultation.html"):
+    if path not in ("/", "/articles/", "/notes/", "/privacy.html", "/consultation.html"):
         article = next((node for node in page.structured if isinstance(node, dict) and node.get("@type") == "Article"), {})
         author = article.get("author", {})
         if author.get("@id") != person_id or author.get("name") != "이동윤":
@@ -352,10 +374,14 @@ home = Page(file_for("/").read_text(encoding="utf-8"))
 home_graph = [node for schema in home.structured if isinstance(schema, dict) for node in schema.get("@graph", [])]
 if not any(node.get("@type") == "Person" and node.get("@id") == person_id for node in home_graph):
     fail("Homepage author entity missing")
-collection = next((node for node in Page(file_for("/articles/").read_text(encoding="utf-8")).structured if isinstance(node, dict) and node.get("@type") == "CollectionPage"), {})
-items = collection.get("mainEntity", {}).get("itemListElement", [])
-if {local_path(item.get("url", "")) for item in items} != public_article_paths:
-    fail("Structured case index does not match published cases")
+for path, expected in (("/articles/", public_case_paths), ("/notes/", public_note_paths)):
+    collection = next((node for node in Page(file_for(path).read_text(encoding="utf-8")).structured if isinstance(node, dict) and node.get("@type") == "CollectionPage"), {})
+    item_list = collection.get("mainEntity", {})
+    items = item_list.get("itemListElement", [])
+    if collection.get("url") != "https://enjoysonsa.com" + path or item_list.get("numberOfItems") != len(expected) or {local_path(item.get("url", "")) for item in items} != expected:
+        fail("Structured archive does not match its published posts: " + path)
+if public_case_paths | public_note_paths != public_article_paths or public_case_paths & public_note_paths:
+    fail("Public case and information article classification mismatch")
 admin = root / "admin" / "index.html"
 if admin.exists() and "noindex" not in SearchMetadata(admin.read_text(encoding="utf-8")).meta.get("robots", "").lower():
     fail("Administration page must remain noindex")

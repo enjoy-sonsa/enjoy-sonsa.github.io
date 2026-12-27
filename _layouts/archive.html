@@ -1,0 +1,134 @@
+{% if page.archive_type == "information" %}
+  {% assign is_note_archive = true %}
+  {% assign published_posts = site.posts | where: "content_type", "information" %}
+  {% assign archive_topics = site.data.article_categories | concat: site.data.note_topics %}
+  {% assign archive_noun = "실무 노트" %}
+  {% assign archive_search = "제목·분야·보험 및 보상 내용 검색" %}
+{% else %}
+  {% assign is_note_archive = false %}
+  {% assign published_posts = site.posts | where_exp: "post", "post.content_type != 'information'" %}
+  {% assign archive_topics = site.data.article_categories %}
+  {% assign archive_noun = "사례" %}
+  {% assign archive_search = "제목·분야·사고 내용 검색" %}
+{% endif %}
+{% assign published_posts = published_posts | sort: "date" | reverse %}
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>{{ page.title | escape }} | 즐기는 손해사정사 이동윤</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <meta name="robots" content="index,follow">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="{{ page.title | escape }} | 즐기는 손해사정사 이동윤">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="https://enjoysonsa.com/assets/profile.jpg">
+  <link rel="stylesheet" href="/assets/css/site.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": {{ page.url | absolute_url | append: "#collection" | jsonify }},
+    "url": {{ page.url | absolute_url | jsonify }},
+    "name": {{ page.title | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "inLanguage": "ko-KR",
+    "isPartOf": {"@id": "https://enjoysonsa.com/#website"},
+    "publisher": {"@type":"Person","@id":"https://enjoysonsa.com/#person","name":"이동윤","url":"https://enjoysonsa.com/"},
+    "mainEntity": {
+      "@type": "ItemList",
+      "numberOfItems": {{ published_posts.size }},
+      "itemListElement": [
+        {% for post in published_posts %}
+        {"@type":"ListItem","position":{{ forloop.index }},"name":{{ post.title | jsonify }},"url":{{ post.url | absolute_url | jsonify }}}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ]
+    }
+  }
+  </script>
+  {% include photo-protection.html %}
+</head>
+<body class="archive-page{% if is_note_archive %} notes-page{% endif %}">
+{% include site-header.html %}
+<main id="main-content">
+  <section class="archive-hero"><div class="site-wrap"><h1>{{ page.title | escape }}</h1><p>{{ page.intro | escape }}</p></div></section>
+  <section class="site-wrap archive-content" aria-label="게시글 목록">
+    <nav class="archive-tabs" aria-label="게시판 선택">
+      <a href="/articles/"{% unless is_note_archive %} aria-current="page"{% endunless %}>보상 사례</a>
+      <a href="/notes/"{% if is_note_archive %} aria-current="page"{% endif %}>보상 가이드</a>
+    </nav>
+    {% assign published_categories = published_posts | map: "category" | compact | uniq %}
+    {% assign all_categories = archive_topics | concat: published_categories | uniq %}
+    <form class="filters" id="article-filters" action="{{ page.url | relative_url }}" method="get" hidden>
+        <label>{{ archive_noun }} 검색<input type="search" id="article-query" name="q" placeholder="{{ archive_search | escape }}"></label>
+        <label>분야<select id="article-category" name="category"><option value="">전체 분야</option>{% for category in all_categories %}<option value="{{ category | escape }}">{{ category | escape }}</option>{% endfor %}</select></label>
+        <button type="submit">검색</button>
+      </form>
+      <p id="article-count" class="results" role="status" aria-live="polite" data-noun="{{ archive_noun | escape }}" hidden></p>
+      <div class="archive-list">
+        {% for post in published_posts %}
+        <article class="post" data-category="{{ post.category | escape }}" data-tags="{{ post.tags | join: ' ' | escape }}">
+          {% if post.thumbnail %}<a href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}"><img class="post-thumbnail" src="{{ post.thumbnail | relative_url | escape }}" alt="" loading="lazy" decoding="async"></a>{% endif %}
+          <div>
+            {% if post.category %}<span class="category">{{ post.category | escape }}</span>{% endif %}{% if post.content_type == "information" %}{% if post.category %} · {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">등록일 {{ post.date | date: "%Y.%m.%d" }}</time>{% endif %}
+            <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
+            <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}</p>
+          </div>
+        </article>
+        {% endfor %}
+      </div>
+      <div id="no-results" class="empty" hidden>
+        {% if published_posts.size == 0 %}
+          <p>아직 공개된 {{ archive_noun }}가 없습니다. 검수된 글을 순차적으로 등록할 예정입니다.</p>
+        {% else %}
+          <p>검색 조건에 맞는 공개 {{ archive_noun }}가 없습니다. 다른 분야나 검색어를 선택해 주세요.</p>
+        {% endif %}
+        <button type="button" id="clear-search"{% if published_posts.size == 0 %} hidden{% endif %}>전체 {{ archive_noun }} 보기 →</button>
+      </div>
+      {% if published_posts.size == 0 %}<noscript><p class="empty">아직 공개된 {{ archive_noun }}가 없습니다. 검수된 글을 순차적으로 등록할 예정입니다.</p></noscript>{% endif %}
+  </section>
+</main>
+{% include site-footer.html %}
+<script>
+(() => {
+  const controls = document.getElementById("article-filters");
+  if (!controls) return;
+  const query = document.getElementById("article-query");
+  const category = document.getElementById("article-category");
+  const count = document.getElementById("article-count");
+  const empty = document.getElementById("no-results");
+  const posts = [...document.querySelectorAll("article.post")];
+  const normalize = value => value.normalize("NFKC").toLocaleLowerCase("ko-KR");
+  const params = new URLSearchParams(location.search);
+  query.value = params.get("q") || "";
+  const requestedCategory = params.get("category") || "";
+  if ([...category.options].some(option => option.value === requestedCategory)) category.value = requestedCategory;
+  function apply() {
+    const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
+    let visible = 0;
+    for (const post of posts) {
+      const haystack = normalize(post.textContent + " " + post.dataset.tags);
+      post.hidden = Boolean(category.value && post.dataset.category !== category.value) || !words.every(word => haystack.includes(word));
+      if (!post.hidden) visible++;
+    }
+    count.textContent = visible + "개 " + count.dataset.noun;
+    empty.hidden = visible !== 0;
+    const next = new URL(location.href);
+    if (query.value.trim()) next.searchParams.set("q", query.value.trim()); else next.searchParams.delete("q");
+    if (category.value) next.searchParams.set("category", category.value); else next.searchParams.delete("category");
+    history.replaceState(null, "", next.pathname + next.search);
+  }
+  controls.hidden = false; count.hidden = false;
+  controls.addEventListener("submit", event => { event.preventDefault(); apply(); });
+  query.addEventListener("input", apply);
+  category.addEventListener("change", apply);
+  document.getElementById("clear-search").addEventListener("click", () => { query.value = ""; category.value = ""; apply(); query.focus(); });
+  apply();
+})();
+</script>
+</body>
+</html>

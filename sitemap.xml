@@ -17,6 +17,7 @@ layout: null
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>{{ '/notes/' | absolute_url | xml_escape }}</loc></url>
   {% if site.data.consultation.enabled and site.data.consultation.form_url != empty %}<url><loc>{{ '/privacy.html' | absolute_url | xml_escape }}</loc></url><url><loc>{{ '/consultation.html' | absolute_url | xml_escape }}</loc></url>{% endif %}
   {% for post in site.posts %}
   <url>

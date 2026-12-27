@@ -1,3 +1,4 @@
+{% if page.content_type == "information" %}{% assign parent_path = "/notes/" %}{% assign parent_label = "보상 가이드" %}{% else %}{% assign parent_path = "/articles/" %}{% assign parent_label = "보상 사례" %}{% endif %}
 <!doctype html>
 <html lang="ko">
 <head>
@@ -52,7 +53,7 @@
     "@type": "BreadcrumbList",
     "itemListElement": [
       {"@type": "ListItem", "position": 1, "name": "홈페이지", "item": "https://enjoysonsa.com/"},
-      {"@type": "ListItem", "position": 2, "name": "보상 사례", "item": "https://enjoysonsa.com/articles/"},
+      {"@type": "ListItem", "position": 2, "name": {{ parent_label | jsonify }}, "item": {{ parent_path | absolute_url | jsonify }}},
       {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ page.url | absolute_url | jsonify }}}
     ]
   }
@@ -122,8 +123,8 @@
   </style>
   {% include photo-protection.html %}
 </head>
-<body>
-<header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="/articles/">보상 사례 전체 보기</a></div></header>
+<body data-content-type="{% if page.content_type == "information" %}information{% else %}case{% endif %}">
+<header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="{{ parent_path }}">{{ parent_label }} 전체 보기</a></div></header>
 <section class="hero"><div class="wrap"><div class="eyebrow">{{ page.category | default: "손해사정 실무 노트" | escape }}</div><h1>{{ page.title | escape }}</h1><div class="meta">즐기는 손해사정사 이동윤{% if page.content_type == "information" %} · 등록일 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>{% if page.last_modified_at %}{% assign published_day = page.date | date: "%Y-%m-%d" %}{% assign modified_day = page.last_modified_at | date: "%Y-%m-%d" %}{% if modified_day != published_day %} · 최종 수정일 <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y년 %-m월 %-d일" }}</time>{% endif %}{% endif %}{% endif %}</div></div></section>
 <main class="wrap">
   <article class="article">
@@ -133,7 +134,7 @@
     {% unless content contains 'src="https://www.youtube-nocookie.com/embed/' %}{% include article-video.html %}{% endunless %}
   </article>
   {% include article-contact.html %}
-  <nav class="article-nav" aria-label="게시글 이동"><a href="/articles/">← 보상 사례 전체 보기</a><a href="/">홈페이지</a></nav>
+  <nav class="article-nav" aria-label="게시글 이동"><a href="{{ parent_path }}">← {{ parent_label }} 전체 보기</a>{% if page.category %}{% if page.content_type == "information" %}{% assign related_type = site.posts | where_exp: "post", "post.content_type != 'information'" %}{% assign matching = related_type | where: "category", page.category %}{% if matching.size > 0 %}<a href="/articles/?category={{ page.category | url_encode }}">같은 분야 보상 사례</a>{% endif %}{% else %}{% assign related_type = site.posts | where: "content_type", "information" %}{% assign matching = related_type | where: "category", page.category %}{% if matching.size > 0 %}<a href="/notes/?category={{ page.category | url_encode }}">같은 분야 보상 가이드</a>{% endif %}{% endif %}{% endif %}<a href="/">홈페이지</a></nav>
   {% unless page.content_type == "information" %}<p class="article-registration">홈페이지 등록일: <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time></p>{% endunless %}
   <p class="notice">이 글은 일반적인 정보 제공을 위한 자료입니다. 개별 사고의 책임과 보험금 지급 여부는 구체적인 사실관계, 증빙자료 및 보험약관에 따라 달라질 수 있습니다.</p>
 </main>

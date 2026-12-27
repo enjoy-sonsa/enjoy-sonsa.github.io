@@ -25,7 +25,7 @@ async function expectedVideoCases() {
     };
     const date = field("youtube_published_at");
     if (!field("youtube_url") || !/^\d{4}-\d{2}-\d{2}$/.test(date)) continue;
-    if (field("published") === "false") continue;
+    if (field("published") === "false" || field("content_type") === "information") continue;
     posts.push({
       date, url: "/articles/" + parts[1] + "/" + parts[2] + "/" + parts[3] + "/" + parts[4] + "/",
       amount: field("final_compensation"),
@@ -182,7 +182,29 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('#contact a[href="https://pf.kakao.com/_IBZAxj/chat"]').count(),1);
       assert.equal(await page.locator('#contact a[href^="mailto:"]').count(),0);
       assert.equal(await page.locator("#contact h2").evaluate(el=>getComputedStyle(el).color),"rgb(255, 255, 255)");
-      await page.getByRole("link",{name:"전체 보상 사례 보기"}).click();
+      await page.locator('.site-nav a[href="/notes/"]').click();
+      await page.waitForURL(origin+"/notes/");
+      await fits("Companion guide archive");
+      assert.equal(await page.locator("h1").innerText(),"손해사정 실무 노트");
+      assert.equal(await page.locator('.archive-tabs a[aria-current="page"]').getAttribute("href"),"/notes/");
+      assert(await page.locator("#article-filters").isVisible());
+      assert(await page.locator("#article-category option").evaluateAll(els=>els.some(el=>el.value==="손해액 산정") && els.some(el=>el.value==="판례·분쟁조정")));
+      const notePaths = await page.locator(".archive-list article.post h2 a").evaluateAll(links=>links.map(a=>a.getAttribute("href")));
+      assert(!notePaths.some(path=>expectedHomeCases.some(p=>p.url===path)), "Case studies leaked into the information archive");
+      if (!notePaths.length) assert(await page.locator("#no-results").isVisible(), "Empty guide archive must show its genuine empty state");
+      if (previewDir && [390,1440].includes(width)) await page.screenshot({path:resolve(previewDir,"notes-"+width+".png"),fullPage:true,animations:"disabled"});
+      if (notePaths.length) {
+        await page.locator(".archive-list article.post h2 a").first().click();
+        await fits("Information article");
+        assert.equal(await page.locator("body").getAttribute("data-content-type"),"information");
+        assert.equal(await page.locator(".article-nav a").first().getAttribute("href"),"/notes/");
+        await page.goto(origin+"/notes/");
+      }
+      await page.locator('.archive-tabs a[href="/articles/"]').click();
+      assert.equal(await page.locator('.archive-tabs a[aria-current="page"]').getAttribute("href"),"/articles/");
+      const listedCasePaths = await page.locator(".archive-list article.post h2 a").evaluateAll(links=>links.map(a=>a.getAttribute("href")));
+      assert(notePaths.every(path=>!listedCasePaths.includes(path)), "Information posts must not be mixed into the case archive");
+
       await page.waitForURL(origin + "/articles/");
       await fits("Article index");
       await verifyPhotoProtection(".post-thumbnail");

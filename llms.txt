@@ -16,10 +16,11 @@ permalink: /llms.txt
 - [산재·근재보험](https://enjoysonsa.com/workers-compensation-liability.html): 업무상 재해, 사용자배상책임 및 초과 손해.
 
 ## 보상 사례
-- [전체 보상 사례 및 실무 노트](https://enjoysonsa.com/articles/): 공개 게시글을 제목, 사고 내용, 분야별로 탐색하는 목록.
+- [전체 보상 사례](https://enjoysonsa.com/articles/): 실제 사고와 보상 사례를 제목, 사고 내용, 분야별로 탐색하는 목록.
+- [보상 가이드 — 손해사정 실무 노트](https://enjoysonsa.com/notes/): 보험 담보, 보상 절차, 후유장해 평가, 손해액 산정과 실무 지식을 분야별로 탐색하는 목록.
 - [XML 사이트맵](https://enjoysonsa.com/sitemap.xml): 전체 공개 웹페이지의 정식 URL 목록.
 
-## 최근 공개 사례
+## 최근 공개 사례와 실무 노트
 {% for post in site.posts limit:30 %}- [{{ post.title | strip_html | replace: "[", "(" | replace: "]", ")" | normalize_whitespace }}]({{ post.url | absolute_url }}): {{ post.category | default: "손해사정 실무 노트" | normalize_whitespace }}, {{ post.date | date: "%Y-%m-%d" }}.
 {% endfor %}
 ## 공식 채널 및 상담
