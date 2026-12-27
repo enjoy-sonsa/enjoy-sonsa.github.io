@@ -11,6 +11,7 @@ tags:
   - "과실비율"
   - "노동능력상실률"
 thumbnail: /assets/images/snow-sledding-barrier-spinal-fracture/photo-02.jpg
+thumbnail_alt: "눈썰매장 실제 슬로프와 도착지점 안전시설"
 last_modified_at: 2026-12-27
 final_compensation: "약 7,350만 원"
 ---

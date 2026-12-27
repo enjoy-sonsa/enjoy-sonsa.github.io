@@ -12,6 +12,7 @@ tags:
   - "과실비율"
 youtube_url: https://youtu.be/TC0QQOui7rI
 thumbnail: /assets/images/ski-safety-net-spleen-injury/photo-03.jpg
+thumbnail_alt: "스키장 슬로프 가장자리의 실제 안전망 설치 상태"
 last_modified_at: 2026-12-27
 final_compensation: "54,725,000원"
 ---

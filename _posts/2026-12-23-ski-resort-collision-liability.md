@@ -5,6 +5,7 @@ description: "스키장 중급 슬로프에서 스노보더 간 충돌로 경추
 final_compensation: "16,090,000원"
 category: "일상생활배상책임"
 thumbnail: /assets/images/ski-resort-collision/accident-reconstruction.webp
+thumbnail_alt: "야간 스키장 슬로프에서 빨간색 상대방과 파란색 피해자의 S자 이동 경로 및 충돌 지점을 표시한 AI 재현 이미지"
 youtube_url: https://youtu.be/ZnYnjc6y1io
 youtube_published_at: "2026-11-05"
 tags:

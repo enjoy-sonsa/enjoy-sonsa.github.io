@@ -4,6 +4,7 @@ date: 2026-12-23T15:42:00+09:00
 description: "고속도로 재포장 작업 중 화물차 추돌로 경추 골절 및 경부 척수 손상에 따른 사지마비가 발생한 실제 후유장해 사례. 의학적 평가와 사고 입증자료를 통해 개인보험 2곳에서 총 450,472,146원을 지급받은 과정입니다."
 category: "후유장해"
 thumbnail: /assets/images/highway-collision-tetraplegia-disability/photo-03.jpg
+thumbnail_alt: "경추 골절 및 탈구 부위를 표시한 CT 영상"
 youtube_url: https://youtu.be/zOjf4iwuR2A
 youtube_published_at: "2026-10-01"
 final_compensation: "450,472,146원"

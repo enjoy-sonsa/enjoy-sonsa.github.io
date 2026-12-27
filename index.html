@@ -165,7 +165,7 @@ layout: null
         {% for post in recent_posts limit: 4 %}
         <article class="case-highlight{% if forloop.first %} featured-case{% endif %}{% unless post.thumbnail %} no-thumbnail{% endunless %}">
           <a class="case-link" href="{{ post.url | relative_url }}">
-            {% if post.thumbnail %}<div class="case-image"><img src="{{ post.thumbnail | relative_url | escape }}" alt="" loading="lazy" decoding="async"></div>{% endif %}
+            {% if post.thumbnail %}<div class="case-image"><img src="{{ post.thumbnail | relative_url | escape }}" alt="{{ post.thumbnail_alt | default: post.title | escape }}" loading="lazy" decoding="async"></div>{% endif %}
             <div class="case-copy">
               <p class="case-category">{{ post.category | default: "손해사정 실무 노트" | escape }}</p>
               <h3>{{ post.title | escape }}</h3>

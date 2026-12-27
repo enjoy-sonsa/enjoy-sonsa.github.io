@@ -4,6 +4,7 @@ date: 2026-12-23T11:09:00+09:00
 description: "보도블록 교체공사 중 부직포에 가려진 맨홀 단차에 걸려 발목 인대 파열과 요추 추간판장애를 입은 실제 도급업자배상책임보험 사례. 사고 현장 사진과 CCTV, 후유장해 평가를 바탕으로 33,961,000원을 지급받은 과정을 소개합니다."
 category: "영업배상책임보험"
 thumbnail: /assets/images/road-manhole-height-difference/photo-09.jpg
+thumbnail_alt: "부직포를 걷어 확인한 돌출 맨홀과 주변 자갈 바닥"
 youtube_url: https://youtu.be/Z26XqQepguk
 youtube_published_at: "2026-10-29"
 final_compensation: "33,961,000원"

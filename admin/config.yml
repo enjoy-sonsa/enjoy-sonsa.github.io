@@ -85,6 +85,11 @@ collections:
         name: "thumbnail"
         widget: "image"
         required: false
+      - label: "대표 이미지 설명 (ALT)"
+        name: "thumbnail_alt"
+        widget: "string"
+        required: false
+        hint: "대표 이미지가 실제로 보여주는 현장·부상·시설 등을 짧고 구체적으로 설명하세요. AI 재현 이미지인 경우 이를 명시해주세요."
       - label: "관련 유튜브 영상 주소 (선택)"
         name: "youtube_url"
         widget: "string"

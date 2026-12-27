@@ -13,6 +13,7 @@ tags:
   - "추가 손해배상"
 youtube_url: https://youtu.be/utI3Nu2A9Cc
 thumbnail: /assets/images/forklift-ankle-crush-workers-compensation/photo-07.jpg
+thumbnail_alt: "좌측 발목 경골 및 비골 분쇄골절 CT 재구성 영상"
 last_modified_at: 2026-12-27
 final_compensation: "16,000,000원"
 ---

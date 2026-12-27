@@ -4,6 +4,7 @@ date: 2026-12-25T08:45:03+09:00
 description: "지자체 풋살장의 찢어진 인조잔디에 발이 걸려 우측 아킬레스건이 파열된 실제 사례. 사고 전 민원 자료, 과실 조정과 후유장해 평가를 통해 2,873만 원을 지급받은 과정입니다."
 category: "영조물배상책임"
 thumbnail: /assets/images/futsal-artificial-turf-achilles-rupture/photo-04.jpg
+thumbnail_alt: "풋살장 경기 구역의 훼손된 인조잔디"
 youtube_url: https://youtu.be/get92J6ZxEw
 youtube_published_at: "2025-12-18"
 final_compensation: "28,730,000원"

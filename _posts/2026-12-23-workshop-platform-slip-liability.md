@@ -5,6 +5,7 @@ description: "자동차 공업사 고객 휴게실 출입구의 정비용 작업
 final_compensation: "45,819,000원"
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/workshop-platform-slip/photo-05.jpg
+thumbnail_alt: "사고 발생 후 공업사 출입구 주변에 놓인 정비용 작업발판"
 youtube_url: https://youtu.be/03tLuDtq0ps
 youtube_published_at: "2026-11-26"
 tags:

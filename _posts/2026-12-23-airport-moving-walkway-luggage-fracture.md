@@ -4,6 +4,7 @@ date: 2026-12-23T15:40:00+09:00
 description: "인천공항 하행 무빙워크에서 위쪽에서 굴러 내려온 캐리어에 허리를 충격당해 요추 2·3번 횡돌기 골절을 입은 실제 일상생활배상책임 사례. 동시감정으로 한시 장해기간을 재평가해 약 3,470만 원의 손해배상금을 받은 과정입니다."
 category: "일상생활배상책임"
 thumbnail: /assets/images/airport-moving-walkway-luggage-fracture/photo-01.jpg
+thumbnail_alt: "하행 무빙워크에서 중년 여성의 캐리어가 굴러 내려와 아래쪽에 서 있던 젊은 남성 피해자의 허리 뒤쪽을 충격하는 상황 (AI 재현 이미지 · 실제 사고 사진 아님)"
 youtube_url: https://youtu.be/c2BerbyJoRE
 youtube_published_at: "2026-06-11"
 final_compensation: "약 34,700,000원"

@@ -4,6 +4,7 @@ date: 2026-12-23T15:41:00+09:00
 description: "자택 베란다 누수를 확인하다 추락해 좌측 손목과 우측 발목, 요추 2번 압박골절을 입은 실제 개인보험 후유장해 사례. 가입한 개인보험 3곳과 시민안전보험에서 총 9,200만 원을 지급받은 과정입니다."
 category: "후유장해"
 thumbnail: /assets/images/fall-multiple-fractures-disability/photo-05.jpg
+thumbnail_alt: "좌측 손목 골절 수술 후 방사선 영상"
 youtube_url: https://youtu.be/TgEdLpEVHyM
 youtube_published_at: "2026-09-01"
 final_compensation: "92,000,000원"

@@ -13,6 +13,7 @@ tags:
   - "과실비율"
 youtube_url: https://youtu.be/ZC00lg2rBlU
 thumbnail: /assets/images/road-manhole-ebike-wrist-fracture/photo-06.jpg
+thumbnail_alt: "맨홀과 주변 노면의 높이 차이가 확인되는 실제 사고 현장"
 last_modified_at: 2026-12-27
 final_compensation: "21,680,000원"
 ---

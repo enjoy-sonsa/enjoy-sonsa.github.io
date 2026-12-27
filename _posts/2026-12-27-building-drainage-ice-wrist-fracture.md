@@ -11,6 +11,7 @@ tags:
   - "과실비율"
   - "후유장해"
 thumbnail: /assets/images/building-drainage-ice-wrist-fracture/photo-03.jpg
+thumbnail_alt: "사고 당시 보행 방향과 건물 앞 사고 장소"
 last_modified_at: 2026-12-27
 final_compensation: "약 1,800만 원"
 ---

@@ -4,6 +4,7 @@ date: 2026-12-25T08:45:01+09:00
 description: "아파트 공동현관 앞 경사로 빙판에서 넘어져 흉추 12번 압박골절을 입은 실제 사례. 기상자료와 현장 사진으로 아파트 책임을 30%에서 50%로 조정하고 2,140만 원을 지급받은 과정입니다."
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/apartment-ice-fall-compression-fracture/photo-12.jpg
+thumbnail_alt: "사고 당시 경사로에 형성된 얇은 빙판"
 youtube_url: https://youtu.be/-AATKWFksFQ
 youtube_published_at: "2025-07-24"
 final_compensation: "21,400,000원"

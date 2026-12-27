@@ -4,6 +4,7 @@ date: 2026-12-25T08:45:00+09:00
 description: "육교 재포장 공사 중 정비되지 않은 계단에서 우측 발목 인대가 파열된 실제 사례. 공사업체의 안전조치, 피해자 과실 40%, 한시 후유장해 평가를 검토하여 23,572,000원을 지급받은 과정입니다."
 category: "영업배상책임보험"
 thumbnail: /assets/images/footbridge-construction-ankle-ligament/photo-08.jpg
+thumbnail_alt: "공사 후 안전조치 없이 통행을 허용한 육교 계단"
 youtube_url: https://youtu.be/tC6SP3KNJXY
 youtube_published_at: "2025-11-13"
 final_compensation: "23,572,000원"
