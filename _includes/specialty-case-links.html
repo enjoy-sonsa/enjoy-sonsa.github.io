@@ -1,0 +1,48 @@
+{% assign specialty_all = site.posts | where_exp: "post", "post.content_type != 'information'" %}
+{% assign specialty_posts = specialty_all | where: "category", include.category %}
+{% assign specialty_label = include.label | default: include.category %}
+{% assign specialty_href = include.category | url_encode | prepend: '/articles/?category=' %}
+{% if include.category == "교통사고" and specialty_posts.size == 0 %}
+  {% assign specialty_posts = specialty_all | where_exp: "post", "post.tags contains '교통사고'" %}
+  {% assign specialty_href = '/articles/?q=%EA%B5%90%ED%86%B5%EC%82%AC%EA%B3%A0' %}
+{% endif %}
+{% if include.mode == "secondary" and include.category == "후유장해" %}
+  {% assign specialty_nontraffic = nil %}
+  {% for specialty_candidate in specialty_posts %}
+    {% unless specialty_candidate.tags contains '교통사고' %}
+      {% assign specialty_nontraffic = specialty_candidate %}
+      {% break %}
+    {% endunless %}
+  {% endfor %}
+  {% if specialty_nontraffic %}{% assign specialty_posts = specialty_posts | where: "url", specialty_nontraffic.url %}{% endif %}
+{% endif %}
+{% assign specialty_limit = 1 %}
+{% if include.mode == "guide" %}{% assign specialty_limit = 3 %}{% endif %}
+<section class="specialty-cases specialty-cases--{{ include.mode }}" aria-label="{{ specialty_label | escape }} 관련 보상 사례">
+  {% if include.mode == "guide" %}
+    <h2 id="representative-cases">실제 대표 보상 사례</h2>
+    <p>이동윤 손해사정사의 실제 보상 사례를 확인하세요.</p>
+  {% elsif include.mode == "secondary" %}
+    <h3><a class="specialty-all" href="{{ specialty_href | escape }}">{{ specialty_label | escape }} 사례 <span aria-hidden="true">→</span></a></h3>
+  {% else %}
+    <p class="specialty-caption">대표 사례</p>
+  {% endif %}
+  {% if specialty_posts.size > 0 %}
+    <ul class="specialty-case-list">
+      {% for specialty_post in specialty_posts limit: specialty_limit %}
+      <li><a class="specialty-case-link" href="{{ specialty_post.url | relative_url }}">
+        <span>{{ specialty_post.title | escape }}</span><span class="specialty-arrow" aria-hidden="true">→</span>
+      </a></li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p class="specialty-empty">관련 사례는 순차적으로 등록됩니다.</p>
+  {% endif %}
+  {% unless include.mode == "secondary" %}
+    {% if include.mode == "guide" %}
+      <a class="specialty-all" href="{{ specialty_href | escape }}">관련 보상 사례 보기 <span aria-hidden="true">→</span></a>
+    {% else %}
+      <a class="specialty-all" href="{{ specialty_href | escape }}" aria-label="{{ specialty_label | escape }} 사례 전체 보기">관련 사례 전체 보기 <span aria-hidden="true">→</span></a>
+    {% endif %}
+  {% endunless %}
+</section>

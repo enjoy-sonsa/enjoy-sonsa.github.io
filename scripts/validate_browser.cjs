@@ -129,6 +129,18 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('footer a[href*="blog.naver.com"]').count(),0, "Retired Naver Blog links must not be displayed");
       assert.equal(await page.locator('footer a[href="https://www.youtube.com/@enjoy-sonsa"]').count(),1);
       assert.equal(await page.locator('.expertise-card').count(),4);
+      const specialtyPanels = page.locator('.expertise-panel');
+      assert.equal(await specialtyPanels.count(),4);
+      assert.equal(await specialtyPanels.locator('.specialty-case-link').count(),4, "Each primary specialty must link a published case");
+      assert.equal(await specialtyPanels.locator('.specialty-all').count(),4);
+      assert.equal(await page.locator('.secondary-case-grid .specialty-case-link').count(),4, "Other specialties must link representative cases");
+      assert.equal(await page.locator('.secondary-case-grid .specialty-all').count(),4);
+      const specialtyUrls = await page.locator('#expertise .specialty-case-link').evaluateAll(links=>links.map(a=>a.href));
+      for (const href of specialtyUrls) {
+        assert(href.startsWith(origin+"/articles/"), "Specialty links must point to individual posts");
+        assert((await page.request.get(href)).ok(), "Representative case link must resolve: "+href);
+      }
+      assert(await page.locator('.secondary-case-grid a.specialty-all').last().evaluate(a=>{const p=new URL(a.href).searchParams;return p.get("category")==="교통사고" || p.get("q")==="교통사고";}));
       const additional = page.locator("#additional-expertise");
       assert(await additional.isVisible());
       assert(await additional.evaluate(el => parseFloat(getComputedStyle(el).fontSize)>=15 && parseInt(getComputedStyle(el).fontWeight)>=700));
@@ -156,6 +168,8 @@ const server = createServer(async (req, res) => {
       await page.locator('.expertise-card[href="/facility-liability.html"]').click();
       await page.waitForURL(origin+"/facility-liability.html");
       assert.equal(await page.locator('a[href*="blog.naver.com"]').count(),0);
+      assert(await page.locator('.specialty-cases--guide .specialty-case-link').count() >= 1, "Guide must show published representative cases");
+      await fits("Specialty guide with representative cases");
       await page.getByRole("link",{name:"관련 보상 사례 보기"}).click();
       await page.waitForURL(url=>url.pathname==="/articles/" && url.searchParams.get("category")==="시설소유관리자배상책임");
       assert.equal(await page.locator("#article-category").inputValue(),"시설소유관리자배상책임");

@@ -1,0 +1,36 @@
+/* Related published cases: homepage specialties and specialist guides. */
+.specialty-cases { min-width:0; }
+.specialty-case-list { list-style:none; padding:0; margin:0; }
+.specialty-case-link { display:flex; align-items:flex-start; justify-content:space-between; gap:10px; color:#233b57; text-decoration:none; font-weight:650; line-height:1.65; overflow-wrap:anywhere; word-break:keep-all; }
+.specialty-case-link:hover, .specialty-all:hover { text-decoration:underline; text-underline-offset:4px; }
+.specialty-case-link:focus-visible, .specialty-all:focus-visible { outline:2px solid #906c35; outline-offset:4px; }
+.specialty-arrow { flex:none; color:#906c35; font-weight:700; }
+.specialty-all { display:inline-flex; align-items:baseline; gap:7px; color:#0d213b; font-weight:750; text-decoration:none; line-height:1.55; overflow-wrap:anywhere; word-break:keep-all; }
+.specialty-all > span { flex:none; color:#906c35; }
+.specialty-empty { color:#637083; font-size:14px; }
+.home-page .expertise-panel { min-width:0; display:flex; flex-direction:column; border-right:1px solid #dcdedc; border-bottom:1px solid #dcdedc; }
+.home-page .expertise-panel .expertise-card { flex:none; border-right:0; border-bottom:1px solid #dcdedc; }
+.home-page .specialty-cases--home { display:flex; flex-direction:column; flex:1; padding:16px 25px 18px; background:#f8f8f6; }
+.home-page .specialty-caption { margin:0 0 5px; font-size:12px; font-weight:750; color:#6d655a; }
+.home-page .specialty-case-link { font-size:14px; }
+.home-page .specialty-cases--home .specialty-all { margin-top:auto; padding-top:12px; font-size:13px; }
+.home-page .other-expertise { display:block; }
+.home-page .secondary-case-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:13px; }
+.home-page .specialty-cases--secondary { padding:12px 0 0; border-top:1px solid #dcdedc; }
+.home-page .specialty-cases--secondary h3 { font-size:17px; margin:0 0 8px; }
+.home-page .specialty-cases--secondary .specialty-case-link { font-size:13px; font-weight:500; }
+.specialty-cases--guide { margin-top:42px; padding:24px; background:#f6f7f9; border:1px solid #e3e7ed; border-radius:10px; }
+.article .specialty-cases--guide h2 { margin:0 0 10px; }
+.article .specialty-cases--guide .specialty-case-list { padding:0; margin:15px 0; }
+.article .specialty-cases--guide .specialty-case-list li { margin:0; border-top:1px solid #e3e7ed; }
+.specialty-cases--guide .specialty-case-link { padding:13px 0; font-size:16px; }
+.specialty-cases--guide .specialty-all { font-size:14px; }
+@media(max-width:1050px) {
+  .home-page .secondary-case-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:640px) {
+  .home-page .specialty-cases--home { padding:13px 16px 15px; }
+  .home-page .secondary-case-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
+  .home-page .specialty-cases--secondary { padding-top:12px; }
+  .specialty-cases--guide { padding:17px; }
+}
