@@ -16,10 +16,6 @@ last_modified_at: 2026-12-27
 final_compensation: "54,725,000원"
 ---
 
-<div class="case-gallery single">
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/cover.png" alt="기존 블로그의 스키장 안전망 충돌 사고 보상 사례 대표 이미지" width="600" height="600" loading="lazy" decoding="async"><figcaption>기존 블로그의 스키장 안전망 충돌 사고 보상 사례 대표 이미지</figcaption></figure>
-</div>
-
 안녕하세요.
 
 즐기는 손해사정사 이동윤입니다.

@@ -15,10 +15,6 @@ last_modified_at: 2026-12-27
 final_compensation: "약 7,350만 원"
 ---
 
-<div class="case-gallery single">
-  <figure><img src="/assets/images/snow-sledding-barrier-spinal-fracture/cover.png" alt="기존 블로그의 눈썰매장 척추 압박골절 보상 사례 대표 이미지" width="743" height="743" loading="lazy" decoding="async"><figcaption>기존 블로그의 눈썰매장 척추 압박골절 보상 사례 대표 이미지</figcaption></figure>
-</div>
-
 안녕하세요.
 
 즐기는 손해사정사 이동윤입니다.

@@ -12,14 +12,9 @@ tags:
   - "맥브라이드 후유장해"
   - "추가 손해배상"
 youtube_url: https://youtu.be/utI3Nu2A9Cc
-thumbnail: /assets/images/forklift-ankle-crush-workers-compensation/cover.png
 last_modified_at: 2026-12-27
 final_compensation: "16,000,000원"
 ---
-
-<div class="case-gallery single">
-  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/cover.png" alt="기존 블로그의 건설장비 발목 분쇄골절 근재보험 보상 사례 대표 이미지" width="600" height="600" loading="lazy" decoding="async"><figcaption>기존 블로그의 건설장비 발목 분쇄골절 근재보험 보상 사례 대표 이미지</figcaption></figure>
-</div>
 
 안녕하세요.
 
