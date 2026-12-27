@@ -12,6 +12,7 @@ tags:
   - "맥브라이드 후유장해"
   - "추가 손해배상"
 youtube_url: https://youtu.be/utI3Nu2A9Cc
+thumbnail: /assets/images/forklift-ankle-crush-workers-compensation/photo-07.jpg
 last_modified_at: 2026-12-27
 final_compensation: "16,000,000원"
 ---
