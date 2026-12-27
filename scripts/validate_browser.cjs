@@ -131,14 +131,15 @@ const server = createServer(async (req, res) => {
       assert.equal(await page.locator('.expertise-card').count(),4);
       const specialtyPanels = page.locator('.expertise-panel');
       assert.equal(await specialtyPanels.count(),4);
-      assert.equal(await specialtyPanels.locator('.specialty-case-link').count(),4, "Each primary specialty must link a published case");
+      assert.equal(await page.locator('#expertise .specialty-case-link').count(),0, "Individual case titles belong on guide pages, not on the homepage");
       assert.equal(await specialtyPanels.locator('.specialty-all').count(),4);
-      assert.equal(await page.locator('.secondary-case-grid .specialty-case-link').count(),4, "Other specialties must link representative cases");
       assert.equal(await page.locator('.secondary-case-grid .specialty-all').count(),4);
-      const specialtyUrls = await page.locator('#expertise .specialty-case-link').evaluateAll(links=>links.map(a=>a.href));
+      const specialtyUrls = await page.locator('#expertise .specialty-all').evaluateAll(links=>links.map(a=>a.href));
       for (const href of specialtyUrls) {
-        assert(href.startsWith(origin+"/articles/"), "Specialty links must point to individual posts");
-        assert((await page.request.get(href)).ok(), "Representative case link must resolve: "+href);
+        const url = new URL(href);
+        assert.equal(url.pathname,"/articles/", "Homepage specialty link must open the filtered case archive");
+        assert(url.searchParams.get("category") || url.searchParams.get("q"));
+        assert((await page.request.get(href)).ok(), "Specialty case archive must resolve: "+href);
       }
       assert(await page.locator('.secondary-case-grid a.specialty-all').last().evaluate(a=>{const p=new URL(a.href).searchParams;return p.get("category")==="교통사고" || p.get("q")==="교통사고";}));
       const additional = page.locator("#additional-expertise");

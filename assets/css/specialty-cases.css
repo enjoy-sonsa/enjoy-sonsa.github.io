@@ -10,27 +10,20 @@
 .specialty-empty { color:#637083; font-size:14px; }
 .home-page .expertise-panel { min-width:0; display:flex; flex-direction:column; border-right:1px solid #dcdedc; border-bottom:1px solid #dcdedc; }
 .home-page .expertise-panel .expertise-card { flex:none; border-right:0; border-bottom:1px solid #dcdedc; }
-.home-page .specialty-cases--home { display:flex; flex-direction:column; flex:1; padding:16px 25px 18px; background:#f8f8f6; }
-.home-page .specialty-caption { margin:0 0 5px; font-size:12px; font-weight:750; color:#6d655a; }
-.home-page .specialty-case-link { font-size:14px; }
-.home-page .specialty-cases--home .specialty-all { margin-top:auto; padding-top:12px; font-size:13px; }
+.home-page .specialty-cases--home { padding:11px 25px; background:#f8f8f6; }
+.home-page .specialty-cases--home .specialty-all { font-size:14px; font-weight:700; }
 .home-page .other-expertise { display:block; }
-.home-page .secondary-case-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin-top:13px; }
-.home-page .specialty-cases--secondary { padding:12px 0 0; border-top:1px solid #dcdedc; }
-.home-page .specialty-cases--secondary h3 { font-size:17px; margin:0 0 8px; }
-.home-page .specialty-cases--secondary .specialty-case-link { font-size:13px; font-weight:500; }
+.home-page .secondary-case-grid { display:flex; flex-wrap:wrap; align-items:baseline; gap:9px 24px; margin-top:9px; }
+.home-page .specialty-secondary-link { font-size:16px; }
 .specialty-cases--guide { margin-top:42px; padding:24px; background:#f6f7f9; border:1px solid #e3e7ed; border-radius:10px; }
 .article .specialty-cases--guide h2 { margin:0 0 10px; }
 .article .specialty-cases--guide .specialty-case-list { padding:0; margin:15px 0; }
 .article .specialty-cases--guide .specialty-case-list li { margin:0; border-top:1px solid #e3e7ed; }
 .specialty-cases--guide .specialty-case-link { padding:13px 0; font-size:16px; }
 .specialty-cases--guide .specialty-all { font-size:14px; }
-@media(max-width:1050px) {
-  .home-page .secondary-case-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
-}
 @media(max-width:640px) {
-  .home-page .specialty-cases--home { padding:13px 16px 15px; }
-  .home-page .secondary-case-grid { grid-template-columns:minmax(0,1fr); gap:12px; }
-  .home-page .specialty-cases--secondary { padding-top:12px; }
+  .home-page .specialty-cases--home { padding:10px 16px; }
+  .home-page .secondary-case-grid { gap:8px 16px; }
+  .home-page .specialty-secondary-link { font-size:15px; }
   .specialty-cases--guide { padding:17px; }
 }
