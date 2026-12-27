@@ -33,7 +33,13 @@ final_compensation: "21,680,000원"
 
 도로 CCTV에는 주행 중 낙상이 발생한 경위가 기록돼 있습니다.
 
-<figure class="case-video-frame"><video class="case-video" controls playsinline preload="metadata" width="640" height="480" style="aspect-ratio:4/3" poster="/assets/images/road-manhole-ebike-wrist-fracture/photo-06.jpg"><source src="/assets/images/road-manhole-ebike-wrist-fracture/cctv.mp4" type="video/mp4">동영상 재생을 지원하지 않는 브라우저입니다.</video><figcaption>실제 도로 CCTV 영상 · <a href="/assets/images/road-manhole-ebike-wrist-fracture/cctv.mp4">영상 직접 열기</a></figcaption></figure>
+<figure class="case-video-frame">
+  <video class="case-video" controls playsinline preload="metadata" width="640" height="480" style="aspect-ratio:4/3" aria-label="도로 맨홀 단차 전기바이크 전복 사고 CCTV 영상">
+    <source src="/assets/images/road-manhole-ebike-wrist-fracture/cctv.mp4" type="video/mp4">
+    이 브라우저에서는 동영상을 재생할 수 없습니다.
+  </video>
+  <figcaption class="video-caption">사고 당시 도로 CCTV 영상 · <a href="/assets/images/road-manhole-ebike-wrist-fracture/cctv.mp4">영상 직접 열기</a></figcaption>
+</figure>
 
 ## 2. 좌측 요골 원위부 골절 진단과 치료
 
