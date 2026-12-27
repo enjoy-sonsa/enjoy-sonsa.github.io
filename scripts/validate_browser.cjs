@@ -111,7 +111,11 @@ const server = createServer(async (req, res) => {
       assert(await page.locator(".hero-copy h1 em").evaluate(el=>{const s=getComputedStyle(el);return s.color==="rgb(237, 199, 126)"&&parseFloat(s.fontSize)>parseFloat(getComputedStyle(el.parentElement).fontSize);}));
       assert.deepEqual(await page.locator(".about-emphasis").allTextContents(),["20년 이상","보상의 핵심"]);
       for(const el of await page.locator(".about-emphasis").all()) assert.equal(await el.evaluate(n=>getComputedStyle(n).color),"rgb(146, 102, 33)");
-      assert.deepEqual(await page.locator(".qualification-list li").allTextContents(),["1종 손해사정사","신체손해사정사","손해평가사","건축기사"]);
+      const expectedCredentials = [["1종 손해사정사","제60000306호"],["신체손해사정사","제BD00002452호"],["손해평가사","제15-0180호"],["건축기사","제03201072952F호"]];
+      assert.deepEqual(await page.locator(".qualification-list .credential-name").allTextContents(),expectedCredentials.map(x=>x[0]));
+      assert.deepEqual(await page.locator(".qualification-list .credential-number").allTextContents(),expectedCredentials.map(x=>"자격번호 "+x[1]));
+      const credentialSchema = await page.locator('script[type="application/ld+json"]').first().evaluate(el=>JSON.parse(el.textContent)["@graph"].find(x=>x["@type"]==="Person").hasCredential.map(x=>[x.name,x.identifier]));
+      assert.deepEqual(credentialSchema,expectedCredentials,"Visible license details must agree with Person structured data");
       assert.equal(await page.locator("#resources").getAttribute("href"),"https://www.youtube.com/@enjoy-sonsa");
       assert.equal(await page.locator("#resources .youtube-icon").count(),1);
       assert(await page.locator("#resources img").evaluate(async im=>{im.loading="eager";await im.decode();return im.naturalWidth>0;}));

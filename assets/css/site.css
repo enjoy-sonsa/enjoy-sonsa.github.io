@@ -418,3 +418,8 @@ body { color:var(--ink); line-height:1.78; letter-spacing:.005em; }
 .contact-actions .contact-online:hover{background:#066c38}
 .contact-actions .contact-privacy{margin:1px 0 0;font-size:13px;line-height:1.65;color:#e4eaf0}
 .contact-privacy a,.footer-bottom a{text-decoration:underline;text-underline-offset:3px}
+
+/* Professional qualification numbers: subordinate to the existing qualification names. */
+.home-page .qualification-list li{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;column-gap:12px;row-gap:2px;min-width:0}
+.home-page .qualification-list .credential-number{font-size:13px;font-weight:500;color:#555d67;line-height:1.55;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+@media(max-width:640px){.home-page .qualification-list .credential-number{font-size:12px}}
