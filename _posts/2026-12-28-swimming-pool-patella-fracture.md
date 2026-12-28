@@ -64,5 +64,3 @@ X-ray, MRI 검사에서 우측 슬개골 분쇄골절(S82.00) 진단이 내려�
 
 - [풋살장 인조잔디 훼손으로 인한 아킬레스건 파열 사례](/articles/2026/12/25/futsal-artificial-turf-achilles-rupture/)
 - [눈썰매장 안전시설 충돌로 인한 척추 압박골절 사례](/articles/2026/12/27/snow-sledding-barrier-spinal-fracture/)
-
-*원자료 작성일: 2021년 5월 10일. 당시 손해배상 검토 결과와 현재 참고 판례를 구분했습니다.*

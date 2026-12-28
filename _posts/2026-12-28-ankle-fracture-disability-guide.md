@@ -19,7 +19,14 @@ tags:
 
 ## 1. 진단명보다 손상 부위와 회복 상태를 함께 확인합니다
 
-발목관절은 경골·비골의 아래쪽과 거골이 이루는 구조입니다. 손상 범위는 다음처럼 구분할 수 있습니다.
+발목관절은 경골·비골의 아래쪽과 거골이 이루는 구조입니다. 발목 양측의 인대는 관절의 안정성을 유지합니다.
+
+<figure style="margin:24px 0;text-align:center">
+  <img src="/assets/images/ankle-fracture-disability-guide/ankle-anatomy.jpg" alt="발목의 안쪽 및 바깥쪽 해부학 구조. 경골, 비골, 내과, 삼각인대, 전거비인대, 종비인대와 거골하관절의 위치" width="1481" height="1677" loading="lazy" decoding="async" style="width:min(100%,640px);height:auto">
+  <figcaption style="font-size:.92rem;color:#536172;text-align:left;margin-top:10px"><strong>발목관절의 해부학적 구조</strong> · 위는 안쪽(내측), 아래는 바깥쪽(외측)입니다. 경골(Tibia), 비골(Fibula), 내과(Medial malleolus), 삼각인대(Deltoid ligament), 전거비인대(Anterior talofibular ligament), 종비인대(Calcaneofibular ligament)와 거골하관절(Subtalar joint)을 확인할 수 있습니다.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:919_Ankle_Feet_Joints.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 원본 그대로</small></figcaption>
+</figure>
+
+손상 범위는 다음처럼 구분할 수 있습니다.
 
 | 진단명 | 주요 손상 부위 |
 |---|---|
@@ -34,6 +41,33 @@ tags:
 ## 2. 개인보험의 장해지급률은 가입 약관으로 확인합니다
 
 상해·재해후유장해 담보에서는 해당 계약의 장해분류표와 판정 기준을 우선 확인합니다. 질병·상해보험 표준약관 장해분류표는 하지의 관절 기능 평가에 운동범위 등의 객관적인 자료를 사용합니다.
+
+### 발목의 관절운동 방향과 기준 각도
+
+발목관절 자체(거퇴관절)의 주요 움직임은 배굴과 저굴입니다. 내반과 외반은 주로 거골하관절과 발의 다른 관절이 함께 움직이면서 이루어집니다. 후유장해 평가에서는 적용 기준에 따라 이들 운동범위를 함께 측정합니다.
+
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:24px 0">
+  <figure style="margin:0;padding:12px;border:1px solid #e3e7ed;border-radius:12px;text-align:center">
+    <img src="/assets/images/ankle-fracture-disability-guide/dorsiflexion-plantarflexion.jpg" alt="발등을 정강이 방향으로 들어 올리는 배굴과 발끝을 아래쪽으로 내리는 저굴 방향" width="611" height="874" loading="lazy" decoding="async" style="width:min(100%,300px);height:auto">
+    <figcaption style="font-size:.92rem;color:#536172;text-align:left"><strong>배굴·저굴</strong><br>배굴(Dorsiflexion): 발등을 정강이 쪽으로 들어 올리기.<br>저굴·척굴(Plantar flexion): 발끝을 아래쪽으로 내리기.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:Dorsiplantar.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 원본 그대로</small></figcaption>
+  </figure>
+  <figure style="margin:0;padding:12px;border:1px solid #e3e7ed;border-radius:12px;text-align:center">
+    <img src="/assets/images/ankle-fracture-disability-guide/inversion-eversion.jpg" alt="발바닥을 몸의 중심선 쪽으로 향하게 하는 내반과 바깥쪽으로 향하게 하는 외반 방향" width="601" height="871" loading="lazy" decoding="async" style="width:min(100%,300px);height:auto">
+    <figcaption style="font-size:.92rem;color:#536172;text-align:left"><strong>내반·외반</strong><br>내반·내번(Inversion): 발바닥을 몸의 중심선 쪽으로 돌리기.<br>외반·외번(Eversion): 발바닥을 바깥쪽으로 돌리기.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:Eversion_and_inversion.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 원본 그대로</small></figcaption>
+  </figure>
+</div>
+
+산업재해보상보험법 시행규칙 별표 4의 평균 운동가능영역을 예로 들면 다음과 같습니다.
+
+| 운동 방향 | 기준 각도 |
+|---|---:|
+| 배굴(발등쪽 굽히기) | 20° |
+| 저굴·척굴(발바닥쪽 굽히기) | 40° |
+| 내반·내번(안쪽 뒤집기) | 30° |
+| 외반·외번(바깥쪽 뒤집기) | 20° |
+| 합계 | 110° |
+
+위 각도는 해당 법령의 평가 기준값이지 개인마다 동일한 정상 각도나 특정 보험금 지급을 보장하는 수치가 아닙니다. 개인보험은 가입 당시 약관의 기준과 측정 방법을, 배상책임에서는 별도의 노동능력상실 평가 기준을 확인해야 합니다.
 
 발목의 배굴·저굴·내반·외반 운동 제한과 영구적 기능 저하 여부를 전문의가 평가한 뒤 가입 약관에 대입합니다. 예를 들어 일반적인 장해분류표에는 관절 기능 완전 상실 30%, 심한 장해 20%, 뚜렷한 장해 10%, 약간의 장해 5%의 분류가 있습니다. 해당 지급률의 적용 여부와 장해 판정 시기, 한시 장해 인정 조건, 내고정물의 영향은 체결 당시 약관 및 구체적 의학적 상태를 확인해야 합니다.
 
@@ -64,7 +98,8 @@ tags:
 ## 6. 기준 확인과 관련 사례
 
 - [보험업감독업무시행세칙 장해분류표(부표 9, 2025.6.30. 개정 사항 반영)](https://www.law.go.kr/LSW/flDownload.do?bylClsCd=200201&flSeq=167076957)
+- [산업재해보상보험법 시행규칙 별표 4: 평균 운동가능영역](https://www.law.go.kr/LSW/flDownload.do?bylClsCd=110201&flSeq=153186427&gubun=)
+- [OpenStax 해부생리학: 발목관절 및 발의 운동](https://openstax.org/books/anatomy-and-physiology/pages/9-6-anatomy-of-selected-synovial-joints)
+- [OpenStax 해부생리학: 관절운동 방향](https://openstax.org/books/anatomy-and-physiology/pages/9-5-types-of-body-movements)
 - [서울아산병원 인체정보: 발목관절](https://amccp.amc.seoul.kr/asan/healthinfo/body/bodyDetail.do?bodyId=175)
 - [산재 이후 발목 분쇄골절 근재보험 추가 보상 사례](/articles/2026/12/27/forklift-ankle-crush-workers-compensation/)
-
-*2021년 12월 29일부터 2026년 3월 20일까지의 발목 골절 관련 원자료 7건을 주제별로 통합하고, 2026년 12월 28일 기준 참고 자료를 확인해 재정리했습니다. 아킬레스건·거골·종골 및 무릎 인대의 세부 주제는 별도 자료로 관리합니다.*

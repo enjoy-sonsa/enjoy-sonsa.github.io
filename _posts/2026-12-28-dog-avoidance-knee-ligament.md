@@ -62,5 +62,3 @@ tags:
 
 - [일상생활배상책임보험 보상 범위와 청구 절차](/articles/2026/12/28/daily-liability-coverage-guide/)
 - [스키장 충돌사고 일상생활배상책임보험 보상 사례](/articles/2026/12/23/ski-resort-collision-liability/)
-
-*원자료 작성일: 2021년 2월 15일. 과거 사례로서 당시 사실과 평가 결과를 설명합니다.*
