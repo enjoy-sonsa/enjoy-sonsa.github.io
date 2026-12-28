@@ -109,3 +109,7 @@ X-ray 및 CT 검사에서 좌측 족관절 원위부 경골 및 비골 분쇄골
 이 사건의 사고 경위 및 보상 진행 과정을 설명한 영상입니다.
 
 {% include article-video.html heading=false %}
+
+## 관련 보상 가이드
+
+- [발목 골절·탈구 후유장해 평가: 개인보험 지급률과 배상책임 노동능력상실률의 차이](/articles/2026/12/28/ankle-fracture-disability-guide/)
