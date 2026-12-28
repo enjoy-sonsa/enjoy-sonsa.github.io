@@ -122,7 +122,7 @@ const server = createServer(async (req, res) => {
         await details.locator("summary").click();
         assert(await details.evaluate(el=>el.open));
         const images=await details.locator(".credential-gallery img").evaluateAll(async imgs=>{
-          await Promise.all(imgs.map(im=>im.decode()));
+          await Promise.all(imgs.map(async im=>{im.loading="eager";await im.decode();}));
           return imgs.map(im=>{const r=im.getBoundingClientRect();return {width:r.width,height:r.height,x:r.x,right:r.right,naturalWidth:im.naturalWidth,naturalHeight:im.naturalHeight};});
         });
         assert.equal(images.length,2);
