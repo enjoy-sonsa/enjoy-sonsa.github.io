@@ -120,6 +120,29 @@
     }
 
     .contact-buttons .contact-online{background:#087b40;color:#fff;grid-column:1/-1}.contact-buttons .contact-online:hover{background:#066c38}
+
+    /* Standard article photo widths; preserve the original image and its evidence. */
+    .article{--photo-landscape:640px;--photo-portrait:440px;--photo-square:520px}
+    body[data-content-type="information"] .article{--photo-landscape:760px;--photo-portrait:560px;--photo-square:600px}
+    .article img[data-photo-orientation]{display:block;width:min(100%,var(--photo-width,var(--photo-landscape)))!important;max-width:100%!important;height:auto!important;margin-inline:auto!important;object-fit:contain;object-position:center;border-radius:5px}
+    .article img[data-photo-orientation="landscape"]{--photo-width:var(--photo-landscape)}
+    .article img[data-photo-orientation="portrait"]{--photo-width:var(--photo-portrait)}
+    .article img[data-photo-orientation="square"]{--photo-width:var(--photo-square)}
+    .article .case-gallery.single{max-width:var(--photo-landscape)}
+    .article img[data-photo-frame="landscape"]{--photo-frame:4/3}
+    .article img[data-photo-frame="portrait"]{--photo-frame:3/4}
+    .article img[data-photo-frame="square"]{--photo-frame:1/1}
+    @media(min-width:641px){
+      .article .article-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+      .article .case-gallery:not(.single) img[data-photo-frame],.article .article-photo-grid img[data-photo-frame]{
+        width:100%!important;height:auto!important;aspect-ratio:var(--photo-frame);object-fit:contain;background:#f6f6f4;
+      }
+    }
+    @media(max-width:640px){
+      .article .article-photo-grid{grid-template-columns:minmax(0,1fr)!important}
+      .article img[data-photo-orientation="portrait"]{width:min(85%,var(--photo-width))!important}
+      .article img[data-photo-orientation="square"]{width:min(90%,var(--photo-width))!important}
+    }
   </style>
   {% include photo-protection.html %}
 </head>
@@ -133,6 +156,53 @@
     {% if compensation_value != empty %}{% unless content contains 'class="case-compensation"' %}<p>{{ page.final_compensation_label | default: '최종 손해배상금' | escape }}: {% include article-compensation.html %}</p>{% endunless %}{% endif %}
     {% unless content contains 'src="https://www.youtube-nocookie.com/embed/' %}{% include article-video.html %}{% endunless %}
   </article>
+  <script>
+  (() => {
+    const article = document.querySelector('article.article');
+    if (!article) return;
+    const images = Array.from(article.querySelectorAll('img'));
+    const classify = (image) => {
+      const width = image.naturalWidth || Number(image.getAttribute('width'));
+      const height = image.naturalHeight || Number(image.getAttribute('height'));
+      if (!(width > 0 && height > 0)) return;
+      const ratio = width / height;
+      image.dataset.photoOrientation = ratio > 1.1 ? 'landscape' : ratio < 0.9 ? 'portrait' : 'square';
+    };
+    const groups = Array.from(article.querySelectorAll('.case-gallery:not(.single)'));
+    article.querySelectorAll('div').forEach((group) => {
+      if (group.classList.contains('case-gallery')) return;
+      const figures = Array.from(group.children).filter((child) => child.tagName === 'FIGURE' && child.querySelector('img'));
+      if (figures.length > 1 && getComputedStyle(group).display === 'grid') {
+        group.classList.add('article-photo-grid');
+        groups.push(group);
+      }
+    });
+    const alignRows = (group) => {
+      const pictures = Array.from(group.children)
+        .map((child) => child.tagName === 'IMG' ? child : child.querySelector('img'))
+        .filter(Boolean);
+      for (let i = 0; i < pictures.length; i += 2) {
+        const row = pictures.slice(i, i + 2);
+        const first = row[0].dataset.photoOrientation;
+        if (!first || row.some((image) => !image.dataset.photoOrientation)) continue;
+        const frame = row.every((image) => image.dataset.photoOrientation === first) ? first : 'square';
+        row.forEach((image) => { image.dataset.photoFrame = frame; });
+      }
+    };
+    images.forEach(classify);
+    groups.forEach(alignRows);
+    images.forEach((image) => {
+      if (!image.complete) {
+        image.addEventListener('load', () => {
+          classify(image);
+          const group = groups.find((candidate) => candidate.contains(image));
+          if (group) alignRows(group);
+        }, { once: true });
+      }
+    });
+  })();
+  </script>
+
   {% include article-contact.html %}
   <nav class="article-nav" aria-label="게시글 이동"><a href="{{ parent_path }}">← {{ parent_label }} 전체 보기</a>{% if page.category %}{% if page.content_type == "information" %}{% assign related_type = site.posts | where_exp: "post", "post.content_type != 'information'" %}{% assign matching = related_type | where: "category", page.category %}{% if matching.size > 0 %}<a href="/articles/?category={{ page.category | url_encode }}">같은 분야 보상 사례</a>{% endif %}{% else %}{% assign related_type = site.posts | where: "content_type", "information" %}{% assign matching = related_type | where: "category", page.category %}{% if matching.size > 0 %}<a href="/notes/?category={{ page.category | url_encode }}">같은 분야 보상 가이드</a>{% endif %}{% endif %}{% endif %}<a href="/">홈페이지</a></nav>
   {% unless page.content_type == "information" %}<p class="article-registration">홈페이지 등록일: <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time></p>{% endunless %}
