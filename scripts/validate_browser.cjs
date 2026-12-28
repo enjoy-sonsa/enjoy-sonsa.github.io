@@ -111,11 +111,27 @@ const server = createServer(async (req, res) => {
       assert(await page.locator(".hero-copy h1 em").evaluate(el=>{const s=getComputedStyle(el);return s.color==="rgb(237, 199, 126)"&&parseFloat(s.fontSize)>parseFloat(getComputedStyle(el.parentElement).fontSize);}));
       assert.deepEqual(await page.locator(".about-emphasis").allTextContents(),["20년 이상","보상의 핵심"]);
       for(const el of await page.locator(".about-emphasis").all()) assert.equal(await el.evaluate(n=>getComputedStyle(n).color),"rgb(146, 102, 33)");
-      const expectedCredentials = [["1종 손해사정사","제60000306호"],["신체손해사정사","제BD00002452호"],["손해평가사","제15-0180호"],["건축기사","제03201072952F호"]];
+      const expectedCredentials = [["1종 손해사정사","제600000306호"],["신체손해사정사","제BD00002452호"],["손해평가사","제15-0180호"],["건축기사","제03201072952F호"]];
       assert.deepEqual(await page.locator(".qualification-list .credential-name").allTextContents(),expectedCredentials.map(x=>x[0]));
       assert.deepEqual(await page.locator(".qualification-list .credential-number").allTextContents(),expectedCredentials.map(x=>"자격번호 "+x[1]));
       const credentialSchema = await page.locator('script[type="application/ld+json"]').first().evaluate(el=>JSON.parse(el.textContent)["@graph"].find(x=>x["@type"]==="Person").hasCredential.map(x=>[x.name,x.identifier]));
       assert.deepEqual(credentialSchema,expectedCredentials,"Visible license details must agree with Person structured data");
+      const verifyCredentialGallery = async () => {
+        const details=page.locator(".credential-documents");
+        assert(!(await details.evaluate(el=>el.open)),"Registration certificates must stay collapsed by default");
+        await details.locator("summary").click();
+        assert(await details.evaluate(el=>el.open));
+        const images=await details.locator(".credential-gallery img").evaluateAll(async imgs=>{
+          await Promise.all(imgs.map(im=>im.decode()));
+          return imgs.map(im=>{const r=im.getBoundingClientRect();return {width:r.width,height:r.height,x:r.x,right:r.right,naturalWidth:im.naturalWidth,naturalHeight:im.naturalHeight};});
+        });
+        assert.equal(images.length,2);
+        for(const im of images){assert(im.naturalWidth===1200&&im.naturalHeight===1660,"Registration certificate image invalid");assert(im.x>=0&&im.right<=await page.evaluate(()=>innerWidth)+1,"Certificate outside viewport");}
+        assert(Math.abs(images[0].width-images[1].width)<=1&&Math.abs(images[0].height-images[1].height)<=1,"Registration certificate size mismatch");
+        await fits("Expanded registration certificates");
+        await details.locator("summary").click();
+      };
+      await verifyCredentialGallery();
       assert.equal(await page.locator("#resources").getAttribute("href"),"https://www.youtube.com/@enjoy-sonsa");
       assert.equal(await page.locator("#resources .youtube-icon").count(),1);
       assert(await page.locator("#resources img").evaluate(async im=>{im.loading="eager";await im.decode();return im.naturalWidth>0;}));
@@ -127,6 +143,7 @@ const server = createServer(async (req, res) => {
       if(width===390){
         await page.setViewportSize({width:320,height:740});
         await fits("Brand homepage at 320px");
+        await verifyCredentialGallery();
         await page.setViewportSize({width,height:850});
       }
       assert.equal(await page.locator('main a[href*="blog.naver.com"]').count(),0);
