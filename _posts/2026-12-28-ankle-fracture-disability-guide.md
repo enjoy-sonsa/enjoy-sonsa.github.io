@@ -23,7 +23,7 @@ tags:
 
 <figure style="margin:24px 0;text-align:center">
   <img src="/assets/images/ankle-fracture-disability-guide/ankle-anatomy.jpg" alt="발목의 안쪽 및 바깥쪽 해부학 구조. 경골, 비골, 내과, 삼각인대, 전거비인대, 종비인대와 거골하관절의 위치" width="1481" height="1677" loading="lazy" decoding="async" style="width:min(100%,640px);height:auto">
-  <figcaption style="font-size:.92rem;color:#536172;text-align:left;margin-top:10px"><strong>발목관절의 해부학적 구조</strong> · 위는 안쪽(내측), 아래는 바깥쪽(외측)입니다. 경골(Tibia), 비골(Fibula), 내과(Medial malleolus), 삼각인대(Deltoid ligament), 전거비인대(Anterior talofibular ligament), 종비인대(Calcaneofibular ligament)와 거골하관절(Subtalar joint)을 확인할 수 있습니다.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:919_Ankle_Feet_Joints.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 도판 내용 변경 없음(메타데이터만 제거)</small></figcaption>
+  <figcaption style="font-size:.92rem;color:#536172;text-align:left;margin-top:10px"><strong>발목관절의 해부학적 구조</strong> · 위는 안쪽(내측), 아래는 바깥쪽(외측)입니다. 경골(Tibia), 비골(Fibula), 내과(Medial malleolus), 삼각인대(Deltoid ligament), 전거비인대(Anterior talofibular ligament), 종비인대(Calcaneofibular ligament)와 거골하관절(Subtalar joint)을 확인할 수 있습니다.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:919_Ankle_Feet_Joints.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
 </figure>
 
 손상 범위는 다음처럼 구분할 수 있습니다.
@@ -49,11 +49,11 @@ tags:
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin:24px 0">
   <figure style="margin:0;padding:12px;border:1px solid #e3e7ed;border-radius:12px;text-align:center">
     <img src="/assets/images/ankle-fracture-disability-guide/dorsiflexion-plantarflexion.jpg" alt="발등을 정강이 방향으로 들어 올리는 배굴과 발끝을 아래쪽으로 내리는 저굴 방향" width="611" height="874" loading="lazy" decoding="async" style="width:min(100%,300px);height:auto">
-    <figcaption style="font-size:.92rem;color:#536172;text-align:left"><strong>배굴·저굴</strong><br>배굴(Dorsiflexion): 발등을 정강이 쪽으로 들어 올리기.<br>저굴·척굴(Plantar flexion): 발끝을 아래쪽으로 내리기.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:Dorsiplantar.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 원본 그대로</small></figcaption>
+    <figcaption style="font-size:.92rem;color:#536172;text-align:left"><strong>배굴·저굴</strong><br>배굴(Dorsiflexion): 발등을 정강이 쪽으로 들어 올리기.<br>저굴·척굴(Plantar flexion): 발끝을 아래쪽으로 내리기.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:Dorsiplantar.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
   </figure>
   <figure style="margin:0;padding:12px;border:1px solid #e3e7ed;border-radius:12px;text-align:center">
     <img src="/assets/images/ankle-fracture-disability-guide/inversion-eversion.jpg" alt="발바닥을 몸의 중심선 쪽으로 향하게 하는 내반과 바깥쪽으로 향하게 하는 외반 방향" width="601" height="871" loading="lazy" decoding="async" style="width:min(100%,300px);height:auto">
-    <figcaption style="font-size:.92rem;color:#536172;text-align:left"><strong>내반·외반</strong><br>내반·내번(Inversion): 발바닥을 몸의 중심선 쪽으로 돌리기.<br>외반·외번(Eversion): 발바닥을 바깥쪽으로 돌리기.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:Eversion_and_inversion.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 원본 그대로</small></figcaption>
+    <figcaption style="font-size:.92rem;color:#536172;text-align:left"><strong>내반·외반</strong><br>내반·내번(Inversion): 발바닥을 몸의 중심선 쪽으로 돌리기.<br>외반·외번(Eversion): 발바닥을 바깥쪽으로 돌리기.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:Eversion_and_inversion.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></small></figcaption>
   </figure>
 </div>
 
