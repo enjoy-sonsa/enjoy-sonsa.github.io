@@ -23,7 +23,7 @@ tags:
 
 <figure style="margin:24px 0;text-align:center">
   <img src="/assets/images/ankle-fracture-disability-guide/ankle-anatomy.jpg" alt="발목의 안쪽 및 바깥쪽 해부학 구조. 경골, 비골, 내과, 삼각인대, 전거비인대, 종비인대와 거골하관절의 위치" width="1481" height="1677" loading="lazy" decoding="async" style="width:min(100%,640px);height:auto">
-  <figcaption style="font-size:.92rem;color:#536172;text-align:left;margin-top:10px"><strong>발목관절의 해부학적 구조</strong> · 위는 안쪽(내측), 아래는 바깥쪽(외측)입니다. 경골(Tibia), 비골(Fibula), 내과(Medial malleolus), 삼각인대(Deltoid ligament), 전거비인대(Anterior talofibular ligament), 종비인대(Calcaneofibular ligament)와 거골하관절(Subtalar joint)을 확인할 수 있습니다.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:919_Ankle_Feet_Joints.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 원본 그대로</small></figcaption>
+  <figcaption style="font-size:.92rem;color:#536172;text-align:left;margin-top:10px"><strong>발목관절의 해부학적 구조</strong> · 위는 안쪽(내측), 아래는 바깥쪽(외측)입니다. 경골(Tibia), 비골(Fibula), 내과(Medial malleolus), 삼각인대(Deltoid ligament), 전거비인대(Anterior talofibular ligament), 종비인대(Calcaneofibular ligament)와 거골하관절(Subtalar joint)을 확인할 수 있습니다.<br><small>그림 출처: <a href="https://commons.wikimedia.org/wiki/File:919_Ankle_Feet_Joints.jpg">OpenStax College / Wikimedia Commons</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · 도판 내용 변경 없음(메타데이터만 제거)</small></figcaption>
 </figure>
 
 손상 범위는 다음처럼 구분할 수 있습니다.
