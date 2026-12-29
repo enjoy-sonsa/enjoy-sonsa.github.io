@@ -103,3 +103,5 @@ tags:
 - [OpenStax 해부생리학: 관절운동 방향](https://openstax.org/books/anatomy-and-physiology/pages/9-5-types-of-body-movements)
 - [서울아산병원 인체정보: 발목관절](https://amccp.amc.seoul.kr/asan/healthinfo/body/bodyDetail.do?bodyId=175)
 - [산재 이후 발목 분쇄골절 근재보험 추가 보상 사례](/articles/2026/12/27/forklift-ankle-crush-workers-compensation/)
+- [공원 경사 산책로 좌측 발목 삼복사골절 사례](/articles/2026/12/29/park-path-ankle-fracture/)
+- [함몰 보도블록 우측 발목 삼복사골절 사례](/articles/2026/12/29/sunken-sidewalk-trimalleolar-fracture/)

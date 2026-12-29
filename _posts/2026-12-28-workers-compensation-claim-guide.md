@@ -96,3 +96,4 @@ tags:
 - [대법원 2025. 6. 26. 선고 2023다297141 판결](https://www.law.go.kr/precInfoP.do?precSeq=607205)
 - [상법 제724조(보험자와 제3자와의 관계)](https://www.law.go.kr/lsLinkProc.do?joNo=072400000&lsNm=%EC%83%81%EB%B2%95&mode=2)
 - [지게차 작업 중 발목 분쇄골절 근재보험 추가 보상 사례](/articles/2026/12/27/forklift-ankle-crush-workers-compensation/)
+- [건설현장 개구부 추락 복벽·안면부 장해 근재보험 9,800만 원 추가 보상 사례](/articles/2026/12/29/construction-opening-fall-workers-compensation/)
