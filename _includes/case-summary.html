@@ -1,0 +1,17 @@
+{% if page.case_summary %}
+<section class="case-summary" aria-labelledby="case-summary-heading">
+  <h2 id="case-summary-heading">핵심 보상 사례 요약</h2>
+  <table class="case-summary-table">
+    <colgroup><col class="case-summary-label-col"><col></colgroup>
+    <thead><tr><th scope="col">구분</th><th scope="col">내용</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">사건 유형</th><td>{{ page.case_summary.insurance | escape }}</td></tr>
+      <tr><th scope="row">진단명</th><td>{{ page.case_summary.diagnosis | escape }}</td></tr>
+      <tr><th scope="row">주요 치료</th><td>{{ page.case_summary.treatment | escape }}</td></tr>
+      <tr><th scope="row">핵심 쟁점</th><td>{{ page.case_summary.issues | escape }}</td></tr>
+      {% if page.case_summary.disability %}<tr><th scope="row">후유장해</th><td>{{ page.case_summary.disability | escape }}</td></tr>{% endif %}
+      {% if page.final_compensation %}<tr><th scope="row">{{ page.final_compensation_label | default: '최종 손해배상금' | escape }}</th><td>{% include article-compensation.html %}{% if page.case_summary.amount_note %}<span class="case-summary-amount-note"> ({{ page.case_summary.amount_note | escape }})</span>{% endif %}</td></tr>{% endif %}
+    </tbody>
+  </table>
+</section>
+{% endif %}
