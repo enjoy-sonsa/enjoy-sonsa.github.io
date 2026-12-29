@@ -25,6 +25,10 @@ tags:
 
 재해자는 하도급업체 소속으로 설비공사 현장에서 덕트 설치에 필요한 자재를 운반하던 중이었습니다. 지하 작업 통로에 놓인 합판 아래에는 개구부가 있었고, 합판이 파손되면서 지하 1층에서 지하 4층으로 추락했습니다. 덮개의 하중 지지 여부와 통제 조치 등 추락 위험에 대한 작업장 안전관리가 주요 쟁점이었습니다.
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/fall-reconstruction.jpg" alt="합판으로 덮인 개구부에 작업자가 추락하는 사고 상황 AI 재현 이미지" width="1200" height="800" loading="lazy" decoding="async"><figcaption>사고 경위를 설명하기 위한 AI 재현 이미지(실제 사고 현장 사진 아님)</figcaption></figure>
+</div>
+
 ## 2. 복합 부상과 장기 치료
 
 - 상악골 및 하악골 골절, 치아 파절 및 탈구
@@ -55,6 +59,10 @@ tags:
 ## 5. 근재보험 추가 지급 결과
 
 산재보험의 급여 63,606,650원과 별도로 근재보험에서 추가 손해배상금 {% include article-compensation.html %}을 지급받았습니다. 본문 금액은 해당 사건의 실제 합의 결과이며 현재 다른 사고의 지급기준을 제시하는 것은 아닙니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/settlement-redacted.jpg" alt="개인정보와 인감을 비식별 처리한 실제 합의서 수령금액 98,000,000원 발췌" width="600" height="360" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌 — 수령금액 9,800만 원(개인정보·인감 비식별 처리)</figcaption></figure>
+</div>
 
 산재 장해등급이 결정된 것만으로 민사상 추가 손해가 모두 산정되었다고 볼 수 없습니다. 사업주의 배상책임, 근재보험의 담보내용, 사고와 장해의 인과관계, 소득 및 동일 성질의 산재급여 공제를 개별적으로 검토해야 합니다. 현재의 손해액 산정과 관련된 판례는 아래 보상 가이드에서 별도로 확인할 수 있습니다.
 
