@@ -104,7 +104,7 @@ tags:
 이 사례에서는 휴대전화를 보며 보행한 사정 등이 반영되어 피해자 과실 50%가 적용되었고, 최종 손해배상금은 {% include article-compensation.html %}(3,339만 원)으로 정리되었습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/sidewalk-fall/photo-21.jpg" alt="손해배상 결과 관련 자료" width="568" height="380" loading="lazy" decoding="async"><figcaption>손해배상 결과 관련 자료</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-21.jpg" alt="실제 합의서 발췌 — 최종 합의금 33,390,000원" width="568" height="380" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌 — 최종 합의금 33,390,000원</figcaption></figure>
 </div>
 
 ## 6. 보행로 사고에서 확인할 실무 쟁점

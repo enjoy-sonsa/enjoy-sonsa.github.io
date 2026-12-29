@@ -26,6 +26,10 @@ tags:
 | 슬라이드·튜브 | 출발 및 도착 구간 통제, 탑승 방법, 이용 기준, 안전시설 상태 |
 | 젖은 통로나 계단 | 바닥 재질과 미끄럼 방지 상태, 배수, 경사, 위험 안내와 관리 기록 |
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/waterpark-accident-liability-guide/wave-pool-direction.jpg" alt="이용객이 있는 파도풀에서 파도의 진행 방향을 화살표로 표시한 자료 사진" width="563" height="376" loading="lazy" decoding="async"><figcaption>파도풀의 이용 밀집도와 파도 진행 방향을 설명하는 자료 사진입니다.</figcaption></figure>
+</div>
+
 파도풀에서 이용객끼리 충돌하거나 시설 바닥에 충격을 입었다면 그 사실만으로 시설 운영자의 책임이 결정되는 것은 아닙니다. 위험을 줄일 수 있는 관리 조치가 충분했는지, 이용 수칙을 준수했는지 등 구체적 경위를 검토해야 합니다.
 
 ## 2. 사고 직후에는 치료와 기록 확보가 우선입니다
@@ -33,6 +37,10 @@ tags:
 부상을 입으면 이용을 중단하고 안전요원이나 관리자에게 알립니다. 응급조치가 필요한 상황에서는 신속한 진료를 우선해야 합니다. 가능한 경우 의무실 기록과 사고 발생 보고를 남겨두면 사고 시점과 부상 부위를 확인하는 데 도움이 됩니다.
 
 시설은 영업 종료 후 청소·점검을 하고, 성수기 종료 뒤에는 운영이 중단되기도 합니다. 당시 현장이 변경되거나 CCTV가 삭제되기 전에 보존을 요청하고 사진과 목격자 자료를 확보하는 것이 중요합니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/waterpark-accident-liability-guide/wave-pool-crowd.jpg" alt="여러 이용객이 파도풀에서 파도의 이동에 따라 밀집한 모습" width="559" height="366" loading="lazy" decoding="async"><figcaption>파도가 발생할 때 이용객의 밀집과 이동 상황을 보여주는 자료 사진입니다.</figcaption></figure>
+</div>
 
 ## 3. 보험 접수 및 책임 확인
 

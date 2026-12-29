@@ -71,6 +71,10 @@ tags:
 
 건설현장은 공사가 끝나면 구조와 작업자가 달라질 수 있습니다. 치료가 진행 중이더라도 가능한 범위에서 사고 경위와 현장 자료를 보존하고, 고용관계 및 소속 회사와 원청의 보험 가입 여부를 확인하는 것이 좋습니다.
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/workers-compensation-claim-guide/construction-site.jpg" alt="크레인과 건설 작업 구역이 보이는 공사현장 자료 사진" width="600" height="433" loading="lazy" decoding="async"><figcaption>공사현장의 작업 환경을 이해하기 위한 자료 사진입니다. 공사 진행에 따라 현장 상태가 변경될 수 있습니다.</figcaption></figure>
+</div>
+
 산재급여와 치료 경과가 정리된 이후 손해액을 구체적으로 산정하는 경우가 많지만, 반드시 산재가 끝난 다음에야 보험에 사고를 접수할 수 있는 것은 아닙니다. 사고 접수와 청구권의 소멸시효도 미리 확인해야 합니다. 책임보험이 적용되는 경우에는 상법 제724조 제2항에 따른 피해자의 직접청구 가능성도 검토할 수 있습니다.
 
 ## 5. 청구서류는 어디에서 준비하나요?

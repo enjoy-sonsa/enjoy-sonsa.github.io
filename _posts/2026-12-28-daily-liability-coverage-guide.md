@@ -23,6 +23,10 @@ tags:
 
 예를 들어 일반 자전거 사고, 반려견으로 인한 사고, 다른 사람의 물건을 실수로 파손한 사고, 보험증권에 기재된 주택에서 발생한 누수 등입니다. 다만 사고가 일어났다는 이유만으로 보험금이 지급되는 것은 아닙니다. 손해 발생, 법률상 책임, 피보험자 범위, 담보 및 면책 조건이 모두 확인되어야 합니다.
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/daily-liability-coverage-guide/damaged-phone.jpg" alt="화면이 파손된 스마트폰을 그린 삽화" width="600" height="382" loading="lazy" decoding="async"><figcaption>타인의 휴대전화 파손과 같은 대물사고의 예시 삽화입니다.</figcaption></figure>
+</div>
+
 ## 2. 개인·가족·자녀 담보의 차이를 확인합니다
 
 | 확인 항목 | 실무 검토 사항 |
@@ -38,6 +42,10 @@ tags:
 업무 수행으로 발생한 배상책임, 자동차나 전동킥보드 운행에 따른 손해, 고의 사고, 세대를 같이하는 친족 간의 손해 및 소유·사용·관리하는 재물의 손해 등에는 면책이 적용될 수 있습니다. 구체적 예외나 특약은 개별 약관을 확인합니다.
 
 누수 사고에서는 원인 주택이 해당 보험증권에 기재되어 있는지 중요합니다. 금융감독원의 2024년 누수 관련 안내에 따르면 2020년 4월 약관 개정 이후의 가입 건은 소유하면서 임대한 주택도 계약 조건을 충족할 경우 보장 대상이 될 수 있습니다. 건물 공용부분의 하자와 개별세대의 책임, 손해방지비용과 피해 주택 복구비는 구분해서 검토해야 합니다. 이사하거나 소유권이 변경되면 보험사에 증권과 주소를 확인하는 것이 좋습니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/daily-liability-coverage-guide/water-leak.jpg" alt="누수로 천장과 벽지가 손상된 공간의 삽화" width="600" height="411" loading="lazy" decoding="async"><figcaption>누수로 인한 천장·벽면 손상의 예시 삽화입니다. 원인 주택과 피해 범위, 복구비를 구분해 검토합니다.</figcaption></figure>
+</div>
 
 ## 4. 대인·대물 손해액과 자기부담금
 

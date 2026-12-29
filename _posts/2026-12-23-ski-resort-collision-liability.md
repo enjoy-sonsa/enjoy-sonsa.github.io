@@ -86,7 +86,7 @@ CCTV, 의료자료 및 유사 판례에 대한 검토 결과를 바탕으로 손
 최종적으로 피해자는 {% include article-compensation.html %}의 손해배상금을 지급받았습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/ski-resort-collision/photo-07.jpg" alt="스키장 스노보드 충돌사고에 대한 최종 손해배상금 16,090,000원이 기재된 합의서" width="600" height="332" loading="lazy" decoding="async"><figcaption>최종 손해배상금 16,090,000원</figcaption></figure>
+  <figure><img src="/assets/images/ski-resort-collision/photo-07.jpg" alt="스키장 스노보드 충돌사고에 대한 최종 손해배상금 16,090,000원이 기재된 합의서" width="600" height="332" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌 — 최종 손해배상금 16,090,000원</figcaption></figure>
 </div>
 
 ## 6. 스키장 충돌사고에서 확인할 실무 쟁점

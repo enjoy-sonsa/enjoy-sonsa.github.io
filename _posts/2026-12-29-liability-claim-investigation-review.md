@@ -30,6 +30,10 @@ tags:
 
 사고로 크게 다쳤다는 사정만으로 상대방의 배상책임이 자동으로 성립하는 것은 아닙니다. 책임이 확인된 뒤에도 인과관계, 피해자 과실과 실제 손해액을 별도로 검토해야 합니다.
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/liability-claim-investigation-review/site-investigation-illustration.jpg" alt="조사자가 보도블록 파손 구역을 줄자와 카메라로 기록하는 모습의 재현 이미지" width="1200" height="800" loading="lazy" decoding="async"><figcaption>현장 상태를 측정하고 촬영하는 방법을 설명하기 위한 AI 재현 이미지입니다. 실제 사고 현장 사진은 아닙니다.</figcaption></figure>
+</div>
+
 ## 2. 현장조사에 대응할 때 준비할 자료
 
 - 사고 장소·시간·경위를 정확히 기록하고 사진, CCTV, 목격자 진술, 사고 접수 자료를 준비합니다.
@@ -38,6 +42,10 @@ tags:
 - 수리비·견적서·사고 당시 재물 가치를 확인할 수 있는 자료는 대물사고에 활용합니다.
 
 조사를 일률적으로 거부하는 대신 관련 자료의 목적과 범위를 확인해 사실관계를 정확하게 전달하는 것이 좋습니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-03.jpg" alt="실제 보도블록 파손 사고에서 단차 높이를 재는 줄자 사진" width="386" height="257" loading="lazy" decoding="async"><figcaption>실제 사례의 보도블록 단차 측정 모습. <a href="/articles/2026/12/28/sidewalk-block-shoulder-fracture/">보도블록 파손 사고 보상 사례</a></figcaption></figure>
+</div>
 
 ## 3. 보험사의 법률자문은 무엇을 검토할까요?
 

@@ -110,7 +110,7 @@ tags:
 최종적으로 도급업자배상책임보험에서 치료비, 일실수입, 위자료 등을 포함한 손해배상금 {% include article-compensation.html %}을 지급받았습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-15.jpg" alt="도급업자배상책임보험 손해배상금 33,961,000원이 기재된 합의서" width="600" height="387" loading="lazy" decoding="async"><figcaption>최종 손해배상금 33,961,000원</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-15.jpg" alt="도급업자배상책임보험 손해배상금 33,961,000원이 기재된 합의서" width="600" height="387" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌 — 최종 손해배상금 33,961,000원</figcaption></figure>
 </div>
 
 아울러 피해자가 가입해 둔 개인보험에서도 상해후유장해보험금을 별도로 지급받았습니다. 위 손해배상금에는 별도의 개인보험 보험금이 포함되지 않았습니다.

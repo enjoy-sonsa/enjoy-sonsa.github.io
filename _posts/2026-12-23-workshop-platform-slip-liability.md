@@ -83,7 +83,7 @@ tags:
 치료비, 위자료 및 후유장해에 따른 일실수입 등을 검토한 결과, 피해자는 최종적으로 {% include article-compensation.html %}의 손해배상금을 지급받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/workshop-platform-slip/photo-09.jpg" alt="최종 손해배상금 45,819,000원이 기재된 합의서" width="600" height="442" loading="lazy" decoding="async"><figcaption>최종 손해배상금 45,819,000원</figcaption></figure>
+  <figure><img src="/assets/images/workshop-platform-slip/photo-09.jpg" alt="최종 손해배상금 45,819,000원이 기재된 합의서" width="600" height="442" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌 — 최종 손해배상금 45,819,000원</figcaption></figure>
   <figure><img src="/assets/images/workshop-platform-slip/photo-10.jpg" alt="보상 절차 종료 후 의뢰인과 나눈 감사 메시지" width="400" height="473" loading="lazy" decoding="async"><figcaption>보상 절차 종료 후 의뢰인의 메시지</figcaption></figure>
 </div>
 

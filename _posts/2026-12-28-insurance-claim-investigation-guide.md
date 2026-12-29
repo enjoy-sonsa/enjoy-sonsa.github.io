@@ -53,6 +53,10 @@ tags:
 
 의료자문은 보험사가 제출 자료에 대한 의학적 판단을 확인하기 위해 외부 의료진의 의견을 구하는 절차입니다. 의료증거 사이에 차이가 있거나 의학적 정보가 부족한 상황 등에서 활용될 수 있습니다.
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/insurance-claim-investigation-guide/medical-consent-form.jpg" alt="의료판정 의뢰 관련 설명 및 동의서 양식의 의뢰 사유 항목" width="709" height="384" loading="lazy" decoding="async"><figcaption>의료판정 의뢰 관련 설명 및 동의서 양식 예시. 의뢰 사유와 동의 범위를 확인하세요.</figcaption></figure>
+</div>
+
 생명·손해보험협회의 의료자문 표준내부통제기준은 보험회사에 공정한 지급심사를 위한 의료자문 절차와 기준을 제시합니다. 동의 여부를 판단하기 전 아래 항목을 확인하는 것이 좋습니다.
 
 - 보험사가 추가적인 의견을 구하고자 하는 구체적인 의학적 쟁점

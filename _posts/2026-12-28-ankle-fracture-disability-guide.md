@@ -38,6 +38,10 @@ tags:
 
 골절이나 탈구 이후의 치료 방법과 재활 과정은 전위, 관절 안정성 및 의학적 판단에 따라 달라집니다. 골절의 이름이나 수술 여부만으로 후유장해가 자동으로 인정되는 것은 아닙니다.
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/ankle-fracture-disability-guide/ankle-xray.jpg" alt="발목 X-ray에서 경골, 비골, 거골, 종골의 위치를 표시한 영상" width="700" height="443" loading="lazy" decoding="async"><figcaption>발목의 뼈 구조를 X-ray에서 확인하는 예시입니다. 진단명과 손상 위치를 구분하는 데 참고할 수 있습니다.</figcaption></figure>
+</div>
+
 ## 2. 개인보험의 장해지급률은 가입 약관으로 확인합니다
 
 상해·재해후유장해 담보에서는 해당 계약의 장해분류표와 판정 기준을 우선 확인합니다. 질병·상해보험 표준약관 장해분류표는 하지의 관절 기능 평가에 운동범위 등의 객관적인 자료를 사용합니다.
