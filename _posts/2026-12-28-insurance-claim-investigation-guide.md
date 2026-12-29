@@ -5,6 +5,13 @@ description: "개인보험 보험금 청구 후 현장조사가 진행되는 이
 category: "후유장해"
 original_published_at: "2022-11-04"
 content_type: "information"
+youtube_url: https://youtu.be/-ubGztW3LMw
+youtube_published_at: "2023-04-03"
+youtube_title: "보험금 청구 후 현장조사 대응방법"
+related_youtube_videos:
+  - url: https://youtu.be/cuydvVUZOG8
+    title: "보험사의 의료자문 요청 대응방법"
+    published_at: "2024-05-03"
 tags:
   - "보험금 현장조사"
   - "개인보험"
@@ -94,3 +101,11 @@ tags:
 - [보험업법 제189조(손해사정사의 의무 등)](https://www.law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1032888879)
 - [보험연구원: 의료자문 실시 및 보험분쟁 현황](https://www.kiri.or.kr/pdf/%EC%97%B0%EA%B5%AC%EC%9E%90%EB%A3%8C/%EC%97%B0%EA%B5%AC%EB%B3%B4%EA%B3%A0%EC%84%9C/nre2023-10_2.pdf)
 - [발목 골절·탈구 후유장해 평가: 개인보험 지급률과 배상책임 노동능력상실률의 차이](/articles/2026/12/28/ankle-fracture-disability-guide/)
+
+## 관련 유튜브 영상
+
+{% include article-video.html heading=false label=page.youtube_title %}
+
+{% for related_video in page.related_youtube_videos %}
+{% include article-video.html heading=false url=related_video.url label=related_video.title %}
+{% endfor %}

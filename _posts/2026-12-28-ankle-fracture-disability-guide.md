@@ -5,6 +5,13 @@ description: "외과·내과·양과·삼복사 골절 및 발목 탈구 이후 
 category: "후유장해"
 original_published_at: "2021-12-29"
 content_type: "information"
+youtube_url: https://youtu.be/5PTHbOyhNpo
+youtube_published_at: "2024-09-25"
+youtube_title: "삼복사골절 후 발목 후유장해 평가"
+related_youtube_videos:
+  - url: https://youtu.be/MP76ASiEezQ
+    title: "거골 골절 후 발목 후유장해 보상 사례"
+    published_at: "2026-03-20"
 tags:
   - "발목 골절 후유장해"
   - "삼복사골절"
@@ -122,3 +129,11 @@ tags:
 - [산재 이후 발목 분쇄골절 근재보험 추가 보상 사례](/articles/2026/12/27/forklift-ankle-crush-workers-compensation/)
 - [공원 경사 산책로 좌측 발목 삼복사골절 사례](/articles/2026/12/29/park-path-ankle-fracture/)
 - [함몰 보도블록 우측 발목 삼복사골절 사례](/articles/2026/12/29/sunken-sidewalk-trimalleolar-fracture/)
+
+## 관련 유튜브 영상
+
+{% include article-video.html heading=false label=page.youtube_title %}
+
+{% for related_video in page.related_youtube_videos %}
+{% include article-video.html heading=false url=related_video.url label=related_video.title %}
+{% endfor %}

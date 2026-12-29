@@ -5,6 +5,8 @@ description: "산재보험과 근재보험의 차이, 근재보험 가입 확인
 category: "산재·근재보험"
 original_published_at: "2022-06-08"
 content_type: "information"
+youtube_url: https://youtu.be/YcYu0AUBFHc
+youtube_published_at: "2024-06-06"
 tags:
   - "근재보험"
   - "산재보험 추가 보상"
@@ -110,3 +112,9 @@ tags:
 - [상법 제724조(보험자와 제3자와의 관계)](https://www.law.go.kr/lsLinkProc.do?joNo=072400000&lsNm=%EC%83%81%EB%B2%95&mode=2)
 - [지게차 작업 중 발목 분쇄골절 근재보험 추가 보상 사례](/articles/2026/12/27/forklift-ankle-crush-workers-compensation/)
 - [건설현장 개구부 추락 복벽·안면부 장해 근재보험 9,800만 원 추가 보상 사례](/articles/2026/12/29/construction-opening-fall-workers-compensation/)
+
+## 관련 유튜브 영상
+
+산재보험과 근재보험의 관계 및 산업재해 사고 처리 시 유의사항을 안내한 영상입니다.
+
+{% include article-video.html heading=false %}

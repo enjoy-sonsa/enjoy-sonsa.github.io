@@ -1,5 +1,5 @@
-{% if page.youtube_url and page.youtube_url != empty %}
-{% assign youtube_url = page.youtube_url | strip %}
+{% assign youtube_url = include.url | default: page.youtube_url | strip %}
+{% if youtube_url and youtube_url != empty %}
 {% assign short_prefix = youtube_url | slice: 0, 17 %}
 {% assign watch_prefix = youtube_url | slice: 0, 32 %}
 {% assign watch_prefix_bare = youtube_url | slice: 0, 28 %}
@@ -16,7 +16,8 @@
 {% endif %}
 {% if video_id.size == 11 %}
 {% unless include.heading == false %}<h2>관련 유튜브 영상</h2>{% endunless %}
-<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ video_id | url_encode }}" title="{{ page.title | escape }} 관련 유튜브 영상 - 즐거운 보상TV" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+{% if include.label and include.label != empty %}<h3>{{ include.label | escape }}</h3>{% endif %}
+<div class="video-embed"><iframe src="https://www.youtube-nocookie.com/embed/{{ video_id | url_encode }}" title="{{ include.label | default: page.title | escape }} 관련 유튜브 영상 - 즐거운 보상TV" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
 <p class="video-caption"><a href="https://youtu.be/{{ video_id | url_encode }}" target="_blank" rel="noopener noreferrer">유튜브에서 영상 보기</a> · 즐거운 보상TV</p>
 {% endif %}
 {% endif %}

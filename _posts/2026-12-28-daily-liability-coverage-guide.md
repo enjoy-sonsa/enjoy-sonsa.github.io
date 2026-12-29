@@ -5,6 +5,13 @@ description: "일상생활 중 타인에게 손해를 입힌 사고, 가족일�
 category: "일상생활배상책임"
 original_published_at: "2022-02-17"
 content_type: "information"
+youtube_url: https://youtu.be/csDT49GcACo
+youtube_published_at: "2023-01-10"
+youtube_title: "일상생활배상책임보험의 보장 범위와 면책"
+related_youtube_videos:
+  - url: https://youtu.be/LsFMGE6N5LE
+    title: "일상생활배상책임보험의 손해배상 항목과 과실 검토"
+    published_at: "2023-07-31"
 tags:
   - "일상생활배상책임보험"
   - "일배책"
@@ -96,3 +103,11 @@ tags:
 - [상법 제724조: 보험자의 직접청구 관련 규정](https://www.law.go.kr/LSW/lsLinkProc.do?joNo=072400000&lsNm=%EC%83%81%EB%B2%95&mode=2)
 - [반려견을 피하다 무릎 인대가 파열된 실제 사례](/articles/2026/12/28/dog-avoidance-knee-ligament/)
 - [버스 하차 중 승객에 의해 넘어져 무릎 골절을 입은 실제 사례](/articles/2026/12/28/bus-disembark-knee-fracture/)
+
+## 관련 유튜브 영상
+
+{% include article-video.html heading=false label=page.youtube_title %}
+
+{% for related_video in page.related_youtube_videos %}
+{% include article-video.html heading=false url=related_video.url label=related_video.title %}
+{% endfor %}

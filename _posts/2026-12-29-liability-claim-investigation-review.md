@@ -4,6 +4,13 @@ date: "2026-12-29T09:04:00+09:00"
 description: "배상책임보험 사고 접수 후 현장조사, 과실 및 법률자문, 의료자문, 증빙 제출과 손해배상금 검토 방법을 개인보험 청구와 구분하여 안내합니다."
 category: "손해액 산정"
 content_type: "information"
+youtube_url: https://youtu.be/_0P6mkLd5As
+youtube_published_at: "2023-11-28"
+youtube_title: "배상책임사고 현장조사 대응방법"
+related_youtube_videos:
+  - url: https://youtu.be/KGt9SKvnC6c
+    title: "배상책임사고의 핵심 입증 요건"
+    published_at: "2023-03-27"
 tags:
   - "배상책임사고"
   - "현장조사"
@@ -80,3 +87,11 @@ tags:
 - [영업배상책임보험의 보상 범위와 사고 처리](/liability-insurance.html)
 - [공원 산책로 사고 면책 재검토 및 과실 협의 사례](/articles/2026/12/29/park-path-ankle-fracture/)
 - [개인보험 보험금 청구 후 현장조사·의료자문 대응 방법](/articles/2026/12/28/insurance-claim-investigation-guide/)
+
+## 관련 유튜브 영상
+
+{% include article-video.html heading=false label=page.youtube_title %}
+
+{% for related_video in page.related_youtube_videos %}
+{% include article-video.html heading=false url=related_video.url label=related_video.title %}
+{% endfor %}
