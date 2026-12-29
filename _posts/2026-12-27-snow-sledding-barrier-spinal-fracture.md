@@ -35,7 +35,7 @@ case_summary:
 피해자는 가족과 눈썰매장을 방문해 안전요원의 안내를 받고 어린 자녀와 함께 탑승했습니다. 하강 이후 충분히 감속하지 못하고 도착지점 끝단에 설치된 에어바운스 하단에 충돌했습니다. 썰매에서 튕겨 나온 피해자는 허리 부위에 충격을 입었습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/snow-sledding-barrier-spinal-fracture/photo-01.png" alt="눈썰매장 도착지점 충돌 사고의 재현 이미지" width="600" height="400" loading="lazy" decoding="async"><figcaption>눈썰매장 도착지점 충돌 사고의 재현 이미지</figcaption></figure>
+  <figure><img src="/assets/images/snow-sledding-barrier-spinal-fracture/photo-01.png" alt="눈썰매장 도착지점 충돌 사고의 AI 재현 이미지 · 실제 인물 및 사고 사진 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>눈썰매장 도착지점 충돌 사고의 AI 재현 이미지 · 실제 인물 및 사고 사진 아님</figcaption></figure>
 </div>
 
 ## 2. 척추 압박골절 진단 및 치료

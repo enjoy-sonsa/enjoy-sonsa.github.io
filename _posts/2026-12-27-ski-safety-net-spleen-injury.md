@@ -43,7 +43,7 @@ case_summary:
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-05.png" alt="슬로프 안전망 충돌과 이탈 사고의 재현 이미지" width="600" height="400" loading="lazy" decoding="async"><figcaption>슬로프 안전망 충돌과 이탈 사고의 재현 이미지</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-05.png" alt="슬로프 안전망 충돌과 이탈 사고의 AI 재현 이미지 · 실제 인물 및 사고 사진 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>슬로프 안전망 충돌과 이탈 사고의 AI 재현 이미지 · 실제 인물 및 사고 사진 아님</figcaption></figure>
 </div>
 
 ## 2. 중증 부상의 진단과 비장 절제술

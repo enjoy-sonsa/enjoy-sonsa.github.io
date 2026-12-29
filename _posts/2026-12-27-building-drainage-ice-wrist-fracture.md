@@ -35,7 +35,7 @@ case_summary:
 퇴근하던 피해자가 버스에서 내려 건물 앞 인도를 걸었습니다. 낮에 흘러나온 물이 저녁 무렵 얼어 있었고, 어두운 보행 환경에서 빙판을 미처 확인하지 못했습니다. 피해자는 미끄러지면서 왼손으로 바닥을 짚어 손목을 다쳤습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-01.png" alt="빙판에서 미끄러진 상황을 설명하기 위한 재현 이미지" width="600" height="400" loading="lazy" decoding="async"><figcaption>빙판에서 미끄러진 상황을 설명하기 위한 재현 이미지</figcaption></figure>
+  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-01.png" alt="빙판에서 미끄러진 상황을 설명하기 위한 AI 재현 이미지 · 실제 인물 및 사고 사진 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>빙판에서 미끄러진 상황을 설명하기 위한 AI 재현 이미지 · 실제 인물 및 사고 사진 아님</figcaption></figure>
 </div>
 
 ## 2. 좌측 손목의 골절 및 수술
