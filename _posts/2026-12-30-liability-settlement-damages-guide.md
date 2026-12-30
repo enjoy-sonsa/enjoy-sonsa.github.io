@@ -9,6 +9,9 @@ content_type: "information"
 youtube_url: "https://youtu.be/2-5XUFsJv4Q"
 youtube_published_at: "2023-12-12"
 youtube_title: "이걸 모르고 합의를 한다고? 큰 실수 하시는 겁니다! (37회)"
+related_youtube_videos:
+  - url: "https://youtu.be/iAQzrQgTz_k"
+    title: "배상책임보험 보상항목"
 tags:
   - "배상책임보험 합의금"
   - "손해액 산정"
@@ -99,3 +102,9 @@ tags:
 배상책임보험의 후유장해 일실수입 산정 방법과 과실상계를 설명하는 영상입니다.
 
 {% include article-video.html heading=false label=page.youtube_title %}
+
+배상책임보험의 주요 보상항목을 설명하는 영상입니다.
+
+{% for related_video in page.related_youtube_videos %}
+{% include article-video.html heading=false url=related_video.url label=related_video.title %}
+{% endfor %}
