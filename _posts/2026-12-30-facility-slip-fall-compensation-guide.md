@@ -5,8 +5,7 @@ description: "목욕탕·샤워실·펜션·계단에서 미끄러지거나 걸�
 category: "시설소유관리자배상책임"
 original_published_at: "2023-11-20"
 content_type: "information"
-youtube_url: "https://youtu.be/L4XJnJol26U"
-youtube_published_at: "2025-10-23"
+youtube_url: "https://youtu.be/MdBiqKULtuU"
 tags:
   - "미끄러짐 사고"
   - "낙상사고"
@@ -72,6 +71,6 @@ tags:
 
 ## 관련 유튜브 영상
 
-숙박시설 바닥 하자로 인한 실제 낙상 사고와 보상 진행 과정을 설명하는 영상입니다.
+미끄러짐·낙상사고의 배상책임보험 청구와 과실 판단에 참고할 수 있는 관련 영상입니다.
 
 {% include article-video.html heading=false %}
