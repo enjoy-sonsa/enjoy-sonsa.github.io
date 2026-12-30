@@ -75,12 +75,12 @@ const server = createServer(async (req, res) => {
         assert.equal((await bodyAmount.innerText()).trim(), expected);
         assert(await bodyAmount.evaluate(el => {
           const style = getComputedStyle(el), parent = getComputedStyle(el.parentElement);
-          return style.color === "rgb(185, 28, 28)" && parseFloat(style.fontSize) >= parseFloat(parent.fontSize) * 1.3 && parseInt(style.fontWeight) >= 700;
+          return style.color === "rgb(185, 28, 28)" && Math.abs(parseFloat(style.fontSize) - parseFloat(parent.fontSize)) < 0.01 && parseInt(style.fontWeight) >= 700;
         }), "Body final compensation highlight missing");
         assert.equal((await amount.innerText()).trim(), expected);
         assert(await amount.evaluate(el => {
           const style = getComputedStyle(el), parent = getComputedStyle(el.parentElement);
-          return style.color === "rgb(185, 28, 28)" && parseFloat(style.fontSize) > parseFloat(parent.fontSize) && parseInt(style.fontWeight) >= 700;
+          return style.color === "rgb(185, 28, 28)" && Math.abs(parseFloat(style.fontSize) - parseFloat(parent.fontSize)) < 0.01 && parseInt(style.fontWeight) >= 700;
         }), "Final compensation style missing");
       };
       const verifyArticleTypography = async () => {
