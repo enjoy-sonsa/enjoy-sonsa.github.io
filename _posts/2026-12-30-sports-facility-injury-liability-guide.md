@@ -6,8 +6,7 @@ category: "체육·레저시설 사고"
 original_published_at: "2023-10-16"
 last_modified_at: "2026-12-30"
 content_type: "information"
-youtube_url: "https://youtu.be/get92J6ZxEw"
-youtube_published_at: "2025-12-18"
+youtube_url: "https://youtu.be/ydTfZLfVvnY"
 tags:
   - "체육시설배상책임보험"
   - "헬스장 부상"
@@ -77,6 +76,6 @@ tags:
 
 ## 관련 유튜브 영상
 
-풋살장 인조잔디의 시설 하자와 경기 중 사고의 보상 쟁점을 다룬 실제 사례 영상입니다.
+운동 중 부상과 배상책임보험의 보상 쟁점을 이해하는 데 참고할 수 있는 관련 영상입니다.
 
 {% include article-video.html heading=false %}
