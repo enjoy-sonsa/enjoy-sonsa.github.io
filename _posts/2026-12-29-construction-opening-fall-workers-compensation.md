@@ -63,8 +63,8 @@ case_summary:
 정리된 후유장해 소견에서 복벽 재건술에 따른 복부 장해는 노동능력상실률 15% 영구장해, 안면부 교합 이상과 통증에 대한 장해는 10% 영구장해로 평가됐습니다. 이는 각각의 평가 결과로 두 비율을 단순 합산해 최종 장해율로 볼 수는 없습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/photo-02.jpg" alt="복벽 재건술 후 복부 영구장해 15% 평가 자료" width="466" height="263" loading="lazy" decoding="async"><figcaption>복벽 재건술 후 복부 영구장해 15% 평가 자료</figcaption></figure>
-  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/photo-03.jpg" alt="안면부 교합 이상 영구장해 10% 평가 자료" width="466" height="275" loading="lazy" decoding="async"><figcaption>안면부 교합 이상 영구장해 10% 평가 자료</figcaption></figure>
+  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/photo-02.jpg" alt="복벽 재건술 후 복부 영구장해 15% 평가 자료" width="600" height="338" loading="lazy" decoding="async"><figcaption>복벽 재건술 후 복부 영구장해 15% 평가 자료</figcaption></figure>
+  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/photo-03.jpg" alt="안면부 교합 이상 영구장해 10% 평가 자료" width="550" height="324" loading="lazy" decoding="async"><figcaption>안면부 교합 이상 영구장해 10% 평가 자료</figcaption></figure>
 </div>
 
 ## 5. 근재보험 추가 지급 결과
@@ -72,7 +72,7 @@ case_summary:
 산재보험의 급여 63,606,650원과 별도로 근재보험에서 추가 손해배상금 {% include article-compensation.html %}을 지급받았습니다. 본문 금액은 해당 사건의 실제 합의 결과이며 현재 다른 사고의 지급기준을 제시하는 것은 아닙니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/settlement-redacted.jpg" alt="개인정보와 인감을 비식별 처리한 실제 합의서 수령금액 98,000,000원 발췌" width="600" height="360" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌 — 수령금액 9,800만 원(개인정보·인감 비식별 처리)</figcaption></figure>
+  <figure><img src="/assets/images/construction-opening-fall-workers-compensation/settlement-redacted.jpg" alt="개인정보와 인감을 비식별 처리한 실제 합의서 수령금액 98,000,000원 발췌" width="600" height="377" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌 — 수령금액 9,800만 원(개인정보·인감 비식별 처리)</figcaption></figure>
 </div>
 
 산재 장해등급이 결정된 것만으로 민사상 추가 손해가 모두 산정되었다고 볼 수 없습니다. 사업주의 배상책임, 근재보험의 담보내용, 사고와 장해의 인과관계, 소득 및 동일 성질의 산재급여 공제를 개별적으로 검토해야 합니다. 현재의 손해액 산정과 관련된 판례는 아래 보상 가이드에서 별도로 확인할 수 있습니다.

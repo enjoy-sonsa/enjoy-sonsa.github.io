@@ -45,8 +45,8 @@ case_summary:
   <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-02.jpg" alt="경부 척수 손상 및 경추 골절 진단 자료" width="600" height="352" loading="lazy" decoding="async"><figcaption>경부 척수 손상 및 경추 골절 진단 자료</figcaption></figure>
 </div>
 <div class="case-gallery">
-  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-03.jpg" alt="경추 골절 및 탈구 부위를 표시한 CT 영상" width="466" height="516" loading="lazy" decoding="async"><figcaption>경추 골절 및 탈구 부위를 표시한 CT 영상</figcaption></figure>
-  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-04.jpg" alt="경추 전후방 척추 유합술을 확인할 수 있는 방사선 영상" width="466" height="543" loading="lazy" decoding="async"><figcaption>경추 전후방 척추 유합술을 확인할 수 있는 방사선 영상</figcaption></figure>
+  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-03.jpg" alt="경추 골절 및 탈구 부위를 표시한 CT 영상" width="600" height="664" loading="lazy" decoding="async"><figcaption>경추 골절 및 탈구 부위를 표시한 CT 영상</figcaption></figure>
+  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-04.jpg" alt="경추 전후방 척추 유합술을 확인할 수 있는 방사선 영상" width="600" height="699" loading="lazy" decoding="async"><figcaption>경추 전후방 척추 유합술을 확인할 수 있는 방사선 영상</figcaption></figure>
 </div>
 
 의뢰인은 호흡과 영양 섭취 보조 및 24시간 간병이 필요한 상태로 치료를 이어갔습니다. 장기 입원 중 욕창 감염과 패혈증 쇼크까지 발생하여 가족들의 치료비 및 간병비 부담이 더욱 커졌습니다.
@@ -78,7 +78,7 @@ case_summary:
 
 <div class="case-gallery">
   <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-08.jpg" alt="산재보험 급여 지급확인 자료" width="600" height="257" loading="lazy" decoding="async"><figcaption>산재보험 급여 지급확인 자료</figcaption></figure>
-  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-09.jpg" alt="제3자의 행위에 따른 재해발생신고서" width="466" height="409" loading="lazy" decoding="async"><figcaption>제3자의 행위에 따른 재해발생신고서</figcaption></figure>
+  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-09.jpg" alt="제3자의 행위에 따른 재해발생신고서" width="600" height="526" loading="lazy" decoding="async"><figcaption>제3자의 행위에 따른 재해발생신고서</figcaption></figure>
 </div>
 
 ## 5. 최종 후유장해보험금 수령 결과

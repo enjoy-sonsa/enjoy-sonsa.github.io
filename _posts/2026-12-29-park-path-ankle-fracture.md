@@ -44,7 +44,7 @@ case_summary:
 
 <div class="case-gallery">
   <figure><img src="/assets/images/park-path-ankle-fracture/photo-02.jpg" alt="좌측 발목 보호대를 착용한 치료 경과" width="338" height="227" loading="lazy" decoding="async"><figcaption>좌측 발목 보호대를 착용한 치료 경과</figcaption></figure>
-  <figure><img src="/assets/images/park-path-ankle-fracture/photo-03.jpg" alt="좌측 발목 삼복사골절 내고정술 후 X-ray" width="386" height="426" loading="lazy" decoding="async"><figcaption>좌측 발목 삼복사골절 내고정술 후 X-ray</figcaption></figure>
+  <figure><img src="/assets/images/park-path-ankle-fracture/photo-03.jpg" alt="좌측 발목 삼복사골절 내고정술 후 X-ray" width="639" height="705" loading="lazy" decoding="async"><figcaption>좌측 발목 삼복사골절 내고정술 후 X-ray</figcaption></figure>
 </div>
 
 ## 3. 최초 보험사 판단과 재검토 요청

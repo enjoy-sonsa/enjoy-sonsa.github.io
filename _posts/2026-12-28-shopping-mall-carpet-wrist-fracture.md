@@ -38,7 +38,7 @@ case_summary:
 피해자는 현장 직원에게 즉시 사고 사실을 알렸습니다. 쇼핑몰 측은 CCTV와 직원 진술을 확인한 뒤 시설 관리상의 문제를 인정하고 배상책임보험으로 사고를 접수했습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/shopping-mall-carpet-wrist-fracture/photo-01.jpg" alt="쇼핑몰 입구의 피해자 보행 경로가 표시된 CCTV 자료" width="386" height="327" loading="lazy" decoding="async"><figcaption>사고 당시 피해자의 이동 경로를 표시한 CCTV 자료</figcaption></figure>
+  <figure><img src="/assets/images/shopping-mall-carpet-wrist-fracture/photo-01.jpg" alt="쇼핑몰 입구의 피해자 보행 경로가 표시된 CCTV 자료" width="438" height="371" loading="lazy" decoding="async"><figcaption>사고 당시 피해자의 이동 경로를 표시한 CCTV 자료</figcaption></figure>
 </div>
 
 ## 2. 좌측 요골 원위부 골절과 치료
@@ -46,8 +46,8 @@ case_summary:
 좌측 요골 원위부 골절(S52.520) 진단 아래 관혈적 정복술 및 내고정술을 시행했습니다. 약 11개월간 경과 관찰과 통원치료를 거쳤으며 금속 제거술도 받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/shopping-mall-carpet-wrist-fracture/photo-02.jpg" alt="좌측 손목 골절 X-ray" width="386" height="481" loading="lazy" decoding="async"><figcaption>좌측 요골 원위부 골절 영상</figcaption></figure>
-  <figure><img src="/assets/images/shopping-mall-carpet-wrist-fracture/photo-03.jpg" alt="좌측 손목 골절 수술 후 금속판과 나사못 고정 X-ray" width="386" height="604" loading="lazy" decoding="async"><figcaption>좌측 손목 수술 후 내고정 상태</figcaption></figure>
+  <figure><img src="/assets/images/shopping-mall-carpet-wrist-fracture/photo-02.jpg" alt="좌측 손목 골절 X-ray" width="432" height="538" loading="lazy" decoding="async"><figcaption>좌측 요골 원위부 골절 영상</figcaption></figure>
+  <figure><img src="/assets/images/shopping-mall-carpet-wrist-fracture/photo-03.jpg" alt="좌측 손목 골절 수술 후 금속판과 나사못 고정 X-ray" width="398" height="623" loading="lazy" decoding="async"><figcaption>좌측 손목 수술 후 내고정 상태</figcaption></figure>
 </div>
 
 ## 3. 보험사의 골다공증 기여도 주장

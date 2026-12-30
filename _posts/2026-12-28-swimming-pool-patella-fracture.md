@@ -36,8 +36,8 @@ case_summary:
 문화센터 수영장 회원이 탈의 후 강습을 받기 위해 수영장 내부를 이동하던 중 앞선 강습에서 사용한 교보재를 밟고 넘어졌습니다. 우측 슬개골을 바닥에 충격했고 강사의 119 신고로 병원에 이송됐습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/swimming-pool-patella-fracture/photo-01.jpg" alt="문화센터 수영장 내부 전경" width="386" height="288" loading="lazy" decoding="async"><figcaption>문화센터 수영장 내부 전경</figcaption></figure>
-  <figure><img src="/assets/images/swimming-pool-patella-fracture/photo-02.jpg" alt="수영장 내 사고 발생 지점 표시" width="386" height="308" loading="lazy" decoding="async"><figcaption>수영장 내 사고 발생 지점 표시</figcaption></figure>
+  <figure><img src="/assets/images/swimming-pool-patella-fracture/photo-01.jpg" alt="문화센터 수영장 내부 전경" width="480" height="358" loading="lazy" decoding="async"><figcaption>문화센터 수영장 내부 전경</figcaption></figure>
+  <figure><img src="/assets/images/swimming-pool-patella-fracture/photo-02.jpg" alt="수영장 내 사고 발생 지점 표시" width="487" height="388" loading="lazy" decoding="async"><figcaption>수영장 내 사고 발생 지점 표시</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
@@ -53,7 +53,7 @@ X-ray, MRI 검사에서 우측 슬개골 분쇄골절(S82.00) 진단이 내려�
 보험사는 교보재가 보이는 상태였다는 이유로 높은 피해자 과실을 주장했습니다. 수영장 바닥의 일반적인 물기와 별개로, 강습 후에 교보재를 정리하지 않은 상태가 직접적인 사고 원인이었다는 점을 현장 및 CCTV 자료, 유사 판례와 법률자문을 토대로 제시했습니다. 최종적으로 피해자 과실은 40%로 조정됐습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/swimming-pool-patella-fracture/photo-04.jpg" alt="사고 당시 CCTV 정지 화면 발췌" width="386" height="531" loading="lazy" decoding="async"><figcaption>사고 당시 CCTV 정지 화면 발췌</figcaption></figure>
+  <figure><img src="/assets/images/swimming-pool-patella-fracture/photo-04.jpg" alt="사고 당시 CCTV 정지 화면 발췌" width="499" height="687" loading="lazy" decoding="async"><figcaption>사고 당시 CCTV 정지 화면 발췌</figcaption></figure>
 </div>
 
 ## 4. 가동연한과 실제 소득의 확인

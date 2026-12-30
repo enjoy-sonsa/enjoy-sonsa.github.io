@@ -38,8 +38,8 @@ case_summary:
 안전망이 충격을 견디지 못하면서 피해자는 슬로프 밖으로 이탈해 나무에 부딪혔습니다. 주변 이용객의 구조 요청과 패트롤의 도움으로 병원에 이송됐습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-03.jpg" alt="스키장 슬로프 가장자리의 실제 안전망 설치 상태" width="466" height="313" loading="lazy" decoding="async"><figcaption>스키장 슬로프 가장자리의 실제 안전망 설치 상태</figcaption></figure>
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-06.jpg" alt="슬로프 가장자리 안전망 구조와 주변 수목" width="466" height="315" loading="lazy" decoding="async"><figcaption>슬로프 가장자리 안전망 구조와 주변 수목</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-03.jpg" alt="스키장 슬로프 가장자리의 실제 안전망 설치 상태" width="600" height="403" loading="lazy" decoding="async"><figcaption>스키장 슬로프 가장자리의 실제 안전망 설치 상태</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-06.jpg" alt="슬로프 가장자리 안전망 구조와 주변 수목" width="600" height="405" loading="lazy" decoding="async"><figcaption>슬로프 가장자리 안전망 구조와 주변 수목</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
@@ -55,14 +55,14 @@ case_summary:
 - 폐쇄성 늑골 골절
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-01.jpg" alt="비장 열상 등 진단서 발췌" width="466" height="304" loading="lazy" decoding="async"><figcaption>비장 열상 등 진단서 발췌</figcaption></figure>
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-08.jpg" alt="사고 경위가 기록된 입원기록 발췌" width="466" height="246" loading="lazy" decoding="async"><figcaption>사고 경위가 기록된 입원기록 발췌</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-01.jpg" alt="비장 열상 등 진단서 발췌" width="600" height="391" loading="lazy" decoding="async"><figcaption>비장 열상 등 진단서 발췌</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-08.jpg" alt="사고 경위가 기록된 입원기록 발췌" width="558" height="295" loading="lazy" decoding="async"><figcaption>사고 경위가 기록된 입원기록 발췌</figcaption></figure>
 </div>
 
 비장 손상으로 응급 개복수술을 받았으며 비장을 절제했습니다. 이후 거주지 인근 대학병원으로 옮겨 입원치료를 이어갔습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-04.jpg" alt="비장 절제 개복수술 후 남은 수술 부위 사진" width="466" height="516" loading="lazy" decoding="async"><figcaption>비장 절제 개복수술 후 남은 수술 부위 사진</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-04.jpg" alt="비장 절제 개복수술 후 남은 수술 부위 사진" width="600" height="665" loading="lazy" decoding="async"><figcaption>비장 절제 개복수술 후 남은 수술 부위 사진</figcaption></figure>
 </div>
 
 ## 3. 스키장의 배상책임 부인과 검토 항목
@@ -90,8 +90,8 @@ case_summary:
 최종 손해배상금은 {% include article-compensation.html %}으로, 합의에 따른 지급요청서에 기재된 금액입니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-09.jpg" alt="후유장해 평가에 관한 의료심사 회신서" width="466" height="347" loading="lazy" decoding="async"><figcaption>후유장해 평가에 관한 의료심사 회신서</figcaption></figure>
-  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-02.jpg" alt="합의에 따른 지급요청서: 54,725,000원" width="466" height="240" loading="lazy" decoding="async"><figcaption>합의에 따른 지급요청서: 54,725,000원</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-09.jpg" alt="후유장해 평가에 관한 의료심사 회신서" width="600" height="447" loading="lazy" decoding="async"><figcaption>후유장해 평가에 관한 의료심사 회신서</figcaption></figure>
+  <figure><img src="/assets/images/ski-safety-net-spleen-injury/photo-02.jpg" alt="합의에 따른 지급요청서: 54,725,000원" width="568" height="293" loading="lazy" decoding="async"><figcaption>합의에 따른 지급요청서: 54,725,000원</figcaption></figure>
 </div>
 
 ## 6. 스키장 안전시설 사고에서 확인할 실무 쟁점

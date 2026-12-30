@@ -42,7 +42,7 @@ case_summary:
 이 사건의 핵심은 겨울철 결빙 자체가 아니라 아파트의 공동 이용 공간에서 사고 전 결빙 위험에 대한 관리가 어떻게 이루어졌는지였습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-12.jpg" alt="사고 당시 경사로에 형성된 얇은 빙판" width="466" height="312" loading="lazy" decoding="async"><figcaption>사고 당시 경사로에 형성된 얇은 빙판</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-12.jpg" alt="사고 당시 경사로에 형성된 얇은 빙판" width="600" height="402" loading="lazy" decoding="async"><figcaption>사고 당시 경사로에 형성된 얇은 빙판</figcaption></figure>
 </div>
 
 ## 2. 흉추 12번 압박골절의 진단과 치료
@@ -52,17 +52,17 @@ case_summary:
 척추에 기존 골다공증이 있었는지 여부와 사고로 인한 손상 정도는 향후 후유장해 및 손해액을 검토할 때 별도로 고려할 사항이었습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-14.jpg" alt="흉추 12번 압박골절 X-ray 영상" width="466" height="485" loading="lazy" decoding="async"><figcaption>흉추 12번 압박골절 X-ray 영상</figcaption></figure>
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-09.jpg" alt="압박골절 MRI 영상" width="466" height="354" loading="lazy" decoding="async"><figcaption>압박골절 MRI 영상</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-14.jpg" alt="흉추 12번 압박골절 X-ray 영상" width="503" height="523" loading="lazy" decoding="async"><figcaption>흉추 12번 압박골절 X-ray 영상</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-09.jpg" alt="압박골절 MRI 영상" width="560" height="425" loading="lazy" decoding="async"><figcaption>압박골절 MRI 영상</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-13.jpg" alt="흉추 압박골절 진단서 발췌" width="466" height="321" loading="lazy" decoding="async"><figcaption>흉추 압박골절 진단서 발췌</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-13.jpg" alt="흉추 압박골절 진단서 발췌" width="587" height="404" loading="lazy" decoding="async"><figcaption>흉추 압박골절 진단서 발췌</figcaption></figure>
   <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-04.jpg" alt="골밀도 및 진료기록 발췌" width="466" height="333" loading="lazy" decoding="async"><figcaption>골밀도 및 진료기록 발췌</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-06.jpg" alt="척추성형술 후 X-ray 영상" width="466" height="464" loading="lazy" decoding="async"><figcaption>척추성형술 후 X-ray 영상</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-06.jpg" alt="척추성형술 후 X-ray 영상" width="574" height="571" loading="lazy" decoding="async"><figcaption>척추성형술 후 X-ray 영상</figcaption></figure>
 </div>
 
 ## 3. 관리사무소의 조치와 보험 접수
@@ -72,8 +72,8 @@ case_summary:
 사고가 발생한 뒤의 조치와 사고 당시 상태를 구분하여 확인했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-02.jpg" alt="사고 이후 경사로 바닥에 설치된 미끄럼 방지 매트" width="466" height="311" loading="lazy" decoding="async"><figcaption>사고 이후 경사로 바닥에 설치된 미끄럼 방지 매트</figcaption></figure>
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-05.jpg" alt="사고 이후 부착된 미끄럼 주의 안내" width="466" height="306" loading="lazy" decoding="async"><figcaption>사고 이후 부착된 미끄럼 주의 안내</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-02.jpg" alt="사고 이후 경사로 바닥에 설치된 미끄럼 방지 매트" width="600" height="400" loading="lazy" decoding="async"><figcaption>사고 이후 경사로 바닥에 설치된 미끄럼 방지 매트</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-05.jpg" alt="사고 이후 부착된 미끄럼 주의 안내" width="600" height="394" loading="lazy" decoding="async"><figcaption>사고 이후 부착된 미끄럼 주의 안내</figcaption></figure>
 </div>
 
 ## 4. 피해자 과실 70% 주장에 대한 대응
@@ -83,8 +83,8 @@ case_summary:
 이에 사고 전후 기상청 자료, CCTV, 사고 직후 현장 사진을 검토했습니다. 사고 2~3일 전 진눈깨비가 내렸고 영하의 기온이 지속된 점, 사고 전에는 미끄럼 방지 시설과 주의 문구가 없던 점, 사고 후 관리 조치가 취해진 점을 중심으로 의견을 제시했습니다. 이후 법률자문 등을 거쳐 아파트 책임 50%(피해자 과실 50%)로 조정됐습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-03.jpg" alt="사고 전후 기상 자료 발췌" width="466" height="235" loading="lazy" decoding="async"><figcaption>사고 전후 기상 자료 발췌</figcaption></figure>
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-10.jpg" alt="사고일 전후 강수 및 기온 자료 발췌" width="466" height="233" loading="lazy" decoding="async"><figcaption>사고일 전후 강수 및 기온 자료 발췌</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-03.jpg" alt="사고 전후 기상 자료 발췌" width="600" height="302" loading="lazy" decoding="async"><figcaption>사고 전후 기상 자료 발췌</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-10.jpg" alt="사고일 전후 강수 및 기온 자료 발췌" width="600" height="300" loading="lazy" decoding="async"><figcaption>사고일 전후 강수 및 기온 자료 발췌</figcaption></figure>
 </div>
 
 ## 5. 후유장해 평가 및 의료자문
@@ -99,8 +99,8 @@ case_summary:
 기왕증이 있었다고 해서 사고로 인한 손해가 모두 제외되는 것은 아니며, 이 사례에서는 의료자문을 통해 사고 관여도를 별도로 평가했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-08.jpg" alt="의료자문 회신: 사고 관여도에 관한 소견" width="466" height="475" loading="lazy" decoding="async"><figcaption>의료자문 회신: 사고 관여도에 관한 소견</figcaption></figure>
-  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-01.jpg" alt="의료자문 회신: 노동능력상실률 및 장해기간" width="466" height="453" loading="lazy" decoding="async"><figcaption>의료자문 회신: 노동능력상실률 및 장해기간</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-08.jpg" alt="의료자문 회신: 사고 관여도에 관한 소견" width="600" height="611" loading="lazy" decoding="async"><figcaption>의료자문 회신: 사고 관여도에 관한 소견</figcaption></figure>
+  <figure><img src="/assets/images/apartment-ice-fall-compression-fracture/photo-01.jpg" alt="의료자문 회신: 노동능력상실률 및 장해기간" width="600" height="583" loading="lazy" decoding="async"><figcaption>의료자문 회신: 노동능력상실률 및 장해기간</figcaption></figure>
 </div>
 
 ## 6. 최종 손해배상금과 별도 개인보험 보험금

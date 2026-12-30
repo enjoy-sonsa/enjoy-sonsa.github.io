@@ -41,8 +41,8 @@ case_summary:
 풋살장과 같은 체육시설에서 발생한 부상은 경기 중 일반적인 부상과 시설 관리 상태가 원인이 된 사고를 구분하여 검토할 필요가 있습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-04.jpg" alt="풋살장 경기 구역의 훼손된 인조잔디" width="466" height="649" loading="lazy" decoding="async"><figcaption>풋살장 경기 구역의 훼손된 인조잔디</figcaption></figure>
-  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-01.jpg" alt="찢어진 인조잔디 부위의 근접 사진" width="466" height="606" loading="lazy" decoding="async"><figcaption>찢어진 인조잔디 부위의 근접 사진</figcaption></figure>
+  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-04.jpg" alt="풋살장 경기 구역의 훼손된 인조잔디" width="600" height="835" loading="lazy" decoding="async"><figcaption>풋살장 경기 구역의 훼손된 인조잔디</figcaption></figure>
+  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-01.jpg" alt="찢어진 인조잔디 부위의 근접 사진" width="600" height="780" loading="lazy" decoding="async"><figcaption>찢어진 인조잔디 부위의 근접 사진</figcaption></figure>
 </div>
 
 ## 2. 우측 아킬레스건 파열과 수술 치료
@@ -50,12 +50,12 @@ case_summary:
 다른 회원들의 도움을 받아 귀가한 피해자는 다음 날 정밀검사를 받을 수 있는 병원을 방문했습니다. 우측 아킬레스건 파열로 진단받았고, 주치의의 소견에 따라 아킬레스건 봉합 수술을 받았습니다. 이후 상당 기간 재활치료를 진행했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-03.jpg" alt="우측 아킬레스건 파열 MRI 영상" width="466" height="429" loading="lazy" decoding="async"><figcaption>우측 아킬레스건 파열 MRI 영상</figcaption></figure>
-  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-10.jpg" alt="아킬레스건 파열 진단 자료" width="466" height="294" loading="lazy" decoding="async"><figcaption>아킬레스건 파열 진단 자료</figcaption></figure>
+  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-03.jpg" alt="우측 아킬레스건 파열 MRI 영상" width="587" height="540" loading="lazy" decoding="async"><figcaption>우측 아킬레스건 파열 MRI 영상</figcaption></figure>
+  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-10.jpg" alt="아킬레스건 파열 진단 자료" width="600" height="379" loading="lazy" decoding="async"><figcaption>아킬레스건 파열 진단 자료</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-11.jpg" alt="아킬레스건 봉합술 치료 소견서 발췌" width="466" height="269" loading="lazy" decoding="async"><figcaption>아킬레스건 봉합술 치료 소견서 발췌</figcaption></figure>
+  <figure><img src="/assets/images/futsal-artificial-turf-achilles-rupture/photo-11.jpg" alt="아킬레스건 봉합술 치료 소견서 발췌" width="600" height="346" loading="lazy" decoding="async"><figcaption>아킬레스건 봉합술 치료 소견서 발췌</figcaption></figure>
 </div>
 
 ## 3. 사고 이전의 민원과 시설 관리 상태

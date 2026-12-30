@@ -40,8 +40,8 @@ case_summary:
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-02.jpg" alt="도로경계석 옆 함몰된 보도블록" width="386" height="225" loading="lazy" decoding="async"><figcaption>도로경계석 옆 함몰된 보도블록</figcaption></figure>
-  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-03.jpg" alt="복구 후 보도블록 상태" width="386" height="258" loading="lazy" decoding="async"><figcaption>복구 후 보도블록 상태</figcaption></figure>
+  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-02.jpg" alt="도로경계석 옆 함몰된 보도블록" width="679" height="396" loading="lazy" decoding="async"><figcaption>도로경계석 옆 함몰된 보도블록</figcaption></figure>
+  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-03.jpg" alt="복구 후 보도블록 상태" width="667" height="445" loading="lazy" decoding="async"><figcaption>복구 후 보도블록 상태</figcaption></figure>
 </div>
 
 ## 2. 진단 및 수술
@@ -49,8 +49,8 @@ case_summary:
 지인 차량으로 병원을 방문한 뒤 추가 검사와 치료가 가능한 병원으로 옮겨 X-ray와 CT 검사를 받았습니다. 우측 족관절 삼복사골절(S82.83) 진단에 따라 관혈적 정복술 및 내고정술을 시행했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-04.jpg" alt="우측 발목 내고정술 후 정면 X-ray" width="386" height="343" loading="lazy" decoding="async"><figcaption>우측 발목 내고정술 후 정면 X-ray</figcaption></figure>
-  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-05.jpg" alt="우측 발목 내고정술 후 측면 X-ray" width="386" height="428" loading="lazy" decoding="async"><figcaption>우측 발목 내고정술 후 측면 X-ray</figcaption></figure>
+  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-04.jpg" alt="우측 발목 내고정술 후 정면 X-ray" width="743" height="660" loading="lazy" decoding="async"><figcaption>우측 발목 내고정술 후 정면 X-ray</figcaption></figure>
+  <figure><img src="/assets/images/sunken-sidewalk-trimalleolar-fracture/photo-05.jpg" alt="우측 발목 내고정술 후 측면 X-ray" width="694" height="769" loading="lazy" decoding="async"><figcaption>우측 발목 내고정술 후 측면 X-ray</figcaption></figure>
 </div>
 
 ## 3. 보험 접수와 책임·과실 판단

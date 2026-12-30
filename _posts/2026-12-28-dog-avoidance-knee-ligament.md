@@ -35,12 +35,12 @@ case_summary:
 2017년 공원에서 산책하던 피해자에게 목줄이 풀린 반려견이 달려들었습니다. 피해자는 이를 피해 이동하는 중 배수로에 발이 빠지면서 무릎이 꺾였습니다. 현장 자료에 표시된 양측의 이동 경로와 배수로 위치는 물림이 없었던 사고의 경위를 설명하는 근거가 됐습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/dog-avoidance-knee-ligament/photo-01.jpg" alt="반려견이 이동한 방향을 표시한 공원 보행로" width="386" height="258" loading="lazy" decoding="async"><figcaption>반려견이 이동한 방향을 표시한 공원 보행로</figcaption></figure>
-  <figure><img src="/assets/images/dog-avoidance-knee-ligament/photo-02.jpg" alt="피해자의 산책 방향과 반려견의 접근 방향을 표시한 현장 자료" width="386" height="257" loading="lazy" decoding="async"><figcaption>피해자의 산책 방향과 반려견의 접근 방향을 표시한 현장 자료</figcaption></figure>
+  <figure><img src="/assets/images/dog-avoidance-knee-ligament/photo-01.jpg" alt="반려견이 이동한 방향을 표시한 공원 보행로" width="495" height="331" loading="lazy" decoding="async"><figcaption>반려견이 이동한 방향을 표시한 공원 보행로</figcaption></figure>
+  <figure><img src="/assets/images/dog-avoidance-knee-ligament/photo-02.jpg" alt="피해자의 산책 방향과 반려견의 접근 방향을 표시한 현장 자료" width="500" height="333" loading="lazy" decoding="async"><figcaption>피해자의 산책 방향과 반려견의 접근 방향을 표시한 현장 자료</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/dog-avoidance-knee-ligament/photo-03.jpg" alt="피해자가 발을 빠뜨린 배수로 지점" width="386" height="259" loading="lazy" decoding="async"><figcaption>피해자가 발을 빠뜨린 배수로 지점</figcaption></figure>
+  <figure><img src="/assets/images/dog-avoidance-knee-ligament/photo-03.jpg" alt="피해자가 발을 빠뜨린 배수로 지점" width="496" height="333" loading="lazy" decoding="async"><figcaption>피해자가 발을 빠뜨린 배수로 지점</figcaption></figure>
 </div>
 
 ## 2. 좌측 전방십자인대 파열 진단과 치료

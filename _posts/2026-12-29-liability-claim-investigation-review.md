@@ -53,7 +53,7 @@ tags:
 조사를 일률적으로 거부하는 대신 관련 자료의 목적과 범위를 확인해 사실관계를 정확하게 전달하는 것이 좋습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-03.jpg" alt="실제 보도블록 파손 사고에서 단차 높이를 재는 줄자 사진" width="386" height="257" loading="lazy" decoding="async"><figcaption>실제 사례의 보도블록 단차 측정 모습. <a href="/articles/2026/12/28/sidewalk-block-shoulder-fracture/">보도블록 파손 사고 보상 사례</a></figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-03.jpg" alt="실제 보도블록 파손 사고에서 단차 높이를 재는 줄자 사진" width="559" height="372" loading="lazy" decoding="async"><figcaption>실제 사례의 보도블록 단차 측정 모습. <a href="/articles/2026/12/28/sidewalk-block-shoulder-fracture/">보도블록 파손 사고 보상 사례</a></figcaption></figure>
 </div>
 
 ## 3. 보험사의 법률자문은 무엇을 검토할까요?

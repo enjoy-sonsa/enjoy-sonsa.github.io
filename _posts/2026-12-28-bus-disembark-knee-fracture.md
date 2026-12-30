@@ -38,16 +38,16 @@ case_summary:
 
 <div class="case-gallery">
   <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-01.jpg" alt="사고 조사 당시 버스 정류장 주변 보행 공간" width="386" height="308" loading="lazy" decoding="async"><figcaption>사고 조사 당시 버스 정류장 주변 보행 공간</figcaption></figure>
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-02.jpg" alt="마을버스와 하차 구간의 현장 모습" width="386" height="255" loading="lazy" decoding="async"><figcaption>마을버스와 하차 구간의 현장 모습</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-02.jpg" alt="마을버스와 하차 구간의 현장 모습" width="486" height="321" loading="lazy" decoding="async"><figcaption>마을버스와 하차 구간의 현장 모습</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-03.jpg" alt="버스 하차구와 보행로의 위치 관계" width="386" height="244" loading="lazy" decoding="async"><figcaption>버스 하차구와 보행로의 위치 관계</figcaption></figure>
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-04.jpg" alt="하차 지점의 도로와 경계석" width="386" height="284" loading="lazy" decoding="async"><figcaption>하차 지점의 도로와 경계석</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-03.jpg" alt="버스 하차구와 보행로의 위치 관계" width="488" height="309" loading="lazy" decoding="async"><figcaption>버스 하차구와 보행로의 위치 관계</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-04.jpg" alt="하차 지점의 도로와 경계석" width="455" height="335" loading="lazy" decoding="async"><figcaption>하차 지점의 도로와 경계석</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-05.jpg" alt="충격 지점으로 조사한 경계석 모서리" width="386" height="262" loading="lazy" decoding="async"><figcaption>충격 지점으로 조사한 경계석 모서리</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-05.jpg" alt="충격 지점으로 조사한 경계석 모서리" width="485" height="329" loading="lazy" decoding="async"><figcaption>충격 지점으로 조사한 경계석 모서리</figcaption></figure>
 </div>
 
 ## 2. 골절 진단과 수술

@@ -53,13 +53,13 @@ case_summary:
 현장 조사에서는 하수관의 기울기와 물이 빠지는 방향을 확인했습니다. 하수구로 유입돼야 할 물의 일부가 보행로로 흘러나오는 구조였습니다. 건물주는 사고 이후 해당 시설을 보수했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-03.jpg" alt="사고 당시 보행 방향과 건물 앞 사고 장소" width="466" height="297" loading="lazy" decoding="async"><figcaption>사고 당시 보행 방향과 건물 앞 사고 장소</figcaption></figure>
-  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-04.jpg" alt="건물 생활하수관에서 보행로 방향으로 물이 흐르는 구조" width="466" height="318" loading="lazy" decoding="async"><figcaption>건물 생활하수관에서 보행로 방향으로 물이 흐르는 구조</figcaption></figure>
+  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-03.jpg" alt="사고 당시 보행 방향과 건물 앞 사고 장소" width="600" height="382" loading="lazy" decoding="async"><figcaption>사고 당시 보행 방향과 건물 앞 사고 장소</figcaption></figure>
+  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-04.jpg" alt="건물 생활하수관에서 보행로 방향으로 물이 흐르는 구조" width="600" height="410" loading="lazy" decoding="async"><figcaption>건물 생활하수관에서 보행로 방향으로 물이 흐르는 구조</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-05.jpg" alt="주차장과 인도 사이 경사 및 사고 지점" width="466" height="313" loading="lazy" decoding="async"><figcaption>주차장과 인도 사이 경사 및 사고 지점</figcaption></figure>
-  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-06.jpg" alt="하수 유입 방향과 피해자 이동 경로를 표시한 현장 배치도" width="466" height="450" loading="lazy" decoding="async"><figcaption>하수 유입 방향과 피해자 이동 경로를 표시한 현장 배치도</figcaption></figure>
+  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-05.jpg" alt="주차장과 인도 사이 경사 및 사고 지점" width="600" height="403" loading="lazy" decoding="async"><figcaption>주차장과 인도 사이 경사 및 사고 지점</figcaption></figure>
+  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-06.jpg" alt="하수 유입 방향과 피해자 이동 경로를 표시한 현장 배치도" width="533" height="515" loading="lazy" decoding="async"><figcaption>하수 유입 방향과 피해자 이동 경로를 표시한 현장 배치도</figcaption></figure>
 </div>
 
 ## 4. 시설 관리 책임과 보행자 과실 검토
@@ -80,8 +80,8 @@ case_summary:
 - 보험사 의료자문: 노동능력상실률 13%, 한시 2년
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-08.jpg" alt="손목 관절 후유장해 진단서 발췌" width="466" height="371" loading="lazy" decoding="async"><figcaption>손목 관절 후유장해 진단서 발췌</figcaption></figure>
-  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-09.jpg" alt="보험사 의료심사 회신서 발췌" width="466" height="411" loading="lazy" decoding="async"><figcaption>보험사 의료심사 회신서 발췌</figcaption></figure>
+  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-08.jpg" alt="손목 관절 후유장해 진단서 발췌" width="600" height="478" loading="lazy" decoding="async"><figcaption>손목 관절 후유장해 진단서 발췌</figcaption></figure>
+  <figure><img src="/assets/images/building-drainage-ice-wrist-fracture/photo-09.jpg" alt="보험사 의료심사 회신서 발췌" width="592" height="522" loading="lazy" decoding="async"><figcaption>보험사 의료심사 회신서 발췌</figcaption></figure>
 </div>
 
 피해자는 손해사정서 제출 후 진행된 보험사의 법률자문 및 의료자문 결과를 수용했습니다.

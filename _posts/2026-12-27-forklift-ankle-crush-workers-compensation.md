@@ -54,15 +54,15 @@ X-ray 및 CT 검사에서 좌측 족관절 원위부 경골 및 비골 분쇄골
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-07.jpg" alt="좌측 발목 경골 및 비골 분쇄골절 CT 재구성 영상" width="466" height="444" loading="lazy" decoding="async"><figcaption>좌측 발목 경골 및 비골 분쇄골절 CT 재구성 영상</figcaption></figure>
-  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-09.jpg" alt="발목 분쇄골절 부위를 표시한 방사선 사진" width="466" height="467" loading="lazy" decoding="async"><figcaption>발목 분쇄골절 부위를 표시한 방사선 사진</figcaption></figure>
+  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-07.jpg" alt="좌측 발목 경골 및 비골 분쇄골절 CT 재구성 영상" width="582" height="554" loading="lazy" decoding="async"><figcaption>좌측 발목 경골 및 비골 분쇄골절 CT 재구성 영상</figcaption></figure>
+  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-09.jpg" alt="발목 분쇄골절 부위를 표시한 방사선 사진" width="600" height="601" loading="lazy" decoding="async"><figcaption>발목 분쇄골절 부위를 표시한 방사선 사진</figcaption></figure>
 </div>
 
 관혈적 정복술 및 금속 내고정술을 시행한 뒤 입원·통원 및 재활치료를 약 10개월간 이어갔습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-04.jpg" alt="경골과 비골 수술 후 금속판 및 고정 상태" width="466" height="513" loading="lazy" decoding="async"><figcaption>경골과 비골 수술 후 금속판 및 고정 상태</figcaption></figure>
-  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-01.jpg" alt="발목 골절 금속 내고정 수술 후 방사선 사진" width="466" height="465" loading="lazy" decoding="async"><figcaption>발목 골절 금속 내고정 수술 후 방사선 사진</figcaption></figure>
+  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-04.jpg" alt="경골과 비골 수술 후 금속판 및 고정 상태" width="481" height="530" loading="lazy" decoding="async"><figcaption>경골과 비골 수술 후 금속판 및 고정 상태</figcaption></figure>
+  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-01.jpg" alt="발목 골절 금속 내고정 수술 후 방사선 사진" width="485" height="484" loading="lazy" decoding="async"><figcaption>발목 골절 금속 내고정 수술 후 방사선 사진</figcaption></figure>
 </div>
 
 ## 3. 산재보험 급여와 장해 14급 결정
@@ -82,8 +82,8 @@ X-ray 및 CT 검사에서 좌측 족관절 원위부 경골 및 비골 분쇄골
 재해자의 발목 기능을 재검토하면서 산재보험 장해등급과 민사상 노동능력상실률을 별개의 평가 기준으로 구분했습니다. 근재보험 청구를 위한 의료자문에서는 발목 운동 제한에 따른 노동능력상실률 14%, 영구장해 소견을 받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-11.jpg" alt="의료자문 자료 내 골절 및 수술 전후 방사선 사진" width="466" height="389" loading="lazy" decoding="async"><figcaption>의료자문 자료 내 골절 및 수술 전후 방사선 사진</figcaption></figure>
-  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-03.jpg" alt="발목 관절 운동 제한과 노동능력상실률 14% 평가 의료자문 자료" width="466" height="320" loading="lazy" decoding="async"><figcaption>발목 관절 운동 제한과 노동능력상실률 14% 평가 의료자문 자료</figcaption></figure>
+  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-11.jpg" alt="의료자문 자료 내 골절 및 수술 전후 방사선 사진" width="600" height="501" loading="lazy" decoding="async"><figcaption>의료자문 자료 내 골절 및 수술 전후 방사선 사진</figcaption></figure>
+  <figure><img src="/assets/images/forklift-ankle-crush-workers-compensation/photo-03.jpg" alt="발목 관절 운동 제한과 노동능력상실률 14% 평가 의료자문 자료" width="600" height="412" loading="lazy" decoding="async"><figcaption>발목 관절 운동 제한과 노동능력상실률 14% 평가 의료자문 자료</figcaption></figure>
 </div>
 
 이 소견과 사고 경위, 산재급여 자료를 토대로 손해사정서를 회사의 근재보험사에 제출했습니다. 이후 보험사의 추가 의료자문에서는 노동능력상실률 10%, 영구장해로 회신했고 재해자는 해당 결과를 수용했습니다.

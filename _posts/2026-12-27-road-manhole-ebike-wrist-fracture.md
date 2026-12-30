@@ -58,19 +58,19 @@ case_summary:
 현장 사진을 촬영한 피해자는 대학병원 응급실을 방문해 좌측 요골 원위부 골절 진단을 받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-01.jpg" alt="좌측 요골 원위부 골절 진단서" width="466" height="288" loading="lazy" decoding="async"><figcaption>좌측 요골 원위부 골절 진단서</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-02.jpg" alt="사고 경위와 손목 통증이 기록된 외래초진기록" width="466" height="284" loading="lazy" decoding="async"><figcaption>사고 경위와 손목 통증이 기록된 외래초진기록</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-01.jpg" alt="좌측 요골 원위부 골절 진단서" width="600" height="371" loading="lazy" decoding="async"><figcaption>좌측 요골 원위부 골절 진단서</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-02.jpg" alt="사고 경위와 손목 통증이 기록된 외래초진기록" width="600" height="366" loading="lazy" decoding="async"><figcaption>사고 경위와 손목 통증이 기록된 외래초진기록</figcaption></figure>
 </div>
 
 주치의의 판단에 따라 관혈적 정복술 및 금속 내고정술을 시행했고, 약 5일 동안 입원한 뒤 통원·재활치료를 받았습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-03.jpg" alt="손목 골절 수술 확인서" width="466" height="247" loading="lazy" decoding="async"><figcaption>손목 골절 수술 확인서</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-03.jpg" alt="손목 골절 수술 확인서" width="600" height="318" loading="lazy" decoding="async"><figcaption>손목 골절 수술 확인서</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-04.jpg" alt="금속 내고정술 후 손목 측면 방사선 사진" width="466" height="624" loading="lazy" decoding="async"><figcaption>금속 내고정술 후 손목 측면 방사선 사진</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-05.jpg" alt="금속 내고정술 후 손목 정면 방사선 사진" width="466" height="645" loading="lazy" decoding="async"><figcaption>금속 내고정술 후 손목 정면 방사선 사진</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-04.jpg" alt="금속 내고정술 후 손목 측면 방사선 사진" width="600" height="804" loading="lazy" decoding="async"><figcaption>금속 내고정술 후 손목 측면 방사선 사진</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-05.jpg" alt="금속 내고정술 후 손목 정면 방사선 사진" width="600" height="831" loading="lazy" decoding="async"><figcaption>금속 내고정술 후 손목 정면 방사선 사진</figcaption></figure>
 </div>
 
 ## 3. 도로 관리 주체 확인과 보험사의 초기 산정
@@ -86,23 +86,23 @@ case_summary:
 전기바이크 구입 시점 및 수리비를 확인했습니다. 비교적 최근에 구입했고 수리비가 보험가액의 20% 미만이었던 이 사건에서는 수리비에 대해 감가상각을 적용하지 않고 보상받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-07.jpg" alt="사고로 손상된 전기바이크 전체 모습" width="466" height="350" loading="lazy" decoding="async"><figcaption>사고로 손상된 전기바이크 전체 모습</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-08.jpg" alt="전기바이크 파손 부위" width="466" height="350" loading="lazy" decoding="async"><figcaption>전기바이크 파손 부위</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-07.jpg" alt="사고로 손상된 전기바이크 전체 모습" width="600" height="450" loading="lazy" decoding="async"><figcaption>사고로 손상된 전기바이크 전체 모습</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-08.jpg" alt="전기바이크 파손 부위" width="600" height="450" loading="lazy" decoding="async"><figcaption>전기바이크 파손 부위</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-09.jpg" alt="전기바이크 후방 부품 파손 부위" width="466" height="350" loading="lazy" decoding="async"><figcaption>전기바이크 후방 부품 파손 부위</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-09.jpg" alt="전기바이크 후방 부품 파손 부위" width="600" height="450" loading="lazy" decoding="async"><figcaption>전기바이크 후방 부품 파손 부위</figcaption></figure>
 </div>
 
 구입 시점이 명확하지 않은 의류는 일부 감가상각을 반영했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-10.jpg" alt="사고로 손상된 상의" width="466" height="350" loading="lazy" decoding="async"><figcaption>사고로 손상된 상의</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-11.jpg" alt="사고로 손상된 바지" width="466" height="350" loading="lazy" decoding="async"><figcaption>사고로 손상된 바지</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-10.jpg" alt="사고로 손상된 상의" width="600" height="450" loading="lazy" decoding="async"><figcaption>사고로 손상된 상의</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-11.jpg" alt="사고로 손상된 바지" width="600" height="450" loading="lazy" decoding="async"><figcaption>사고로 손상된 바지</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-13.jpg" alt="사고로 손상된 의류의 다른 부위" width="466" height="350" loading="lazy" decoding="async"><figcaption>사고로 손상된 의류의 다른 부위</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-ebike-wrist-fracture/photo-13.jpg" alt="사고로 손상된 의류의 다른 부위" width="600" height="450" loading="lazy" decoding="async"><figcaption>사고로 손상된 의류의 다른 부위</figcaption></figure>
 </div>
 
 대물 및 부상에 대한 손해를 먼저 정리하면서 후유장해 평가에 따른 추가 청구 범위를 남겨 두는 방식으로 합의를 진행했습니다. 또한 피해자 과실은 30%로 확정했습니다. 별도의 추가 청구 가능 여부는 합의서의 내용에 따라 달라질 수 있어 합의 범위를 확인하는 절차가 중요합니다.

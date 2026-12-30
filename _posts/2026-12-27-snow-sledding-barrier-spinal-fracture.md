@@ -52,7 +52,7 @@ case_summary:
 눈썰매장은 체육시설업자배상책임보험으로 사고를 접수했습니다. 보험사는 에어바운스 자체에 하자가 없으며, 자녀와 함께 탑승해 속도가 증가한 점이 사고 원인이라고 보고 피해자 과실 60%를 제시했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/snow-sledding-barrier-spinal-fracture/photo-02.jpg" alt="눈썰매장 실제 슬로프와 도착지점 안전시설" width="466" height="350" loading="lazy" decoding="async"><figcaption>눈썰매장 실제 슬로프와 도착지점 안전시설</figcaption></figure>
+  <figure><img src="/assets/images/snow-sledding-barrier-spinal-fracture/photo-02.jpg" alt="눈썰매장 실제 슬로프와 도착지점 안전시설" width="600" height="450" loading="lazy" decoding="async"><figcaption>눈썰매장 실제 슬로프와 도착지점 안전시설</figcaption></figure>
   <figure><img src="/assets/images/snow-sledding-barrier-spinal-fracture/photo-03.jpg" alt="도착지점의 에어바운스와 이용객의 위치" width="444" height="292" loading="lazy" decoding="async"><figcaption>도착지점의 에어바운스와 이용객의 위치</figcaption></figure>
 </div>
 

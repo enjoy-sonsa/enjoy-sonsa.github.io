@@ -42,16 +42,16 @@ case_summary:
 
 <div class="case-gallery">
   <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-05.jpg" alt="숙박시설 내 사고 장소와 피해자 보행 방향" width="600" height="397" loading="lazy" decoding="async"><figcaption>숙박시설 내 사고 장소와 피해자 보행 방향</figcaption></figure>
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-04.jpg" alt="찢어져 들떠 있던 바닥 마감재" width="466" height="318" loading="lazy" decoding="async"><figcaption>찢어져 들떠 있던 바닥 마감재</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-04.jpg" alt="찢어져 들떠 있던 바닥 마감재" width="600" height="409" loading="lazy" decoding="async"><figcaption>찢어져 들떠 있던 바닥 마감재</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-11.jpg" alt="현장 바닥 마감재 파손 상태" width="466" height="311" loading="lazy" decoding="async"><figcaption>현장 바닥 마감재 파손 상태</figcaption></figure>
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-13.jpg" alt="바비큐장 출입구의 동선과 훼손 구간" width="466" height="305" loading="lazy" decoding="async"><figcaption>바비큐장 출입구의 동선과 훼손 구간</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-11.jpg" alt="현장 바닥 마감재 파손 상태" width="600" height="400" loading="lazy" decoding="async"><figcaption>현장 바닥 마감재 파손 상태</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-13.jpg" alt="바비큐장 출입구의 동선과 훼손 구간" width="600" height="393" loading="lazy" decoding="async"><figcaption>바비큐장 출입구의 동선과 훼손 구간</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-10.jpg" alt="야간에 확인한 사고 지점" width="466" height="311" loading="lazy" decoding="async"><figcaption>야간에 확인한 사고 지점</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-10.jpg" alt="야간에 확인한 사고 지점" width="600" height="400" loading="lazy" decoding="async"><figcaption>야간에 확인한 사고 지점</figcaption></figure>
 </div>
 
 ## 2. 발목 인대 파열과 수술 치료
@@ -64,8 +64,8 @@ case_summary:
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-06.jpg" alt="발목 불안정성 검사 자료" width="466" height="473" loading="lazy" decoding="async"><figcaption>발목 불안정성 검사 자료</figcaption></figure>
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-12.jpg" alt="발목 인대 봉합술 수술기록 발췌" width="466" height="290" loading="lazy" decoding="async"><figcaption>발목 인대 봉합술 수술기록 발췌</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-06.jpg" alt="발목 불안정성 검사 자료" width="565" height="573" loading="lazy" decoding="async"><figcaption>발목 불안정성 검사 자료</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-12.jpg" alt="발목 인대 봉합술 수술기록 발췌" width="559" height="348" loading="lazy" decoding="async"><figcaption>발목 인대 봉합술 수술기록 발췌</figcaption></figure>
 </div>
 
 ## 3. 보험 접수와 피해자 과실 40~50% 주장

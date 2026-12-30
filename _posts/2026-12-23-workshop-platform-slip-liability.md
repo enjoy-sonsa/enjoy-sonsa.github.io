@@ -39,8 +39,8 @@ case_summary:
 사고 직후 극심한 통증으로 119 구급차를 통해 대학병원 응급실로 이송됐습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/workshop-platform-slip/photo-04.jpg" alt="공업사 고객 휴게실 출입구 사고 발생 전 블랙박스 정지 화면" width="466" height="294" loading="lazy" decoding="async"><figcaption>사고 발생 전 출입구 주변 상태</figcaption></figure>
-  <figure><img src="/assets/images/workshop-platform-slip/photo-05.jpg" alt="사고 발생 후 공업사 출입구 주변에 놓인 정비용 작업발판" width="466" height="297" loading="lazy" decoding="async"><figcaption>사고 발생 후 확인된 작업발판</figcaption></figure>
+  <figure><img src="/assets/images/workshop-platform-slip/photo-04.jpg" alt="공업사 고객 휴게실 출입구 사고 발생 전 블랙박스 정지 화면" width="600" height="379" loading="lazy" decoding="async"><figcaption>사고 발생 전 출입구 주변 상태</figcaption></figure>
+  <figure><img src="/assets/images/workshop-platform-slip/photo-05.jpg" alt="사고 발생 후 공업사 출입구 주변에 놓인 정비용 작업발판" width="600" height="383" loading="lazy" decoding="async"><figcaption>사고 발생 후 확인된 작업발판</figcaption></figure>
 </div>
 
 ## 2. 부상 내용: 흉·요추 횡돌기 다발성 골절
@@ -51,8 +51,8 @@ case_summary:
   <figure><img src="/assets/images/workshop-platform-slip/photo-01.jpg" alt="흉추 12번 및 요추 1·2·3번 횡돌기 골절 진단서" width="600" height="291" loading="lazy" decoding="async"><figcaption>횡돌기 다발성 골절 진단 자료</figcaption></figure>
 </div>
 <div class="case-gallery">
-  <figure><img src="/assets/images/workshop-platform-slip/photo-02.jpg" alt="흉요추 횡돌기 골절 부위를 표시한 CT 3차원 영상" width="466" height="433" loading="lazy" decoding="async"><figcaption>CT 영상으로 확인된 골절 부위</figcaption></figure>
-  <figure><img src="/assets/images/workshop-platform-slip/photo-03.jpg" alt="척추 횡돌기 다발성 골절을 다른 방향에서 확인한 CT 3차원 영상" width="466" height="553" loading="lazy" decoding="async"><figcaption>다른 방향의 CT 영상</figcaption></figure>
+  <figure><img src="/assets/images/workshop-platform-slip/photo-02.jpg" alt="흉요추 횡돌기 골절 부위를 표시한 CT 3차원 영상" width="600" height="557" loading="lazy" decoding="async"><figcaption>CT 영상으로 확인된 골절 부위</figcaption></figure>
+  <figure><img src="/assets/images/workshop-platform-slip/photo-03.jpg" alt="척추 횡돌기 다발성 골절을 다른 방향에서 확인한 CT 3차원 영상" width="600" height="712" loading="lazy" decoding="async"><figcaption>다른 방향의 CT 영상</figcaption></figure>
 </div>
 
 ## 3. 보험 담보 구역과 사고 경위가 쟁점이 되었습니다

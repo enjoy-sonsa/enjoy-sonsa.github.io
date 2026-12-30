@@ -34,7 +34,7 @@ case_summary:
 의뢰인은 발목이 꺾이고 엉덩방아를 찧으면서 왼쪽 손으로 바닥을 짚었습니다. 가족의 신고로 대학병원 응급실에 이송되어 정밀검사를 받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-01.jpg" alt="사고가 발생한 2층 베란다와 추락 위치" width="466" height="637" loading="lazy" decoding="async"><figcaption>사고가 발생한 2층 베란다와 추락 위치</figcaption></figure>
+  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-01.jpg" alt="사고가 발생한 2층 베란다와 추락 위치" width="483" height="660" loading="lazy" decoding="async"><figcaption>사고가 발생한 2층 베란다와 추락 위치</figcaption></figure>
   <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-02.jpg" alt="응급실 진료 기록의 사고 경위" width="600" height="422" loading="lazy" decoding="async"><figcaption>응급실 진료 기록의 사고 경위</figcaption></figure>
 </div>
 
@@ -47,19 +47,19 @@ case_summary:
 - 허리: 요추 2번 압박골절
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-03.jpg" alt="요추 2번 골절 진단 자료" width="466" height="315" loading="lazy" decoding="async"><figcaption>요추 2번 골절 진단 자료</figcaption></figure>
-  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-04.jpg" alt="다발성 골절 및 치료 관련 진단 자료" width="466" height="334" loading="lazy" decoding="async"><figcaption>다발성 골절 및 치료 관련 진단 자료</figcaption></figure>
+  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-03.jpg" alt="요추 2번 골절 진단 자료" width="600" height="405" loading="lazy" decoding="async"><figcaption>요추 2번 골절 진단 자료</figcaption></figure>
+  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-04.jpg" alt="다발성 골절 및 치료 관련 진단 자료" width="600" height="430" loading="lazy" decoding="async"><figcaption>다발성 골절 및 치료 관련 진단 자료</figcaption></figure>
 </div>
 
 손목과 발목은 관혈적 정복술 및 내고정술을 받았고, 척추 압박골절은 보조기 착용 등 보존적 치료를 받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-05.jpg" alt="좌측 손목 골절 수술 후 방사선 영상" width="466" height="608" loading="lazy" decoding="async"><figcaption>좌측 손목 골절 수술 후 방사선 영상</figcaption></figure>
+  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-05.jpg" alt="좌측 손목 골절 수술 후 방사선 영상" width="508" height="663" loading="lazy" decoding="async"><figcaption>좌측 손목 골절 수술 후 방사선 영상</figcaption></figure>
   <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-06.jpg" alt="좌측 손목 골절 CT 3D 영상" width="418" height="702" loading="lazy" decoding="async"><figcaption>좌측 손목 골절 CT 3D 영상</figcaption></figure>
 </div>
 <div class="case-gallery">
   <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-07.jpg" alt="우측 발목 골절 수술 후 방사선 영상" width="444" height="531" loading="lazy" decoding="async"><figcaption>우측 발목 골절 수술 후 방사선 영상</figcaption></figure>
-  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-08.jpg" alt="우측 발목 골절 CT 3D 영상" width="466" height="523" loading="lazy" decoding="async"><figcaption>우측 발목 골절 CT 3D 영상</figcaption></figure>
+  <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-08.jpg" alt="우측 발목 골절 CT 3D 영상" width="536" height="601" loading="lazy" decoding="async"><figcaption>우측 발목 골절 CT 3D 영상</figcaption></figure>
 </div>
 <div class="case-gallery">
   <figure><img src="/assets/images/fall-multiple-fractures-disability/photo-09.jpg" alt="척추 압박골절 방사선 영상" width="466" height="697" loading="lazy" decoding="async"><figcaption>척추 압박골절 방사선 영상</figcaption></figure>

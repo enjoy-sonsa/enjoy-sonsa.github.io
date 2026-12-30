@@ -42,13 +42,13 @@ case_summary:
 현장 주변에는 일부 공사 안내 시설이 있었으나, 부직포로 덮인 맨홀의 돌출부를 보행자가 쉽게 식별할 수 있는 별도의 안전조치가 충분하지 않았습니다. 어두운 저녁 시간에 보행하던 피해자는 부직포 아래의 단차를 인지하지 못하고 걸려 넘어졌습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-06.jpg" alt="야간 보도블록 교체 공사 구간의 녹색 부직포" width="466" height="284" loading="lazy" decoding="async"><figcaption>사고 당시 야간 보행로 공사 현장</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-07.jpg" alt="보행 방향과 부직포에 가려진 맨홀 단차 사고 지점" width="466" height="310" loading="lazy" decoding="async"><figcaption>피해자 보행 방향과 넘어졌던 위치</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-06.jpg" alt="야간 보도블록 교체 공사 구간의 녹색 부직포" width="600" height="366" loading="lazy" decoding="async"><figcaption>사고 당시 야간 보행로 공사 현장</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-07.jpg" alt="보행 방향과 부직포에 가려진 맨홀 단차 사고 지점" width="598" height="398" loading="lazy" decoding="async"><figcaption>피해자 보행 방향과 넘어졌던 위치</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-08.jpg" alt="맨홀 단차를 가리고 있던 녹색 부직포" width="466" height="310" loading="lazy" decoding="async"><figcaption>돌출 부분이 보이지 않았던 부직포 상태</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-09.jpg" alt="부직포를 걷어 확인한 돌출 맨홀과 주변 자갈 바닥" width="466" height="327" loading="lazy" decoding="async"><figcaption>사고 직후 확인한 맨홀 단차</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-08.jpg" alt="맨홀 단차를 가리고 있던 녹색 부직포" width="600" height="399" loading="lazy" decoding="async"><figcaption>돌출 부분이 보이지 않았던 부직포 상태</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-09.jpg" alt="부직포를 걷어 확인한 돌출 맨홀과 주변 자갈 바닥" width="600" height="421" loading="lazy" decoding="async"><figcaption>사고 직후 확인한 맨홀 단차</figcaption></figure>
 </div>
 
 ## 2. 부상 내용: 발목 인대 파열과 요추 추간판장애
@@ -56,8 +56,8 @@ case_summary:
 사고 직후 응급실에서 촬영한 X-ray에서는 골절이 확인되지 않았습니다. 그러나 발목의 부종과 허리 통증이 계속되어 정밀검사를 받았고, 발목 및 발 부위의 인대 파열과 신경뿌리병증을 동반한 요추 및 기타 추간판장애를 진단받았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-01.jpg" alt="발목 초음파 영상" width="466" height="342" loading="lazy" decoding="async"><figcaption>발목 초음파 검사 자료</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-02.jpg" alt="요추부 MRI 영상" width="466" height="373" loading="lazy" decoding="async"><figcaption>요추부 MRI 검사 자료</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-01.jpg" alt="발목 초음파 영상" width="600" height="440" loading="lazy" decoding="async"><figcaption>발목 초음파 검사 자료</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-02.jpg" alt="요추부 MRI 영상" width="600" height="480" loading="lazy" decoding="async"><figcaption>요추부 MRI 검사 자료</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
@@ -67,7 +67,7 @@ case_summary:
 피해자는 발목 인대 봉합술(MBO 수술)을 받고, 허리 통증과 다리 저림에 대해서는 신경차단술을 받았습니다. 약 2개월의 입원치료와 6개월의 통원치료가 이어졌습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-04.jpg" alt="발목 인대 봉합술 수술 영상" width="466" height="468" loading="lazy" decoding="async"><figcaption>발목 인대 봉합술(MBO 수술)</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-04.jpg" alt="발목 인대 봉합술 수술 영상" width="600" height="603" loading="lazy" decoding="async"><figcaption>발목 인대 봉합술(MBO 수술)</figcaption></figure>
   <figure><img src="/assets/images/road-manhole-height-difference/photo-05.jpg" alt="요추부 신경차단술 영상" width="424" height="485" loading="lazy" decoding="async"><figcaption>허리 통증에 대한 신경차단술</figcaption></figure>
 </div>
 
@@ -86,8 +86,8 @@ case_summary:
 공사가 완료된 뒤에는 맨홀 주변 보도블록이 정비되어 사고 당시의 단차 상태를 그대로 확인하기 어려워졌습니다. 사고 직후 확보한 사진과 CCTV는 공사 구간의 상태와 넘어지게 된 경위를 검토하는 데 중요한 자료가 되었습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-10.jpg" alt="보도블록 교체 공사 후 맨홀이 보행로에 맞춰 정비된 모습" width="466" height="315" loading="lazy" decoding="async"><figcaption>공사 완료 후 맨홀 위치</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-11.jpg" alt="공사 완료 후 맨홀과 보도블록 높이가 정비된 모습" width="466" height="329" loading="lazy" decoding="async"><figcaption>공사가 끝난 뒤 정비된 보행로</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-10.jpg" alt="보도블록 교체 공사 후 맨홀이 보행로에 맞춰 정비된 모습" width="600" height="405" loading="lazy" decoding="async"><figcaption>공사 완료 후 맨홀 위치</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-11.jpg" alt="공사 완료 후 맨홀과 보도블록 높이가 정비된 모습" width="600" height="424" loading="lazy" decoding="async"><figcaption>공사가 끝난 뒤 정비된 보행로</figcaption></figure>
 </div>
 
 이러한 자료를 바탕으로 공사업체의 안전조치 미흡을 검토하고, 해당 공사업체가 가입한 도급업자배상책임보험으로 사고를 접수했습니다.
@@ -106,8 +106,8 @@ case_summary:
 - 요추부 추간판 탈출증: 노동능력상실률 23%, 한시 5년(사고 기여도 60%)
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-12.jpg" alt="족관절 기능 제한 14퍼센트와 요추부 추간판장애 23퍼센트 장해 소견이 기재된 후유장해 진단서" width="466" height="340" loading="lazy" decoding="async"><figcaption>피해자 측 후유장해 진단 자료</figcaption></figure>
-  <figure><img src="/assets/images/road-manhole-height-difference/photo-13.jpg" alt="요추부 다분절 추간판 돌출 등에 대한 MRI 판독 소견" width="466" height="292" loading="lazy" decoding="async"><figcaption>요추부 MRI 판독 자료</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-12.jpg" alt="족관절 기능 제한 14퍼센트와 요추부 추간판장애 23퍼센트 장해 소견이 기재된 후유장해 진단서" width="600" height="438" loading="lazy" decoding="async"><figcaption>피해자 측 후유장해 진단 자료</figcaption></figure>
+  <figure><img src="/assets/images/road-manhole-height-difference/photo-13.jpg" alt="요추부 다분절 추간판 돌출 등에 대한 MRI 판독 소견" width="600" height="376" loading="lazy" decoding="async"><figcaption>요추부 MRI 판독 자료</figcaption></figure>
 </div>
 
 후유장해 진단서를 바탕으로 손해사정서를 제출했습니다. 보험사는 의료자문을 진행한 뒤 발목 및 요추부 각각 한시 2~3년의 장해 소견을 제시했습니다. 피해자는 동시감정 시의 불확실성을 고려하여 보험사 의료자문 결과를 수용했습니다.

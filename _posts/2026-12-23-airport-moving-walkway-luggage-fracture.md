@@ -35,8 +35,8 @@ case_summary:
   <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-01.jpg" alt="하행 무빙워크에서 중년 여성의 캐리어가 굴러 내려와 아래쪽에 서 있던 젊은 남성 피해자의 허리 뒤쪽을 충격하는 상황 (AI 재현 이미지 · 실제 사고 사진 아님)" width="1200" height="800" loading="lazy" decoding="async"><figcaption>하행 무빙워크에서 중년 여성의 캐리어가 굴러 내려와 아래쪽에 서 있던 젊은 남성 피해자의 허리 뒤쪽을 충격하는 상황 (AI 재현 이미지 · 실제 사고 사진 아님)</figcaption></figure>
 </div>
 <div class="case-gallery">
-  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-02.jpg" alt="사고 당시 하행 무빙워크의 위치를 표시한 현장 사진" width="466" height="309" loading="lazy" decoding="async"><figcaption>사고 당시 하행 무빙워크의 위치를 표시한 현장 사진</figcaption></figure>
-  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-03.jpg" alt="캐리어와 피해자의 위치 및 충격 상황을 설명한 자료" width="466" height="311" loading="lazy" decoding="async"><figcaption>캐리어와 피해자의 위치 및 충격 상황을 설명한 자료</figcaption></figure>
+  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-02.jpg" alt="사고 당시 하행 무빙워크의 위치를 표시한 현장 사진" width="600" height="398" loading="lazy" decoding="async"><figcaption>사고 당시 하행 무빙워크의 위치를 표시한 현장 사진</figcaption></figure>
+  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-03.jpg" alt="캐리어와 피해자의 위치 및 충격 상황을 설명한 자료" width="600" height="400" loading="lazy" decoding="async"><figcaption>캐리어와 피해자의 위치 및 충격 상황을 설명한 자료</figcaption></figure>
 </div>
 
 ## 2. 부상 내용: 요추 2·3번 횡돌기 골절
@@ -46,8 +46,8 @@ case_summary:
 피해자는 횡돌기 골절에 따른 후유장해 평가가 가능한지 확인하기 위해 상담을 요청했습니다. 진단 및 영상검사 자료, 치료 경과를 확인하고 후유장해에 따른 손해액을 검토하기로 했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-04.jpg" alt="요추 2·3번 횡돌기 골절 진단서" width="466" height="265" loading="lazy" decoding="async"><figcaption>요추 2·3번 횡돌기 골절 진단서</figcaption></figure>
-  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-05.jpg" alt="사고 후 초진기록" width="466" height="277" loading="lazy" decoding="async"><figcaption>사고 후 초진기록</figcaption></figure>
+  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-04.jpg" alt="요추 2·3번 횡돌기 골절 진단서" width="600" height="341" loading="lazy" decoding="async"><figcaption>요추 2·3번 횡돌기 골절 진단서</figcaption></figure>
+  <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-05.jpg" alt="사고 후 초진기록" width="600" height="357" loading="lazy" decoding="async"><figcaption>사고 후 초진기록</figcaption></figure>
 </div>
 <div class="case-gallery single">
   <figure><img src="/assets/images/airport-moving-walkway-luggage-fracture/photo-08.jpg" alt="요추 3번 횡돌기 골절 부위를 표시한 CT 영상" width="600" height="403" loading="lazy" decoding="async"><figcaption>요추 3번 횡돌기 골절 부위를 표시한 CT 영상</figcaption></figure>

@@ -41,8 +41,8 @@ case_summary:
 사고 전날 계단의 절삭 작업은 진행됐으나 별도의 통행 제한 또는 임시 보행로는 마련되지 않았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-08.jpg" alt="공사 후 안전조치 없이 통행을 허용한 육교 계단" width="466" height="313" loading="lazy" decoding="async"><figcaption>공사 후 안전조치 없이 통행을 허용한 육교 계단</figcaption></figure>
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-05.jpg" alt="사고 이후 민원 제기 후 확인한 육교 계단 상태" width="466" height="308" loading="lazy" decoding="async"><figcaption>사고 이후 민원 제기 후 확인한 육교 계단 상태</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-08.jpg" alt="공사 후 안전조치 없이 통행을 허용한 육교 계단" width="598" height="402" loading="lazy" decoding="async"><figcaption>공사 후 안전조치 없이 통행을 허용한 육교 계단</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-05.jpg" alt="사고 이후 민원 제기 후 확인한 육교 계단 상태" width="600" height="397" loading="lazy" decoding="async"><figcaption>사고 이후 민원 제기 후 확인한 육교 계단 상태</figcaption></figure>
 </div>
 
 ## 2. 진단 내용과 발목 인대 봉합술
@@ -52,13 +52,13 @@ case_summary:
 고정과 재활치료가 이어졌으며, 일상 보행과 출퇴근에도 어려움이 남았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-01.jpg" alt="우측 발목 인대 파열 진단 자료" width="466" height="226" loading="lazy" decoding="async"><figcaption>우측 발목 인대 파열 진단 자료</figcaption></figure>
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-04.jpg" alt="발목 MRI 판독 소견" width="466" height="309" loading="lazy" decoding="async"><figcaption>발목 MRI 판독 소견</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-01.jpg" alt="우측 발목 인대 파열 진단 자료" width="600" height="291" loading="lazy" decoding="async"><figcaption>우측 발목 인대 파열 진단 자료</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-04.jpg" alt="발목 MRI 판독 소견" width="595" height="395" loading="lazy" decoding="async"><figcaption>발목 MRI 판독 소견</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-06.jpg" alt="발목 검사 영상" width="466" height="339" loading="lazy" decoding="async"><figcaption>발목 검사 영상</figcaption></figure>
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-07.jpg" alt="발목 MRI 영상" width="466" height="343" loading="lazy" decoding="async"><figcaption>발목 MRI 영상</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-06.jpg" alt="발목 검사 영상" width="600" height="436" loading="lazy" decoding="async"><figcaption>발목 검사 영상</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-07.jpg" alt="발목 MRI 영상" width="600" height="441" loading="lazy" decoding="async"><figcaption>발목 MRI 영상</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
@@ -82,8 +82,8 @@ case_summary:
 피해자는 이 과정에서 과실 비율과 후유증에 대한 문제를 상담했고, 당시 공사 구간의 안전조치 미비를 중심으로 손해사정 절차를 진행했습니다. 법률자문은 개별 사실관계에 관한 의견으로, 그 자체가 확정 판결이나 모든 사고에 적용되는 정해진 과실률은 아닙니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-10.jpg" alt="법률자문: 공사 구간의 안전조치에 관한 의견" width="466" height="400" loading="lazy" decoding="async"><figcaption>법률자문: 공사 구간의 안전조치에 관한 의견</figcaption></figure>
-  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-09.jpg" alt="법률자문: 피해자 과실 40%에 관한 의견" width="466" height="440" loading="lazy" decoding="async"><figcaption>법률자문: 피해자 과실 40%에 관한 의견</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-10.jpg" alt="법률자문: 공사 구간의 안전조치에 관한 의견" width="552" height="474" loading="lazy" decoding="async"><figcaption>법률자문: 공사 구간의 안전조치에 관한 의견</figcaption></figure>
+  <figure><img src="/assets/images/footbridge-construction-ankle-ligament/photo-09.jpg" alt="법률자문: 피해자 과실 40%에 관한 의견" width="527" height="498" loading="lazy" decoding="async"><figcaption>법률자문: 피해자 과실 40%에 관한 의견</figcaption></figure>
 </div>
 
 ## 5. 후유장해 평가와 실제 보상 결과

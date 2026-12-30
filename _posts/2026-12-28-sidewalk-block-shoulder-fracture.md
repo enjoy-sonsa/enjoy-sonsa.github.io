@@ -35,9 +35,9 @@ case_summary:
 저녁 외출을 마치고 돌아가던 피해자는 어두운 인도를 걷다가 파손된 보도블록에 발이 걸렸습니다. 넘어지며 왼쪽 어깨를 바닥에 부딪혔습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-01.jpg" alt="파손 보도블록의 사고 위치" width="386" height="239" loading="lazy" decoding="async"><figcaption>사고 위치를 표시한 보행로</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-02.jpg" alt="파손된 보도블록의 범위를 측정하는 모습" width="386" height="256" loading="lazy" decoding="async"><figcaption>파손된 보도블록의 범위 측정</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-03.jpg" alt="파손된 보도블록 사이의 높이 차이를 측정한 모습" width="386" height="257" loading="lazy" decoding="async"><figcaption>보도블록 사이 단차 측정</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-01.jpg" alt="파손 보도블록의 사고 위치" width="495" height="307" loading="lazy" decoding="async"><figcaption>사고 위치를 표시한 보행로</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-02.jpg" alt="파손된 보도블록의 범위를 측정하는 모습" width="570" height="378" loading="lazy" decoding="async"><figcaption>파손된 보도블록의 범위 측정</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-03.jpg" alt="파손된 보도블록 사이의 높이 차이를 측정한 모습" width="559" height="372" loading="lazy" decoding="async"><figcaption>보도블록 사이 단차 측정</figcaption></figure>
 </div>
 
 ## 2. 상완골 골두 및 경부 분쇄골절
@@ -45,7 +45,7 @@ case_summary:
 왼쪽 팔을 움직이기 어려운 상태가 되어 병원에서 X-ray, CT, MRI 검사를 받았습니다. 좌측 상완골 골두 및 경부 분쇄골절(S42.290) 진단 후 내고정술을 시행했으며, 퇴원 후 재활치료를 받았습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-04.jpg" alt="좌측 상완골 골절 수술 후 금속판과 나사못 고정 상태" width="386" height="276" loading="lazy" decoding="async"><figcaption>상완골 분쇄골절 수술 후 내고정 상태</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-block-shoulder-fracture/photo-04.jpg" alt="좌측 상완골 골절 수술 후 금속판과 나사못 고정 상태" width="743" height="531" loading="lazy" decoding="async"><figcaption>상완골 분쇄골절 수술 후 내고정 상태</figcaption></figure>
 </div>
 
 ## 3. 영조물 관리책임과 야간 보행 과실
