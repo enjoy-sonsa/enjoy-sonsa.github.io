@@ -5,8 +5,7 @@ description: "산재보험과 근재보험의 차이, 근재보험 가입 확인
 category: "산재·근재보험"
 original_published_at: "2022-06-08"
 content_type: "information"
-youtube_url: https://youtu.be/YcYu0AUBFHc
-youtube_published_at: "2024-06-06"
+youtube_url: https://youtu.be/Da2sIaSlwhw
 tags:
   - "근재보험"
   - "산재보험 추가 보상"
@@ -115,6 +114,6 @@ tags:
 
 ## 관련 유튜브 영상
 
-산재보험과 근재보험의 관계 및 산업재해 사고 처리 시 유의사항을 안내한 영상입니다.
+산재보험 종결 후 근재보험 추가 보상을 검토할 때 참고할 수 있는 관련 영상입니다.
 
 {% include article-video.html heading=false %}
