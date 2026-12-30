@@ -7,7 +7,7 @@ original_published_at: "2025-12-30"
 last_modified_at: "2026-12-30"
 content_type: "case"
 thumbnail: "/assets/images/taekwondo-acl-injury/floor.jpg"
-thumbnail_alt: "태권도장 수련 공간 바닥"
+thumbnail_alt: "태권도장 수련 공간 바닥에 설치된 매트"
 final_compensation: "31,321,400원"
 youtube_url: https://youtu.be/bxGznPhLzn0
 youtube_published_at: "2023-11-15"
@@ -38,7 +38,7 @@ case_summary:
 피해자는 태권도 수련 경험이 있는 성인으로, 도장에서 시범 발차기 동작을 반복하던 중 착지하면서 왼쪽 무릎이 꺾였습니다. 사고 직후 통증이 심하고 일어서기 어려워 응급실로 이송됐습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/taekwondo-acl-injury/floor.jpg" alt="태권도장 바닥에 설치된 매트" width="589" height="389" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간 바닥의 매트 상태</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/floor.jpg" alt="태권도장 수련 공간 바닥에 설치된 매트" width="589" height="389" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간 바닥의 매트 상태</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
@@ -46,7 +46,7 @@ case_summary:
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/taekwondo-acl-injury/reconstruction.png" alt="태권도장 발차기 수련 중 착지 사고를 설명한 이미지 재현, 실제 사고 장면 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>이미지 재현 (AI 수정 이미지) — 실제 사고 장면이 아닙니다.</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/reconstruction.png" alt="태권도장 발차기 수련 중 착지 사고를 설명한 AI 수정 재현 이미지로, 실제 사고 장면 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>이미지 재현 (AI 수정 이미지) — 실제 사고 장면이 아닙니다.</figcaption></figure>
 </div>
 
 ## 2. 전방십자인대 및 외측 반월상연골 파열

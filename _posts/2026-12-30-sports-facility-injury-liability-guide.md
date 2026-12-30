@@ -31,8 +31,8 @@ tags:
 | 이용자 간 충돌 | 경기 규칙과 일반적인 접촉 위험, 과도하거나 위험한 행위 여부 |
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sports-facility-injury-liability-guide/gym-training.jpg" alt="헬스장에서 트레이너의 지도를 받으며 운동기구를 사용하는 이용객" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>헬스장 운동 및 지도 장면 (AI 생성 이미지)</figcaption></figure>
-  <figure><img src="/assets/images/taekwondo-acl-injury/reconstruction.png" alt="태권도장 발차기 수련 중 착지 사고를 설명한 이미지 재현, 실제 사고 장면 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>이미지 재현 (AI 수정 이미지) — 실제 사고 장면이 아닙니다.</figcaption></figure>
+  <figure><img src="/assets/images/sports-facility-injury-liability-guide/gym-training.jpg" alt="헬스장에서 트레이너의 지도를 받으며 운동기구를 사용하는 이용객 (AI 생성 이미지)" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>헬스장 운동 및 지도 장면 (AI 생성 이미지)</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/reconstruction.png" alt="태권도장 발차기 수련 중 착지 사고를 설명한 AI 수정 재현 이미지로, 실제 사고 장면 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>이미지 재현 (AI 수정 이미지) — 실제 사고 장면이 아닙니다.</figcaption></figure>
 </div>
 
 ## 2. 운동의 일반적인 위험과 시설의 관리상 문제

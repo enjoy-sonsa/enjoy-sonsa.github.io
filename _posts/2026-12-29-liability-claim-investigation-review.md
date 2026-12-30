@@ -40,7 +40,7 @@ tags:
 사고로 크게 다쳤다는 사정만으로 상대방의 배상책임이 자동으로 성립하는 것은 아닙니다. 책임이 확인된 뒤에도 **인과관계, 피해자 과실과 실제 손해액을 별도로 검토**해야 합니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/liability-claim-investigation-review/site-investigation-illustration.jpg" alt="조사자가 보도블록 파손 구역을 줄자와 카메라로 기록하는 모습의 재현 이미지" width="1200" height="800" loading="lazy" decoding="async"><figcaption>현장 상태를 측정하고 촬영하는 방법을 설명하기 위한 AI 재현 이미지입니다. 실제 사고 현장 사진은 아닙니다.</figcaption></figure>
+  <figure><img src="/assets/images/liability-claim-investigation-review/site-investigation-illustration.jpg" alt="조사자가 보도블록 파손 구역을 줄자와 카메라로 기록하는 모습을 설명한 AI 재현 이미지" width="1200" height="800" loading="lazy" decoding="async"><figcaption>현장 상태를 측정하고 촬영하는 방법을 설명하기 위한 AI 재현 이미지입니다. 실제 사고 현장 사진은 아닙니다.</figcaption></figure>
 </div>
 
 ## 2. 현장조사에 대응할 때 준비할 자료

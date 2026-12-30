@@ -4,7 +4,7 @@ date: 2026-12-25T08:45:02+09:00
 description: "펜션 바비큐장 입구의 들뜬 바닥 마감재에 걸려 발목 인대가 파열된 실제 사례. 현장조사와 법률자문으로 피해자 과실을 35%로 조정하고 1,710만 원을 지급받은 과정입니다."
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/pension-facility-ankle-ligament/photo-11.jpg
-thumbnail_alt: "현장 바닥 마감재 파손 상태"
+thumbnail_alt: "펜션 바비큐장 출입구의 파손된 바닥 마감재"
 youtube_url: https://youtu.be/L4XJnJol26U
 youtube_published_at: "2025-10-23"
 final_compensation: "17,100,000원"
@@ -46,7 +46,7 @@ case_summary:
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-11.jpg" alt="현장 바닥 마감재 파손 상태" width="600" height="400" loading="lazy" decoding="async"><figcaption>현장 바닥 마감재 파손 상태</figcaption></figure>
+  <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-11.jpg" alt="펜션 바비큐장 출입구의 파손된 바닥 마감재" width="600" height="400" loading="lazy" decoding="async"><figcaption>현장 바닥 마감재 파손 상태</figcaption></figure>
   <figure><img src="/assets/images/pension-facility-ankle-ligament/photo-13.jpg" alt="바비큐장 출입구의 동선과 훼손 구간" width="600" height="393" loading="lazy" decoding="async"><figcaption>바비큐장 출입구의 동선과 훼손 구간</figcaption></figure>
 </div>
 

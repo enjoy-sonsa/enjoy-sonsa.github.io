@@ -6,7 +6,7 @@ category: "시설소유관리자배상책임"
 original_published_at: "2026-01-05"
 content_type: "case"
 thumbnail: "/assets/images/bath-stair-femur-fracture/stair.jpg"
-thumbnail_alt: "목욕탕 온탕 계단의 돌바닥"
+thumbnail_alt: "목욕탕 온탕 계단의 돌바닥과 단차"
 final_compensation: "30,100,000원"
 youtube_url: https://youtu.be/Mi2_cpP9YSk
 youtube_published_at: "2026-07-01"
@@ -37,7 +37,7 @@ case_summary:
 피해자는 온탕으로 들어가기 위해 계단을 오르던 중 미끄러져 넘어졌습니다. 당시 물기와 이물질이 있었다고 진술했지만, 이물질 자체에 대한 객관적인 증거는 확보되지 않았습니다. 사고 후 구조를 도운 직원의 진술을 통해 해당 장소가 미끄러운 상태였다는 점을 확인했습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/bath-stair-femur-fracture/stair.jpg" alt="온탕 계단의 돌바닥과 단차" width="488" height="345" loading="lazy" decoding="async"><figcaption>실제 사고 현장의 계단 바닥 상태</figcaption></figure>
+  <figure><img src="/assets/images/bath-stair-femur-fracture/stair.jpg" alt="목욕탕 온탕 계단의 돌바닥과 단차" width="488" height="345" loading="lazy" decoding="async"><figcaption>실제 사고 현장의 계단 바닥 상태</figcaption></figure>
 </div>
 
 시설 측은 처음에는 이용객의 부주의라는 입장을 밝혔습니다. 그러나 사고를 목격한 직원의 진술과 현장 상태를 토대로 사고 경위를 검토한 뒤 보험 접수가 이루어졌습니다.

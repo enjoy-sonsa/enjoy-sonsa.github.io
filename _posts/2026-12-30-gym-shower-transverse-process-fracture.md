@@ -6,7 +6,7 @@ category: "체육·레저시설 사고"
 original_published_at: "2025-12-31"
 content_type: "case"
 thumbnail: "/assets/images/gym-shower-transverse-process-fracture/mat.jpg"
-thumbnail_alt: "사고 현장 미끄럼 방지 매트"
+thumbnail_alt: "헬스장 샤워실과 탈의실 경계에 설치된 미끄럼 방지 매트"
 final_compensation: "42,800,000원"
 youtube_url: https://youtu.be/lzX7Rh3ObGo
 youtube_published_at: "2023-11-21"
@@ -39,7 +39,7 @@ case_summary:
 사고 후 현장을 확인한 결과 매트는 노후화되어 있었고 물기가 쉽게 남을 수 있는 구조였습니다. 미끄럼 위험을 알리는 별도 표시도 확인되지 않았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/mat.jpg" alt="샤워실과 탈의실 경계에 설치된 미끄럼 방지 매트" width="487" height="337" loading="lazy" decoding="async"><figcaption>실제 사고 현장의 매트 설치 상태</figcaption></figure>
+  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/mat.jpg" alt="헬스장 샤워실과 탈의실 경계에 설치된 미끄럼 방지 매트" width="487" height="337" loading="lazy" decoding="async"><figcaption>실제 사고 현장의 매트 설치 상태</figcaption></figure>
   <figure><img src="/assets/images/gym-shower-transverse-process-fracture/mat-underside.jpg" alt="현장 매트의 뒷면과 바닥 접촉 부분" width="623" height="415" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 매트 하부 상태</figcaption></figure>
 </div>
 

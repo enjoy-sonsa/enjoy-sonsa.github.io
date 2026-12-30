@@ -6,7 +6,7 @@ description: "상가 건물 앞 사유지 보행로에서 발생한 양측 발�
 final_compensation: "33,390,000원"
 category: "시설소유관리자배상책임"
 thumbnail: /assets/images/sidewalk-fall/photo-14.jpg
-thumbnail_alt: "상가 건물 앞 보행로 침하·경사 현장 사진 1"
+thumbnail_alt: "상가 건물 앞 침하·경사 보행로에서 피해자가 넘어진 위치를 표시한 현장 사진"
 youtube_url: https://youtu.be/l68BVLShwJk
 youtube_published_at: "2026-12-10"
 tags:
@@ -38,10 +38,10 @@ case_summary:
 사고는 상가 건물 앞 보행로에서 발생했습니다. 피해자는 보행 중 바닥이 낮아지고 경사가 형성된 구간에서 발목을 접질리며 넘어졌다고 설명했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sidewalk-fall/photo-14.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 1" width="847" height="555" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 1</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-15.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 2" width="852" height="570" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 2</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-16.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 3" width="852" height="567" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 3</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-17.jpg" alt="상가 건물 앞 보행로 침하·경사 현장 사진 4" width="848" height="565" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 4</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-14.jpg" alt="상가 건물 앞 침하·경사 보행로에서 피해자가 넘어진 위치를 표시한 현장 사진" width="847" height="555" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 1</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-15.jpg" alt="상가 앞 배수로 옆 보행로의 경사와 보도블록 단차 구간을 표시한 사진" width="852" height="570" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 2</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-16.jpg" alt="침하된 보도블록의 경사를 줄자로 확인하는 현장 사진" width="852" height="567" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 3</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-17.jpg" alt="불규칙한 보도블록 단차와 측정용 줄자를 가까이에서 촬영한 사진" width="848" height="565" loading="lazy" decoding="async"><figcaption>사고 현장 보행로 상태 4</figcaption></figure>
 </div>
 
 보행로 사고에서는 먼저 해당 구간이 공공도로인지, 상가 건물의 대지 안에 설치된 사유지 보행로인지 구분할 필요가 있습니다. 공공시설물 사고와 사유지 시설물 사고는 책임을 검토할 상대방과 적용될 수 있는 법적 근거, 보험 담보가 달라질 수 있기 때문입니다.
@@ -59,10 +59,10 @@ case_summary:
 피해자는 우측 발목에 관혈적 정복 및 금속판·강선 고정술을 받았고, 좌측 발목에는 골절 정복과 인대 봉합술(MBO)을 받았습니다. 이후 입원 치료와 재활을 이어갔습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/sidewalk-fall/photo-03.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 1" width="400" height="672" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 1</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-05.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 2" width="400" height="599" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 2</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-06.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 3" width="400" height="455" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 3</figcaption></figure>
-  <figure><img src="/assets/images/sidewalk-fall/photo-07.jpg" alt="양측 발목 골절·인대 손상 및 수술 관련 자료 4" width="400" height="576" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 4</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-03.jpg" alt="우측 발목 골절 부위를 붉은 원으로 표시한 X-ray 영상" width="400" height="672" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 1</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-05.jpg" alt="우측 발목 삼복사 골절 부위를 표시한 3차원 CT 영상" width="400" height="599" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 2</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-06.jpg" alt="발목의 전거비인대 파열 부위를 표시한 MRI 영상" width="400" height="455" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 3</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-07.jpg" alt="우측 발목 골절 금속판 및 강선 내고정술 후 X-ray 영상" width="400" height="576" loading="lazy" decoding="async"><figcaption>부상 및 수술 관련 자료 4</figcaption></figure>
 </div>
 
 사고와 부상 사이의 인과관계를 검토할 때에는 진단명만 보는 것이 아니라 사고 직후 작성된 초진기록, 영상검사 판독, 치료 과정 및 의료진의 소견을 함께 확인해야 합니다. 특히 사고 전 동일 부위의 질환이나 손상 이력이 있다면 기존 상태와 이번 사고로 새롭게 발생하거나 악화된 부분을 구분하는 작업이 중요합니다.
@@ -84,7 +84,7 @@ case_summary:
 </figure>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/sidewalk-fall/photo-10.jpg" alt="사고 당시 CCTV 정지 화면" width="600" height="389" loading="lazy" decoding="async"><figcaption>사고 당시 CCTV 정지 화면</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-10.jpg" alt="상가 앞 보행로 침하 낙상 사고 당시 CCTV 정지 화면" width="600" height="389" loading="lazy" decoding="async"><figcaption>사고 당시 CCTV 정지 화면</figcaption></figure>
 </div>
 
 영상은 현장 사진과 함께 검토해야 의미가 분명해집니다. 보행로의 침하 정도와 경사 방향, 보행자가 실제로 지나간 위치를 현장 사진 및 측정 자료로 보완하면 사고 경위를 더 구체적으로 설명할 수 있습니다.
@@ -102,7 +102,7 @@ case_summary:
 피해자는 수술과 재활 이후에도 양측 발목 관절의 운동 제한을 호소했습니다. 사고 후 약 6개월이 지난 시점에 발목 운동 제한에 관한 후유장해 평가를 진행했고, 보험사 의료자문에서는 양측 발목 각각 노동능력상실률 14%, 한시 장해 기간을 우측 5년 및 좌측 3년으로 판단했습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/sidewalk-fall/photo-20.jpg" alt="후유장해 평가 관련 자료" width="600" height="508" loading="lazy" decoding="async"><figcaption>후유장해 평가 관련 자료</figcaption></figure>
+  <figure><img src="/assets/images/sidewalk-fall/photo-20.jpg" alt="양측 발목 관절 운동 제한에 대한 후유장해 평가 자료" width="600" height="508" loading="lazy" decoding="async"><figcaption>후유장해 평가 관련 자료</figcaption></figure>
 </div>
 
 최종 손해액을 산정할 때에는 치료비 등 적극적 손해뿐 아니라 후유장해에 따른 일실수입, 향후 치료 관련 항목 등 인정 가능한 손해를 자료에 따라 검토해야 합니다. 또한 CCTV에 나타난 보행 모습 등 사고 당시의 구체적인 사정은 피해자 과실 판단에 영향을 줄 수 있습니다.

@@ -33,7 +33,7 @@ tags:
 | 원위부(무릎 가까운 부위) | 무릎 운동범위, 관절면 손상, 외상 후 관절염, 불유합 |
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/femur-fracture-disability-guide/femur-fracture-regions.jpg" alt="대퇴골 전체 해부학 그림: 고관절 쪽 경부와 전자부·전자하부, 가운데 간부, 무릎 쪽 원위부 표시" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>대퇴골의 경부·전자부·전자하부·간부·원위부 위치 (AI 생성 이미지)</figcaption></figure>
+  <figure><img src="/assets/images/femur-fracture-disability-guide/femur-fracture-regions.jpg" alt="대퇴골의 고관절 쪽 경부·전자부·전자하부, 가운데 간부, 무릎 쪽 원위부를 표시한 해부학 그림 (AI 생성 이미지)" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>대퇴골의 경부·전자부·전자하부·간부·원위부 위치 (AI 생성 이미지)</figcaption></figure>
 </div>
 
 비구는 골반뼈의 고관절 소켓으로 대퇴골 자체의 골절 부위와 구별해야 합니다. 수술 여부와 방법은 골절의 위치·안정성, 연령, 동반 손상 등을 고려한 의료진 판단에 따라 다릅니다.

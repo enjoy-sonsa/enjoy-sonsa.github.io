@@ -69,7 +69,7 @@ case_summary:
 
 <div class="case-gallery">
   <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-06.jpg" alt="주치의의 상태 및 후유장해 관련 보완 소견서" width="600" height="360" loading="lazy" decoding="async"><figcaption>주치의의 상태 및 후유장해 관련 보완 소견서</figcaption></figure>
-  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-07.jpg" alt="추가 후유장해 진단 자료" width="600" height="238" loading="lazy" decoding="async"><figcaption>추가 후유장해 진단 자료</figcaption></figure>
+  <figure><img src="/assets/images/highway-collision-tetraplegia-disability/photo-07.jpg" alt="고속도로 추돌 사고로 인한 경부 척수 손상의 추가 후유장해 진단 자료" width="600" height="238" loading="lazy" decoding="async"><figcaption>추가 후유장해 진단 자료</figcaption></figure>
 </div>
 
 둘째, 요양병원 주치의에게 일상생활기본동작 제한 및 상·하지 관절의 기능 제한에 대한 추가 후유장해 평가를 받았습니다. 환자의 실제 상태를 입증할 영상 자료도 준비했습니다.
