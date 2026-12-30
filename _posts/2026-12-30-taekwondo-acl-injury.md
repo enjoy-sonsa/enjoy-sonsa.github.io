@@ -75,36 +75,6 @@ MRI와 X-ray 검사 이후 좌측 슬관절 전방십자인대 파열(S83.52) �
   <figure><img src="/assets/images/taekwondo-acl-injury/medical-review.jpg" alt="의료자문 회신 중 슬관절 장해 적용 항목" width="494" height="510" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신: 장해 항목 및 기간에 대한 의견</figcaption></figure>
 </div>
 
-### 참고: 십자인대 파열 후 동요 차이에 따른 장해 평가
-
-개인보험과 배상책임은 같은 검사 결과를 활용하더라도 평가와 지급 방식이 다릅니다.
-
-**개인보험 (상해·재해 후유장해 담보)**
-
-<table style="table-layout:fixed;width:100%">
-<colgroup><col style="width:50%"><col style="width:50%"></colgroup>
-<thead><tr><th scope="col">건측 대비 환측 동요 차이</th><th scope="col">개인보험 장해지급률</th></tr></thead>
-<tbody>
-<tr><td>15mm 이상</td><td><strong>20%</strong> (심한 장해)</td></tr>
-<tr><td>10mm 이상 15mm 미만</td><td><strong>10%</strong> (뚜렷한 장해)</td></tr>
-<tr><td>5mm 이상 10mm 미만</td><td><strong>5%</strong> (약간의 장해)</td></tr>
-</tbody></table>
-
-가입 당시 약관과 지급 요건에 따라 인정된 장해지급률을 보험가입금액에 적용합니다. [표준약관 장해분류표 – 다리의 장해](https://www.law.go.kr/flDownload.do?flSeq=172750389#page=41)를 참고할 수 있습니다. 이 표는 일반적인 약관 기준 설명이며, 이번 사건에서 개인보험금이 별도로 지급됐다는 의미는 아닙니다.
-
-**배상책임·교통사고 (맥브라이드식 노동능력상실률)**
-
-<table style="table-layout:fixed;width:100%">
-<colgroup><col style="width:50%"><col style="width:50%"></colgroup>
-<thead><tr><th scope="col">건측 대비 환측 동요 차이</th><th scope="col">노동능력상실률 (실무 적용 예)</th></tr></thead>
-<tbody>
-<tr><td>8mm 이상</td><td><strong>29%</strong> (기준율 전부)</td></tr>
-<tr><td>5~7mm</td><td><strong>14.5%</strong> (29%의 1/2)</td></tr>
-<tr><td>3~4mm</td><td><strong>약 9.67%</strong> (29%의 1/3)</td></tr>
-</tbody></table>
-
-위 표는 맥브라이드식 슬관절 Ⅳ-1 항목의 기준율 29%를 전제로 감산 적용하는 실무 참고 예시입니다. 직업계수와 의학적 상태 등에 따라 실제 평가율·장해기간이 달라질 수 있습니다. 이번 사건에서 실제로 평가·인정된 노동능력상실률은 **9.7% (영구장해)**이며, 이는 환측의 구체적 동요 검사 수치를 표를 역산해 확정한 것이 아닙니다.
-
 합의서상 최종 손해배상금은 {% include article-compensation.html %}입니다. 시설 책임과 피해자 과실, 치료 경과 및 장해 평가를 함께 검토한 결과입니다.
 
 <div class="case-gallery single">
