@@ -5,8 +5,7 @@ description: "파손·함몰된 보도블록이나 공원 산책로, 공공 운�
 category: "영조물배상책임"
 original_published_at: "2025-08-12"
 content_type: "information"
-youtube_url: "https://youtu.be/get92J6ZxEw"
-youtube_published_at: "2025-12-18"
+youtube_url: "https://youtu.be/cl2Yo-fFJFE"
 tags:
   - "영조물배상책임보험"
   - "보도블록 사고"
@@ -69,6 +68,6 @@ tags:
 
 ## 관련 유튜브 영상
 
-지방자치단체가 관리하는 풋살장 시설 훼손으로 발생한 실제 영조물 사고를 설명하는 영상입니다.
+영조물배상책임보험의 청구와 책임 판단을 이해하는 데 참고할 수 있는 관련 영상입니다.
 
 {% include article-video.html heading=false %}
