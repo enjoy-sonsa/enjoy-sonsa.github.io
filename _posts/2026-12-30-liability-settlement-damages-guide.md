@@ -6,9 +6,9 @@ category: "손해액 산정"
 original_published_at: "2024-02-02"
 last_modified_at: "2026-12-30"
 content_type: "information"
-youtube_url: "https://youtu.be/_0P6mkLd5As"
-youtube_published_at: "2023-11-28"
-youtube_title: "배상책임사고 현장조사 대응방법"
+youtube_url: "https://youtu.be/2-5XUFsJv4Q"
+youtube_published_at: "2023-12-12"
+youtube_title: "이걸 모르고 합의를 한다고? 큰 실수 하시는 겁니다! (37회)"
 tags:
   - "배상책임보험 합의금"
   - "손해액 산정"
@@ -96,6 +96,6 @@ tags:
 
 ## 관련 유튜브 영상
 
-배상책임사고의 사실관계 및 손해자료를 확인하는 현장조사 대응방법을 설명하는 영상입니다.
+배상책임보험의 후유장해 일실수입 산정 방법과 과실상계를 설명하는 영상입니다.
 
 {% include article-video.html heading=false label=page.youtube_title %}
