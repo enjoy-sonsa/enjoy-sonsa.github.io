@@ -9,6 +9,7 @@ thumbnail: "/assets/images/bath-stair-femur-fracture/stair.jpg"
 thumbnail_alt: "목욕탕 온탕 계단의 돌바닥"
 final_compensation: "30,100,000원"
 youtube_url: https://youtu.be/Mi2_cpP9YSk
+youtube_published_at: "2026-07-01"
 youtube_title: "대퇴골 골절, 골절 위치에 따라 보상금이 달라집니다! 후유장해 총 정리 (120회)"
 tags:
   - "시설소유관리자배상책임보험"
