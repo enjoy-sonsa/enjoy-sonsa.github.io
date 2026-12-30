@@ -89,7 +89,7 @@ case_summary:
   <figure><img src="/assets/images/bath-stair-femur-fracture/medical-review.jpg" alt="의료자문 회신에 기재된 대퇴골 불유합 노동능력상실률 42% 및 영구 장해 의견" width="600" height="313" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신: 대퇴골 불유합의 장해 평가</figcaption></figure>
 </div>
 
-합의서상 최종 손해배상금은 **30,100,000원**입니다. 이는 해당 사건에 한정된 결과이며 같은 골절이라도 실제 치료 경과, 소득, 사고 기여도, 책임과 과실에 따라 보상액은 달라집니다.
+합의서상 최종 손해배상금은 {% include article-compensation.html %}입니다. 이는 해당 사건에 한정된 결과이며 같은 골절이라도 실제 치료 경과, 소득, 사고 기여도, 책임과 과실에 따라 보상액은 달라집니다.
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/bath-stair-femur-fracture/settlement.jpg" alt="합의서의 총 합의금 30,100,000원" width="576" height="305" loading="lazy" decoding="async"><figcaption>실제 합의서: 총 합의금 30,100,000원</figcaption></figure>

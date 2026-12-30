@@ -79,7 +79,7 @@ case_summary:
   <figure><img src="/assets/images/gym-shower-transverse-process-fracture/medical-review.jpg" alt="의료자문 회신 중 장해율 26% 및 한시 5년 의견" width="600" height="248" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신: 노동능력상실률과 장해기간</figcaption></figure>
 </div>
 
-합의서상 최종 손해배상금은 **42,800,000원**입니다. 같은 진단명이라도 골절 범위, 회복 상태, 과실, 실제 소득 등 개별 조건에 따라 결과는 달라집니다.
+합의서상 최종 손해배상금은 {% include article-compensation.html %}입니다. 같은 진단명이라도 골절 범위, 회복 상태, 과실, 실제 소득 등 개별 조건에 따라 결과는 달라집니다.
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/gym-shower-transverse-process-fracture/settlement.jpg" alt="합의서 수령금액 42,800,000원" width="564" height="347" loading="lazy" decoding="async"><figcaption>실제 합의서: 수령금액 42,800,000원</figcaption></figure>

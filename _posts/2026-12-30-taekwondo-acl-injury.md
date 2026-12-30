@@ -44,6 +44,10 @@ case_summary:
   <figure><img src="/assets/images/taekwondo-acl-injury/training-room.jpg" alt="태권도장 실제 수련 공간과 바닥" width="577" height="383" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간의 구조와 바닥 상태(식별 정보 가림)</figcaption></figure>
 </div>
 
+<div class="case-gallery single">
+  <figure><img src="/assets/images/taekwondo-acl-injury/reconstruction.png" alt="태권도장 발차기 수련 중 착지 사고를 설명한 이미지 재현, 실제 사고 장면 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>이미지 재현 (AI 수정 이미지) — 실제 사고 장면이 아닙니다.</figcaption></figure>
+</div>
+
 ## 2. 전방십자인대 및 외측 반월상연골 파열
 
 MRI와 X-ray 검사 이후 좌측 슬관절 전방십자인대 파열(S83.52) 및 외측 반월상연골 열상(S83.2)이 확인됐습니다. 관절경하 전방십자인대 재건술과 외측 반월상연골 봉합술을 시행하고 장기간 재활치료를 받았습니다. 수술과 재활 이후에도 무릎 불안정성과 보행 불편이 남았습니다.
@@ -70,7 +74,7 @@ MRI와 X-ray 검사 이후 좌측 슬관절 전방십자인대 파열(S83.52) �
   <figure><img src="/assets/images/taekwondo-acl-injury/medical-review.jpg" alt="의료자문 회신 중 슬관절 장해 적용 항목" width="494" height="510" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신: 장해 항목 및 기간에 대한 의견</figcaption></figure>
 </div>
 
-합의서상 최종 손해배상금은 **31,321,400원**입니다. 시설 책임과 피해자 과실, 치료 경과 및 장해 평가를 함께 검토한 결과입니다.
+합의서상 최종 손해배상금은 {% include article-compensation.html %}입니다. 시설 책임과 피해자 과실, 치료 경과 및 장해 평가를 함께 검토한 결과입니다.
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/taekwondo-acl-injury/settlement.jpg" alt="합의서에 기재된 수령금액 31,321,400원" width="603" height="311" loading="lazy" decoding="async"><figcaption>실제 합의서: 수령금액 31,321,400원</figcaption></figure>

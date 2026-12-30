@@ -69,7 +69,14 @@ const server = createServer(async (req, res) => {
       };
       const verifyCompensation = async (expected) => {
         const amount = page.locator("article .case-compensation");
-        assert.equal(await amount.count(), 1, "Final compensation must be highlighted once");
+        assert.equal(await amount.count(), 1, "Final compensation must be highlighted once in the summary");
+        const bodyAmount = page.locator("article .case-final-amount");
+        assert.equal(await bodyAmount.count(), 1, "Final compensation must be highlighted once in the result paragraph");
+        assert.equal((await bodyAmount.innerText()).trim(), expected);
+        assert(await bodyAmount.evaluate(el => {
+          const style = getComputedStyle(el), parent = getComputedStyle(el.parentElement);
+          return style.color === "rgb(185, 28, 28)" && parseFloat(style.fontSize) >= parseFloat(parent.fontSize) * 1.3 && parseInt(style.fontWeight) >= 700;
+        }), "Body final compensation highlight missing");
         assert.equal((await amount.innerText()).trim(), expected);
         assert(await amount.evaluate(el => {
           const style = getComputedStyle(el), parent = getComputedStyle(el.parentElement);

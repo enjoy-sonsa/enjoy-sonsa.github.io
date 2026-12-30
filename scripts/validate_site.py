@@ -4,6 +4,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
 import json
+import re
 import sys
 import xml.etree.ElementTree as ET
 
@@ -194,6 +195,11 @@ for file in article_files:
         expected_markup = '<strong class="case-compensation">' + expected_compensation + '</strong>'
         if html.count(expected_markup) != 1 or html.count('class="case-compensation"') != 1:
             fail("Final compensation missing, incorrect or duplicated: " + page_path)
+    if 'class="case-summary-table"' in html:
+        summary_amounts = re.findall(r'<strong class="case-compensation">([^<]+)</strong>', html)
+        body_amounts = re.findall(r'<strong class="case-final-amount">([^<]+)</strong>', html)
+        if len(summary_amounts) != 1 or len(body_amounts) != 1 or summary_amounts != body_amounts:
+            fail("Final compensation summary and body must each have the same highlighted amount: " + page_path)
     if "include article-compensation.html" in html:
         fail("Final compensation template was not rendered: " + page_path)
     for src in page.sources:

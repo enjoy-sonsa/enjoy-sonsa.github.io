@@ -1,1 +1,1 @@
-{% if page.case_summary and include.summary != true %}{{ page.final_compensation | strip | escape }}{% else %}<strong class="case-compensation">{{ page.final_compensation | strip | escape }}</strong>{% endif %}
+{% if page.case_summary and include.summary != true %}<strong class="case-final-amount">{{ page.final_compensation | strip | escape }}</strong>{% else %}<strong class="case-compensation">{{ page.final_compensation | strip | escape }}</strong>{% endif %}
