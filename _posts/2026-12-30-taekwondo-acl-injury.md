@@ -37,7 +37,11 @@ case_summary:
 피해자는 태권도 수련 경험이 있는 성인으로, 도장에서 시범 발차기 동작을 반복하던 중 착지하면서 왼쪽 무릎이 꺾였습니다. 사고 직후 통증이 심하고 일어서기 어려워 응급실로 이송됐습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/taekwondo-acl-injury/floor.jpg" alt="태권도장 바닥에 설치된 매트" width="589" height="337" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간 바닥의 매트 상태</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/floor.jpg" alt="태권도장 바닥에 설치된 매트" width="589" height="389" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간 바닥의 매트 상태</figcaption></figure>
+</div>
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/taekwondo-acl-injury/training-room.jpg" alt="태권도장 실제 수련 공간과 바닥" width="577" height="383" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간의 구조와 바닥 상태(식별 정보 가림)</figcaption></figure>
 </div>
 
 ## 2. 전방십자인대 및 외측 반월상연골 파열
@@ -45,7 +49,7 @@ case_summary:
 MRI와 X-ray 검사 이후 좌측 슬관절 전방십자인대 파열(S83.52) 및 외측 반월상연골 열상(S83.2)이 확인됐습니다. 관절경하 전방십자인대 재건술과 외측 반월상연골 봉합술을 시행하고 장기간 재활치료를 받았습니다. 수술과 재활 이후에도 무릎 불안정성과 보행 불편이 남았습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/taekwondo-acl-injury/diagnosis.jpg" alt="진단서의 좌측 전방십자인대 및 외측 반월상연골 파열 진단 항목" width="504" height="65" loading="lazy" decoding="async"><figcaption>실제 진단서 발췌: 진단명 및 질병분류코드</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/diagnosis.jpg" alt="진단서의 좌측 전방십자인대 및 외측 반월상연골 파열 진단 항목" width="602" height="396" loading="lazy" decoding="async"><figcaption>실제 진단서: 진단명 및 질병분류코드</figcaption></figure>
 </div>
 
 ## 3. 체육시설의 지도·감독과 피해자 과실
@@ -63,13 +67,13 @@ MRI와 X-ray 검사 이후 좌측 슬관절 전방십자인대 파열(S83.52) �
 치료 이후 남은 관절 불안정성을 대상으로 동요 검사와 전문의의 후유장해 평가가 이뤄졌습니다. 이 사건의 맥브라이드식 슬관절 노동능력상실률은 9.7%, 영구장해로 평가됐으며, 의료자문 회신에도 슬관절 Ⅳ-1 항목의 1/3(8.3~9.7%) 및 영구장해 적용 의견이 기재되어 있습니다. 이 수치는 해당 사건의 결과이며 다른 십자인대 파열에 그대로 적용되지 않습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/taekwondo-acl-injury/medical-review.jpg" alt="의료자문 회신 중 슬관절 장해 적용 항목" width="466" height="52" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신 발췌: 장해 항목 및 기간에 대한 의견</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/medical-review.jpg" alt="의료자문 회신 중 슬관절 장해 적용 항목" width="494" height="510" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신: 장해 항목 및 기간에 대한 의견</figcaption></figure>
 </div>
 
 합의서상 최종 손해배상금은 **31,321,400원**입니다. 시설 책임과 피해자 과실, 치료 경과 및 장해 평가를 함께 검토한 결과입니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/taekwondo-acl-injury/settlement.jpg" alt="합의서에 기재된 수령금액 31,321,400원" width="473" height="51" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌: 수령금액 31,321,400원</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/settlement.jpg" alt="합의서에 기재된 수령금액 31,321,400원" width="603" height="311" loading="lazy" decoding="async"><figcaption>실제 합의서: 수령금액 31,321,400원</figcaption></figure>
 </div>
 
 ## 5. 체육시설 사고의 실무 확인 사항

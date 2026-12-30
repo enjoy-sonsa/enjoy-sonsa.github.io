@@ -73,6 +73,8 @@ tags:
 - [수영장 강습 교보재 미끄러짐 슬개골 분쇄골절 사례](/articles/2026/12/28/swimming-pool-patella-fracture/)
 - [배상책임사고 현장조사와 의료·법률자문 대응](/articles/2026/12/29/liability-claim-investigation-review/)
 
+- [목욕탕 계단 미끄러짐 대퇴골 골절·불유합 보상 사례](/articles/2026/12/30/bath-stair-femur-fracture/)
+
 ## 관련 유튜브 영상
 
 워터파크·수상레저시설에서 사고를 당했을 때 보상 처리를 위한 기록을 남기는 방법을 안내한 영상입니다.

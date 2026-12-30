@@ -39,7 +39,7 @@ case_summary:
 사고 후 현장을 확인한 결과 매트는 노후화되어 있었고 물기가 쉽게 남을 수 있는 구조였습니다. 미끄럼 위험을 알리는 별도 표시도 확인되지 않았습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/mat.jpg" alt="샤워실과 탈의실 경계에 설치된 미끄럼 방지 매트" width="469" height="337" loading="lazy" decoding="async"><figcaption>실제 사고 현장의 매트 설치 상태</figcaption></figure>
+  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/mat.jpg" alt="샤워실과 탈의실 경계에 설치된 미끄럼 방지 매트" width="487" height="337" loading="lazy" decoding="async"><figcaption>실제 사고 현장의 매트 설치 상태</figcaption></figure>
   <figure><img src="/assets/images/gym-shower-transverse-process-fracture/mat-underside.jpg" alt="현장 매트의 뒷면과 바닥 접촉 부분" width="623" height="415" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 매트 하부 상태</figcaption></figure>
 </div>
 
@@ -48,11 +48,15 @@ case_summary:
 영상검사 및 진단서에서 요추 1번, 2번, 3번 우측 횡돌기 골절(S32.020, S32.030, S32.040)이 확인됐습니다. 수술 없이 보존적 치료를 시행했지만 치료 이후에도 허리 통증과 일상생활 불편이 남았습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/diagnosis.jpg" alt="진단서 요추 1~3번 우측 횡돌기 골절 및 질병분류코드" width="562" height="50" loading="lazy" decoding="async"><figcaption>실제 진단서 발췌: 진단명 및 질병분류코드</figcaption></figure>
+  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/diagnosis.jpg" alt="진단서 요추 1~3번 우측 횡돌기 골절 및 질병분류코드" width="600" height="319" loading="lazy" decoding="async"><figcaption>실제 진단서: 진단명 및 질병분류코드</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
   <figure><img src="/assets/images/gym-shower-transverse-process-fracture/imaging.jpg" alt="요추 1번부터 3번 횡돌기 골절 위치를 표시한 영상" width="600" height="616" loading="lazy" decoding="async"><figcaption>실제 환자의 영상 자료: 원자료에 표시된 요추 1~3번 우측 횡돌기 손상 부위</figcaption></figure>
+</div>
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/clinical-record.jpg" alt="사고 후 응급실 초진 경과기록" width="575" height="451" loading="lazy" decoding="async"><figcaption>실제 응급실 경과기록: 초진 당시 잠정 소견으로, 최종 진단은 이후 진단서와 영상 검사 기준입니다.</figcaption></figure>
 </div>
 
 ## 3. 보험사의 피해자 과실 60% 주장과 대응
@@ -72,13 +76,13 @@ case_summary:
 치료 후 지속된 증상에 대해 후유장해 평가를 시행했습니다. 이 사건에서는 맥브라이드식 척추 손상 항목에 따라 노동능력상실률 26%, 한시 5년 장해를 인정받았습니다. 보험사의 의료자문 회신에도 같은 노동능력상실률과 장해기간에 대한 의견이 확인됐습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/medical-review.jpg" alt="의료자문 회신 중 장해율 26% 및 한시 5년 의견" width="296" height="56" loading="lazy" decoding="async"><figcaption>실제 의료자문 발췌: 노동능력상실률과 장해기간</figcaption></figure>
+  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/medical-review.jpg" alt="의료자문 회신 중 장해율 26% 및 한시 5년 의견" width="600" height="248" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신: 노동능력상실률과 장해기간</figcaption></figure>
 </div>
 
 합의서상 최종 손해배상금은 **42,800,000원**입니다. 같은 진단명이라도 골절 범위, 회복 상태, 과실, 실제 소득 등 개별 조건에 따라 결과는 달라집니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/settlement.jpg" alt="합의서 수령금액 42,800,000원" width="431" height="53" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌: 수령금액 42,800,000원</figcaption></figure>
+  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/settlement.jpg" alt="합의서 수령금액 42,800,000원" width="564" height="347" loading="lazy" decoding="async"><figcaption>실제 합의서: 수령금액 42,800,000원</figcaption></figure>
 </div>
 
 ## 5. 샤워실·목욕탕 낙상사고에서 확인할 자료

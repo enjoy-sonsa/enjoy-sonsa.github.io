@@ -29,6 +29,10 @@ tags:
 - 척추체(Vertebral body): 척추의 하중을 지지하는 몸통 부분으로, 압박골절 등이 발생할 수 있습니다.
 
 <div class="case-gallery single">
+  <figure><img src="/assets/images/transverse-process-fracture-disability-guide/vertebral-process-anatomy.jpg" alt="척추뼈를 위에서 본 그림으로 양쪽 횡돌기와 뒤쪽 극돌기를 붉은 원으로 표시" width="600" height="400" loading="lazy" decoding="async"><figcaption>횡돌기와 극돌기의 위치를 설명하는 해부학 모식도 (AI 생성·수정 이미지 | 즐기는 손해사정사 자료)</figcaption></figure>
+</div>
+
+<div class="case-gallery single">
   <figure><img src="/assets/images/gym-shower-transverse-process-fracture/imaging.jpg" alt="요추 1~3번 횡돌기 골절 위치를 표시한 실제 영상" width="600" height="616" loading="lazy" decoding="async"><figcaption>관련 보상 사례의 실제 영상 자료: 요추 1~3번 횡돌기 손상 부위가 표시되어 있습니다.</figcaption></figure>
 </div>
 
