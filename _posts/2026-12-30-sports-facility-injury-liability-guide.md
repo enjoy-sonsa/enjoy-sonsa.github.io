@@ -4,6 +4,7 @@ date: "2026-12-30T13:29:02+09:00"
 description: "헬스장, 태권도장, 필라테스 및 운동경기에서 발생한 부상을 시설 하자·강습 및 지도상 문제·이용자 간 충돌로 나누어 책임과 증거, 보험 청구 방법을 설명합니다."
 category: "체육·레저시설 사고"
 original_published_at: "2023-10-16"
+last_modified_at: "2026-12-30"
 content_type: "information"
 youtube_url: "https://youtu.be/get92J6ZxEw"
 youtube_published_at: "2025-12-18"
@@ -30,7 +31,7 @@ tags:
 | 이용자 간 충돌 | 경기 규칙과 일반적인 접촉 위험, 과도하거나 위험한 행위 여부 |
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/taekwondo-acl-injury/training-room.jpg" alt="태권도장 실제 수련 공간과 바닥" width="577" height="383" loading="lazy" decoding="async"><figcaption>태권도장 수련 공간의 구조와 바닥 상태를 확인한 실제 현장</figcaption></figure>
+  <figure><img src="/assets/images/sports-facility-injury-liability-guide/gym-training.jpg" alt="헬스장에서 트레이너의 지도를 받으며 운동기구를 사용하는 이용객" width="1536" height="1024" loading="lazy" decoding="async"><figcaption>헬스장 운동 및 지도 장면 (AI 생성 이미지)</figcaption></figure>
   <figure><img src="/assets/images/taekwondo-acl-injury/reconstruction.png" alt="태권도장 발차기 수련 중 착지 사고를 설명한 이미지 재현, 실제 사고 장면 아님" width="600" height="400" loading="lazy" decoding="async"><figcaption>이미지 재현 (AI 수정 이미지) — 실제 사고 장면이 아닙니다.</figcaption></figure>
 </div>
 

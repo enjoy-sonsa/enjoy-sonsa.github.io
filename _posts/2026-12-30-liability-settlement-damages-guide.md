@@ -4,6 +4,7 @@ date: "2026-12-30T13:29:04+09:00"
 description: "배상책임보험 합의금의 주요 손해 항목과 증빙, 후유장해 일실수입, 과실상계, 통상손해·특별손해의 차이 및 최종 합의 전 확인 사항을 설명합니다."
 category: "손해액 산정"
 original_published_at: "2024-02-02"
+last_modified_at: "2026-12-30"
 content_type: "information"
 youtube_url: "https://youtu.be/_0P6mkLd5As"
 youtube_published_at: "2023-11-28"
@@ -48,10 +49,6 @@ tags:
 예를 들어 사고로 개인적인 계약 일정이 취소되거나 이례적인 추가 경제적 손해가 발생했다면 사고와의 관계, 실제 손해액, 상대방의 예견 가능성 등 구체적인 근거를 검토해야 합니다. 원하는 금액이나 단순 예상 매출 전체가 곧바로 인정되는 것은 아닙니다.
 
 ## 4. 최종 합의 전 확인할 사항
-
-<div class="case-gallery single">
-  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/settlement.jpg" alt="합의서 수령금액 42,800,000원" width="564" height="347" loading="lazy" decoding="async"><figcaption>실제 배상책임 보상 사례의 합의서: 수령금액 42,800,000원</figcaption></figure>
-</div>
 
 - 보험사가 산정한 치료비, 휴업손해, 후유장해 일실수입과 위자료 등의 항목별 금액과 근거
 - 과실비율, 사고 관련성, 이미 지급된 금액 및 약관상 보상한도·면책 여부
