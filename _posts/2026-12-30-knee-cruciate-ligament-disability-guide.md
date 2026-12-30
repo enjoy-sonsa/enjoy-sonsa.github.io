@@ -4,6 +4,7 @@ date: "2026-12-30T09:00:02+09:00"
 description: "무릎 전방·후방십자인대 손상 이후 남은 관절 불안정성, 동요도 검사 자료, 개인보험의 장해지급률과 맥브라이드식 노동능력상실률의 차이를 실무 중심으로 정리합니다."
 category: "후유장해"
 original_published_at: "2025-05-19"
+last_modified_at: "2026-12-30"
 content_type: "information"
 youtube_url: https://youtu.be/bxGznPhLzn0
 youtube_published_at: "2023-11-15"
@@ -55,6 +56,40 @@ tags:
 </tbody></table>
 
 **개인보험의 장해지급률과 맥브라이드식 노동능력상실률은 다른 개념입니다.** 약관의 적용 시점과 조건, 전문의가 확인한 동요 정도 및 장해의 고정 여부를 구분해야 합니다.
+
+### 3-1. 개인보험: 동요 차이에 따른 장해지급률
+
+상해·재해 후유장해 담보의 표준약관 장해분류표에서는 스트레스 X-ray 등 객관적 검사상 정상측(건측)과 손상측(환측)을 비교한 동요 증가량을 기준으로 평가합니다.
+
+<table style="table-layout:fixed;width:100%">
+<colgroup><col style="width:50%"><col style="width:50%"></colgroup>
+<thead><tr><th scope="col">건측 대비 환측 동요 차이</th><th scope="col">개인보험 장해지급률</th></tr></thead>
+<tbody>
+<tr><td>15mm 이상</td><td><strong>20%</strong> (심한 장해)</td></tr>
+<tr><td>10mm 이상 15mm 미만</td><td><strong>10%</strong> (뚜렷한 장해)</td></tr>
+<tr><td>5mm 이상 10mm 미만</td><td><strong>5%</strong> (약간의 장해)</td></tr>
+</tbody></table>
+
+예를 들어 상해후유장해 가입금액이 1억 원이고 건측 대비 환측의 동요 차이가 6mm로 확인되어 약관상 5% 장해가 인정되었다면, 1억 원 × 5% = 500만 원입니다. 실제 지급은 가입 당시 약관과 담보의 지급 요건 및 장해 상태에 따라 달라집니다.
+
+출처: [보험업감독업무시행세칙 표준약관 장해분류표 – 다리의 장해](https://www.law.go.kr/flDownload.do?flSeq=172750389#page=41)
+
+### 3-2. 배상책임·교통사고: 동요 차이에 따른 노동능력상실률
+
+맥브라이드식 슬관절 Ⅳ-1 항목의 기준율 29%를 전제로 동요 정도에 따라 감산 적용하는 국내 손해배상 실무의 참고 예시는 다음과 같습니다.
+
+<table style="table-layout:fixed;width:100%">
+<colgroup><col style="width:50%"><col style="width:50%"></colgroup>
+<thead><tr><th scope="col">건측 대비 환측 동요 차이</th><th scope="col">노동능력상실률 (실무 적용 예)</th></tr></thead>
+<tbody>
+<tr><td>8mm 이상</td><td><strong>29%</strong> (기준율 전부)</td></tr>
+<tr><td>5~7mm</td><td><strong>14.5%</strong> (29%의 1/2)</td></tr>
+<tr><td>3~4mm</td><td><strong>약 9.67%</strong> (29%의 1/3)</td></tr>
+</tbody></table>
+
+29%는 특정 직업계수의 기준율을 전제로 한 예이며, 위 동요 구간 및 감산 비율은 모든 사건에 기계적으로 적용되는 법정 기준이 아닙니다. 실제 노동능력상실률은 해당 직업계수, 객관적 검사 결과, 의학적 상태, 감산의 근거와 장해기간 등을 종합해 판단합니다. 29%의 1/3은 약 9.67%이며, 소수점 첫째 자리로 표시하면 9.7%입니다.
+
+개인보험의 장해지급률은 가입금액에 적용하지만, 배상책임의 노동능력상실률은 소득과 장해기간 등을 고려하여 장래 일실수입을 산정하는 데 사용됩니다. 피해자 과실은 손해배상액을 정할 때 별도로 반영합니다.
 
 업무상 재해는 산재보험의 별도 장해등급 기준을 확인하며, 근재보험의 추가 보상은 사용자에게 배상책임이 있고 해당 담보가 적용되는지 등을 검토해야 합니다.
 
