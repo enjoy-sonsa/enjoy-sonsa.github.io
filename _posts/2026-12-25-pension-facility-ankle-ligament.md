@@ -119,6 +119,10 @@ case_summary:
 - [자동차 공업사 작업발판 미끄러짐 사고의 시설 관리 책임](/articles/2026/12/23/workshop-platform-slip-liability/)
 - [상가 보행로 침하 사고의 시설물 관리 책임](/articles/2026/12/22/commercial-sidewalk-fall-liability/)
 
+## 관련 보상 가이드
+
+- [목욕탕·계단·숙박시설 미끄러짐 낙상사고: 배상책임보험 청구와 과실 판단](/articles/2026/12/30/facility-slip-fall-compensation-guide/)
+
 ## 관련 유튜브 영상
 
 이 사건의 사고 경위 및 보상 진행 과정을 설명한 영상입니다.

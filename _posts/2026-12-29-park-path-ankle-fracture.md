@@ -70,3 +70,7 @@ case_summary:
 - [보도블록 함몰로 발생한 우측 발목 삼복사골절 보상 사례](/articles/2026/12/29/sunken-sidewalk-trimalleolar-fracture/)
 - [발목 골절·탈구 후유장해 평가 실무 노트](/articles/2026/12/28/ankle-fracture-disability-guide/)
 - [배상책임사고 현장조사와 의료·법률자문 대응](/articles/2026/12/29/liability-claim-investigation-review/)
+
+## 관련 보상 가이드
+
+- [보도블록·공원 시설물 사고: 영조물배상책임보험 청구 절차와 책임 판단](/articles/2026/12/30/public-sidewalk-park-liability-guide/)

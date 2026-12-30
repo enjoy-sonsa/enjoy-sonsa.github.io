@@ -100,6 +100,11 @@ case_summary:
 - [스키장 충돌 사고의 과실 조정과 후유장해 보상 사례](/articles/2026/12/23/ski-resort-collision-liability/)
 - [보도블록 공사 맨홀 단차 사고의 안전관리 쟁점](/articles/2026/12/23/road-manhole-height-difference/)
 
+## 관련 보상 가이드
+
+- [헬스장·태권도장·필라테스 운동 중 부상: 체육시설 배상책임과 과실비율](/articles/2026/12/30/sports-facility-injury-liability-guide/)
+- [보도블록·공원 시설물 사고: 영조물배상책임보험 청구 절차와 책임 판단](/articles/2026/12/30/public-sidewalk-park-liability-guide/)
+
 ## 관련 유튜브 영상
 
 이 사건의 사고 경위 및 보상 진행 과정을 설명한 영상입니다.

@@ -106,6 +106,9 @@ case_summary:
 
 ## 관련 보상 가이드 및 사례
 
+- [목욕탕·계단·숙박시설 미끄러짐 낙상사고: 배상책임보험 청구와 과실 판단](/articles/2026/12/30/facility-slip-fall-compensation-guide/)
+- [대퇴골 골절 후유장해: 경부·간부·원위부 골절과 불유합의 보상 기준](/articles/2026/12/30/femur-fracture-disability-guide/)
+- [배상책임보험 합의금 산정: 치료비·휴업손해·일실수입·위자료와 특별손해](/articles/2026/12/30/liability-settlement-damages-guide/)
 - [워터파크 사고 보상 실무: 미끄러짐 사고의 증거와 합의](/articles/2026/12/29/waterpark-accident-liability-guide/)
 - [헬스장 샤워실 매트 미끄러짐 횡돌기 골절 보상 사례](/articles/2026/12/30/gym-shower-transverse-process-fracture/)
 - [배상책임사고 현장조사와 의료·법률자문 대응](/articles/2026/12/29/liability-claim-investigation-review/)

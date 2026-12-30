@@ -91,6 +91,8 @@ MRI와 X-ray 검사 이후 좌측 슬관절 전방십자인대 파열(S83.52) �
 
 ## 관련 보상 가이드
 
+- [헬스장·태권도장·필라테스 운동 중 부상: 체육시설 배상책임과 과실비율](/articles/2026/12/30/sports-facility-injury-liability-guide/)
+- [배상책임보험 합의금 산정: 치료비·휴업손해·일실수입·위자료와 특별손해](/articles/2026/12/30/liability-settlement-damages-guide/)
 - [무릎 십자인대 파열 후유장해 평가: 동요도 검사와 보상 기준](/articles/2026/12/30/knee-cruciate-ligament-disability-guide/)
 - [반려견을 피하다 전방십자인대 파열, 일상생활배상책임보험 보상 사례](/articles/2026/12/28/dog-avoidance-knee-ligament/)
 

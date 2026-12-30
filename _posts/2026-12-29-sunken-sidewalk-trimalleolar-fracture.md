@@ -75,3 +75,7 @@ case_summary:
 - [공원 경사 산책로 발목 삼복사골절 보상 사례](/articles/2026/12/29/park-path-ankle-fracture/)
 - [보도블록 파손 야간 낙상 어깨 분쇄골절 사례](/articles/2026/12/28/sidewalk-block-shoulder-fracture/)
 - [발목 골절·탈구 후유장해 평가 실무 노트](/articles/2026/12/28/ankle-fracture-disability-guide/)
+
+## 관련 보상 가이드
+
+- [보도블록·공원 시설물 사고: 영조물배상책임보험 청구 절차와 책임 판단](/articles/2026/12/30/public-sidewalk-park-liability-guide/)

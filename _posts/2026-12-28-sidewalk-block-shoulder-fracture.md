@@ -81,3 +81,7 @@ case_summary:
 
 - [도로 맨홀 단차로 전기바이크 전복, 손목 골절 영조물배상 사례](/articles/2026/12/27/road-manhole-ebike-wrist-fracture/)
 - [상가 앞 보행로 단차 사고 보상 사례](/articles/2026/12/22/commercial-sidewalk-fall-liability/)
+
+## 관련 보상 가이드
+
+- [보도블록·공원 시설물 사고: 영조물배상책임보험 청구 절차와 책임 판단](/articles/2026/12/30/public-sidewalk-park-liability-guide/)
