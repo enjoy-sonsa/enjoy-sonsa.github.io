@@ -74,3 +74,4 @@ case_summary:
 
 - [일상생활배상책임보험 보상 범위와 청구 절차](/articles/2026/12/28/daily-liability-coverage-guide/)
 - [스키장 충돌사고 일상생활배상책임보험 보상 사례](/articles/2026/12/23/ski-resort-collision-liability/)
+- [무릎 십자인대 파열 후유장해 평가: 동요도 검사와 보상 기준](/articles/2026/12/30/knee-cruciate-ligament-disability-guide/)

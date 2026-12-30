@@ -1,0 +1,91 @@
+---
+title: "태권도장 발차기 수련 중 전방십자인대 파열, 체육시설 배상책임 3,132만 원 보상 사례"
+date: "2026-12-30T09:00:00+09:00"
+description: "태권도장 발차기 착지 중 좌측 전방십자인대 및 외측 반월상연골 파열이 발생한 사례. 수련 지도와 안전관리 책임, 피해자 과실 및 영구장해를 검토해 31,321,400원에 합의했습니다."
+category: "체육·레저시설 사고"
+original_published_at: "2025-12-30"
+content_type: "case"
+thumbnail: "/assets/images/taekwondo-acl-injury/floor.jpg"
+thumbnail_alt: "태권도장 수련 공간 바닥"
+final_compensation: "31,321,400원"
+youtube_url: https://youtu.be/bxGznPhLzn0
+youtube_published_at: "2023-11-15"
+youtube_title: "십자인대파열 진단?! 이걸 모르면 보험금을 안 받는 것과 같습니다!! (33회)"
+tags:
+  - "체육시설 배상책임보험"
+  - "태권도장 사고"
+  - "전방십자인대 파열"
+  - "반월상연골 파열"
+  - "맥브라이드 후유장해"
+  - "피해자 과실"
+case_summary:
+  insurance: "체육시설 배상책임보험"
+  diagnosis: "좌측 전방십자인대 파열(S83.52), 외측 반월상연골 열상(S83.2)"
+  treatment: "관절경하 전방십자인대 재건술 및 외측 반월상연골 봉합술, 재활치료"
+  issues: "수련 지도·감독 및 안전관리 책임, 피해자 과실 60%"
+  disability: "슬관절 노동능력상실률 9.7%(영구장해)"
+---
+
+태권도장에서 점프 발차기를 연습하던 성인 수련생이 착지 과정에서 무릎을 다친 실제 보상 사례입니다. 운동 중 스스로 균형을 잃은 사고라는 이유로 보험사는 처음에 책임을 부인했습니다. 그러나 훈련 과정의 지도·감독 및 안전관리 상황을 함께 검토하면서 체육시설의 배상책임과 수련생의 과실이 쟁점이 됐습니다.
+
+20년 이상 실무 경력의 즐기는 손해사정사 이동윤이 사고 경위, 치료 및 보상 과정을 소개합니다.
+
+{% include case-summary.html %}
+
+## 1. 점프 발차기 착지 과정에서 발생한 무릎 부상
+
+피해자는 태권도 수련 경험이 있는 성인으로, 도장에서 시범 발차기 동작을 반복하던 중 착지하면서 왼쪽 무릎이 꺾였습니다. 사고 직후 통증이 심하고 일어서기 어려워 응급실로 이송됐습니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/taekwondo-acl-injury/floor.jpg" alt="태권도장 바닥에 설치된 매트" width="589" height="337" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간 바닥의 매트 상태</figcaption></figure>
+</div>
+
+## 2. 전방십자인대 및 외측 반월상연골 파열
+
+MRI와 X-ray 검사 이후 좌측 슬관절 전방십자인대 파열(S83.52) 및 외측 반월상연골 열상(S83.2)이 확인됐습니다. 관절경하 전방십자인대 재건술과 외측 반월상연골 봉합술을 시행하고 장기간 재활치료를 받았습니다. 수술과 재활 이후에도 무릎 불안정성과 보행 불편이 남았습니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/taekwondo-acl-injury/diagnosis.jpg" alt="진단서의 좌측 전방십자인대 및 외측 반월상연골 파열 진단 항목" width="504" height="65" loading="lazy" decoding="async"><figcaption>실제 진단서 발췌: 진단명 및 질병분류코드</figcaption></figure>
+</div>
+
+## 3. 체육시설의 지도·감독과 피해자 과실
+
+보험사는 성인 유단자가 스스로 운동하던 중 발생한 사고라는 점을 근거로 시설의 책임을 부인했습니다. 다음 사항을 중심으로 반박 자료를 검토했습니다.
+
+- 동작의 난이도와 수련생의 능력에 맞춘 훈련이었는지
+- 지도자의 사전 안전 설명과 훈련 중 감독이 적절했는지
+- 착지 공간과 바닥의 상태 및 충격 방지 조치가 적절했는지
+
+운동에 본래 수반되는 위험이 있다는 점과 시설의 안전관리 의무는 별개입니다. 부상이 발생했다는 사실만으로 시설 하자가 입증되는 것은 아니므로 훈련 경위와 실제 현장 상황을 함께 살펴야 합니다. 이 사건에서는 법률 검토를 거쳐 시설의 배상책임이 인정됐고, 수련 경험 등을 고려한 피해자 과실 60%가 반영됐습니다.
+
+## 4. 후유장해 평가와 최종 보상
+
+치료 이후 남은 관절 불안정성을 대상으로 동요 검사와 전문의의 후유장해 평가가 이뤄졌습니다. 이 사건의 맥브라이드식 슬관절 노동능력상실률은 9.7%, 영구장해로 평가됐으며, 의료자문 회신에도 슬관절 Ⅳ-1 항목의 1/3(8.3~9.7%) 및 영구장해 적용 의견이 기재되어 있습니다. 이 수치는 해당 사건의 결과이며 다른 십자인대 파열에 그대로 적용되지 않습니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/taekwondo-acl-injury/medical-review.jpg" alt="의료자문 회신 중 슬관절 장해 적용 항목" width="466" height="52" loading="lazy" decoding="async"><figcaption>실제 의료자문 회신 발췌: 장해 항목 및 기간에 대한 의견</figcaption></figure>
+</div>
+
+합의서상 최종 손해배상금은 **31,321,400원**입니다. 시설 책임과 피해자 과실, 치료 경과 및 장해 평가를 함께 검토한 결과입니다.
+
+<div class="case-gallery single">
+  <figure><img src="/assets/images/taekwondo-acl-injury/settlement.jpg" alt="합의서에 기재된 수령금액 31,321,400원" width="473" height="51" loading="lazy" decoding="async"><figcaption>실제 합의서 발췌: 수령금액 31,321,400원</figcaption></figure>
+</div>
+
+## 5. 체육시설 사고의 실무 확인 사항
+
+- 사고 당시 훈련 내용, 지도자의 지시·감독 여부 및 목격자 진술
+- 현장 사진과 CCTV 등 확보 가능한 사고 경위 자료
+- 진단·수술기록 및 재활 후 남은 기능 저하와 객관적 검사 자료
+- 체육시설 가입 보험의 담보와 자기부담금, 손해배상책임 범위
+
+관련 법령: [민법 제750조(불법행위의 내용) 및 제396조·제763조(과실상계)](https://www.law.go.kr/LSW/lsLinkProc.do?joNo=039600000%5E073100000%5E075000000%5E075800000%5E076300000&lsNm=%EB%AF%BC%EB%B2%95&mode=2)
+
+## 관련 보상 가이드
+
+- [무릎 십자인대 파열 후유장해 평가: 동요도 검사와 보상 기준](/articles/2026/12/30/knee-cruciate-ligament-disability-guide/)
+- [반려견을 피하다 전방십자인대 파열, 일상생활배상책임보험 보상 사례](/articles/2026/12/28/dog-avoidance-knee-ligament/)
+
+## 관련 유튜브 영상
+
+{% include article-video.html heading=false label=page.youtube_title %}
