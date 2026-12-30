@@ -41,7 +41,7 @@ case_summary:
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/taekwondo-acl-injury/training-room.jpg" alt="태권도장 실제 수련 공간과 바닥" width="577" height="383" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간의 구조와 바닥 상태(식별 정보 가림)</figcaption></figure>
+  <figure><img src="/assets/images/taekwondo-acl-injury/training-room.jpg" alt="태권도장 실제 수련 공간과 바닥" width="577" height="383" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 수련 공간의 구조와 바닥 상태</figcaption></figure>
 </div>
 
 <div class="case-gallery single">

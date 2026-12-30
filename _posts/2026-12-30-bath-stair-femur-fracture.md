@@ -43,7 +43,7 @@ case_summary:
 시설 측은 처음에는 이용객의 부주의라는 입장을 밝혔습니다. 그러나 사고를 목격한 직원의 진술과 현장 상태를 토대로 사고 경위를 검토한 뒤 보험 접수가 이루어졌습니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/bath-stair-femur-fracture/bath-overview.jpg" alt="온탕 사고 지점 계단의 전체 구조" width="482" height="346" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 원자료에 표시된 사고 구역과 계단의 전체 모습</figcaption></figure>
+  <figure><img src="/assets/images/bath-stair-femur-fracture/bath-overview.jpg" alt="온탕 사고 지점 계단의 전체 구조" width="482" height="346" loading="lazy" decoding="async"><figcaption>실제 현장 자료: 사고 구역과 계단의 전체 모습</figcaption></figure>
 </div>
 
 ## 2. 대퇴골 골절 수술과 불유합

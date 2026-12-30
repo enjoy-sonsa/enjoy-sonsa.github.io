@@ -52,7 +52,7 @@ case_summary:
 </div>
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/imaging.jpg" alt="요추 1번부터 3번 횡돌기 골절 위치를 표시한 영상" width="600" height="616" loading="lazy" decoding="async"><figcaption>실제 환자의 영상 자료: 원자료에 표시된 요추 1~3번 우측 횡돌기 손상 부위</figcaption></figure>
+  <figure><img src="/assets/images/gym-shower-transverse-process-fracture/imaging.jpg" alt="요추 1번부터 3번 횡돌기 골절 위치를 표시한 영상" width="600" height="616" loading="lazy" decoding="async"><figcaption>실제 영상 자료: 요추 1~3번 우측 횡돌기 손상 부위</figcaption></figure>
 </div>
 
 <div class="case-gallery single">

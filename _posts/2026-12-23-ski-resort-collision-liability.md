@@ -69,7 +69,7 @@ case_summary:
     <source src="/assets/videos/ski-resort-collision/cctv.mp4" type="video/mp4">
     이 브라우저에서는 동영상을 재생할 수 없습니다.
   </video>
-  <figcaption class="video-caption">스키장 사고 당시 CCTV 영상 · 개인정보 보호를 위해 흐림 처리된 편집본</figcaption>
+  <figcaption class="video-caption">스키장 사고 당시 CCTV 영상</figcaption>
 </figure>
 
 사고 약 6개월 후 경추 부위의 정밀 영상검사를 다시 진행한 결과, 극돌기 골절 부위의 불유합 소견이 확인됐습니다. 정형외과 전문의로부터 맥브라이드 장해평가에 따른 노동능력상실률 18%의 후유장해 진단서를 발급받았습니다.

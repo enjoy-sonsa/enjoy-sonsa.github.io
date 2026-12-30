@@ -70,7 +70,7 @@ case_summary:
     <source src="/assets/videos/workshop-platform-slip/dashcam.mp4" type="video/mp4">
     이 브라우저에서는 동영상을 재생할 수 없습니다.
   </video>
-  <figcaption class="video-caption">사고 발생 전후 블랙박스 영상 · 개인정보 보호를 위해 일부 가림 처리</figcaption>
+  <figcaption class="video-caption">사고 발생 전후 블랙박스 영상</figcaption>
 </figure>
 
 구급활동일지에는 작업용 구루마를 밟고 미끄러져 소화전에 허리를 부딪쳤다는 사고 경위가 기록돼 있었습니다. 응급실 초진기록과 영상검사 자료로 사고 직후의 부상 및 이송 경위를 함께 확인했습니다.

@@ -80,7 +80,7 @@ case_summary:
     <source src="/assets/videos/road-manhole-height-difference/cctv.mp4" type="video/mp4">
     이 브라우저에서는 동영상을 재생할 수 없습니다.
   </video>
-  <figcaption class="video-caption">사고 당시 도로 CCTV 영상 · 개인정보 보호를 위해 흐림 처리된 편집본</figcaption>
+  <figcaption class="video-caption">사고 당시 도로 CCTV 영상</figcaption>
 </figure>
 
 공사가 완료된 뒤에는 맨홀 주변 보도블록이 정비되어 사고 당시의 단차 상태를 그대로 확인하기 어려워졌습니다. 사고 직후 확보한 사진과 CCTV는 공사 구간의 상태와 넘어지게 된 경위를 검토하는 데 중요한 자료가 되었습니다.
