@@ -10,7 +10,7 @@
       <tr><th scope="row">주요 치료</th><td>{{ page.case_summary.treatment | escape }}</td></tr>
       <tr><th scope="row">핵심 쟁점</th><td>{{ page.case_summary.issues | escape }}</td></tr>
       {% if page.case_summary.disability %}<tr><th scope="row">후유장해</th><td>{{ page.case_summary.disability | escape }}</td></tr>{% endif %}
-      {% if page.final_compensation %}<tr><th scope="row">{{ page.final_compensation_label | default: '최종 손해배상금' | escape }}</th><td>{% include article-compensation.html %}{% if page.case_summary.amount_note %}<span class="case-summary-amount-note"> ({{ page.case_summary.amount_note | escape }})</span>{% endif %}</td></tr>{% endif %}
+      {% if page.final_compensation %}<tr><th scope="row">{{ page.final_compensation_label | default: '최종 손해배상금' | escape }}</th><td>{% include article-compensation.html summary=true %}{% if page.case_summary.amount_note %}<span class="case-summary-amount-note"> ({{ page.case_summary.amount_note | escape }})</span>{% endif %}</td></tr>{% endif %}
     </tbody>
   </table>
 </section>
