@@ -21,7 +21,10 @@
   {%- assign title_amount = title_words | slice: amount_index, amount_length | join: ' ' -%}
   {%- assign title_suffix = title_parts.last -%}
   {%- assign suffix_start = title_suffix | slice: 0, 1 -%}
-  {{- title_prefix | escape -}}{% if title_prefix != empty %} {% endif %}<span class="case-title-amount">{{- title_amount | escape }}만 원{% if suffix_start == '대' %}대{% assign title_suffix = title_suffix | slice: 1, title_suffix.size %}{% endif %}</span>{{ title_suffix | escape -}}
+  {%- if title_prefix != empty -%}
+    {%- assign title_prefix = title_prefix | append: ' ' -%}
+  {%- endif -%}
+  {{- title_prefix | escape -}}<span class="case-title-amount">{{- title_amount | escape }}만 원{% if suffix_start == '대' %}대{% assign title_suffix = title_suffix | slice: 1, title_suffix.size %}{% endif %}</span>{{ title_suffix | escape -}}
 {%- else -%}
   {{- page.title | escape -}}
 {%- endif -%}
