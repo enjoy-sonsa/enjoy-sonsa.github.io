@@ -6,8 +6,6 @@ category: "영업배상책임보험"
 original_published_at: "2024-01-04"
 content_type: "information"
 last_modified_at: "2026-12-31"
-thumbnail: "/assets/images/event-cable-cover-shoulder-fracture/photo-02.png"
-thumbnail_alt: "행사장 보행로 전선 덮개"
 tags:
   - "행사장 사고"
   - "축제 사고"
@@ -29,10 +27,6 @@ tags:
 | 체험·놀이 중 부상 | 활동 난이도, 안전교육, 참가자 상태, 지도 및 감독 |
 | 혼잡·인파로 인한 부상 | 대기 동선, 출입 통제, 안전요원 배치 |
 | 공연 설비 관련 부상 | 무대·설비 안전조치, 위험 구역 관리 |
-
-<div class="case-gallery single">
-  <figure><img src="/assets/images/event-cable-cover-shoulder-fracture/photo-02.png" alt="행사장 보행로에 설치된 케이블 덮개 실물" width="466" height="310" loading="lazy" decoding="async"><figcaption>실제 행사장 사고 사례의 전선 덮개</figcaption></figure>
-</div>
 
 ## 2. 누구에게 보상을 요청하나요?
 
