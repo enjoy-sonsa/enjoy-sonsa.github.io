@@ -37,13 +37,13 @@ case_summary:
 현장 조사에서는 버스 출입구와 경계석의 상대적인 위치, 부상 발생 지점을 확인했습니다.
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-01.jpg" alt="사고 조사 당시 버스 정류장 주변 보행 공간" width="386" height="308" loading="lazy" decoding="async"><figcaption>사고 조사 당시 버스 정류장 주변 보행 공간</figcaption></figure>
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-02.jpg" alt="마을버스와 하차 구간의 현장 모습" width="486" height="321" loading="lazy" decoding="async"><figcaption>마을버스와 하차 구간의 현장 모습</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-01-mosaic.jpg" alt="사고 조사 당시 버스 정류장 주변 보행 공간" width="386" height="308" loading="lazy" decoding="async"><figcaption>사고 조사 당시 버스 정류장 주변 보행 공간</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-02-mosaic.jpg" alt="마을버스와 하차 구간의 현장 모습" width="486" height="321" loading="lazy" decoding="async"><figcaption>마을버스와 하차 구간의 현장 모습</figcaption></figure>
 </div>
 
 <div class="case-gallery">
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-03.jpg" alt="버스 하차구와 보행로의 위치 관계" width="488" height="309" loading="lazy" decoding="async"><figcaption>버스 하차구와 보행로의 위치 관계</figcaption></figure>
-  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-04.jpg" alt="하차 지점의 도로와 경계석" width="455" height="335" loading="lazy" decoding="async"><figcaption>하차 지점의 도로와 경계석</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-03-mosaic.jpg" alt="버스 하차구와 보행로의 위치 관계" width="488" height="309" loading="lazy" decoding="async"><figcaption>버스 하차구와 보행로의 위치 관계</figcaption></figure>
+  <figure><img src="/assets/images/bus-disembark-knee-fracture/photo-04-mosaic.jpg" alt="하차 지점의 도로와 경계석" width="455" height="335" loading="lazy" decoding="async"><figcaption>하차 지점의 도로와 경계석</figcaption></figure>
 </div>
 
 <div class="case-gallery single">
