@@ -1,13 +1,13 @@
 ---
-title: "대형마트 무빙워크 낙상 흉추 압박골절, 2,145만 원대 배상책임보험 보상 사례"
+title: "대형마트 무빙워크 낙상 흉추 압박골절, 2,135만 원대 배상책임보험 보상 사례"
 date: "2026-12-31T09:00:01+09:00"
-description: "대형마트 무빙워크 진출부에서 쇼핑카트가 멈추면서 고령 이용자가 흉추 압박골절을 입은 사례. 카트 관리, 기왕증 및 장해를 검토해 21,454,000원에 합의했습니다."
+description: "대형마트 무빙워크 진출부에서 쇼핑카트가 멈추면서 고령 이용자가 흉추 압박골절을 입은 사례. 카트 관리, 기왕증 및 장해를 검토해 21,354,000원에 합의했습니다."
 category: "시설소유관리자배상책임"
 original_published_at: "2026-01-06"
 content_type: "case"
 thumbnail: "/assets/images/market-moving-walkway-thoracic-fracture/photo-01.jpg"
 thumbnail_alt: "대형마트 무빙워크와 쇼핑카트 진출부의 사고 현장"
-final_compensation: "21,454,000원"
+final_compensation: "21,354,000원"
 tags:
   - "마트 무빙워크 낙상"
   - "시설소유관리자배상책임보험"
@@ -21,7 +21,6 @@ case_summary:
   treatment: "흉추 척추경 나사못 고정술 및 후방 유합술, 약 1개월 입원 및 재활"
   issues: "쇼핑카트 및 무빙워크 관리, 피해자 과실과 기왕증 관여도"
   disability: "척추 노동능력상실률 32%(영구), 기왕증 관여도 20% 반영 후 25.6%"
-  amount_note: "보험사 지급액 및 자기부담금 합계"
 ---
 
 대형마트에서 장을 본 뒤 무빙워크를 이용하던 고령의 고객이 도착 지점에서 쇼핑카트가 멈추면서 뒤로 넘어졌습니다. 척추 골절로 수술까지 받았지만 사고 책임과 기왕증에 대한 의견 차이로 보상 절차가 이어진 사례입니다.
@@ -70,10 +69,10 @@ case_summary:
   <figure><img src="/assets/images/market-moving-walkway-thoracic-fracture/photo-07.jpg" alt="척추 수술 후 등의 흉터 상태" width="466" height="363" loading="lazy" decoding="async"><figcaption>실제 수술 흉터 자료</figcaption></figure>
 </div>
 
-합의서에 기재된 최종 손해배상금은 {% include article-compensation.html %}입니다(보험사 지급액 21,354,000원과 자기부담금 100,000원의 합계).
+합의서에 기재된 최종 손해배상금은 {% include article-compensation.html %}입니다.
 
 <div class="case-gallery single">
-  <figure><img src="/assets/images/market-moving-walkway-thoracic-fracture/photo-08.png" alt="합의서의 보험사 지급액 21,354,000원 및 자기부담금 100,000원" width="599" height="315" loading="lazy" decoding="async"><figcaption>실제 합의서: 보험사 지급액과 자기부담금</figcaption></figure>
+  <figure><img src="/assets/images/market-moving-walkway-thoracic-fracture/photo-08.png" alt="최종 손해배상금 21,354,000원이 기재된 합의서" width="599" height="315" loading="lazy" decoding="async"><figcaption>합의서</figcaption></figure>
 </div>
 
 ## 관련 보상 가이드
