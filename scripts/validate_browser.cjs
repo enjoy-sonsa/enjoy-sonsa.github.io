@@ -492,6 +492,7 @@ const server = createServer(async (req, res) => {
     const titlePage = await browser.newPage({viewport:{width:390,height:850}});
     await titlePage.route("**/*", route => route.request().url().startsWith(origin + "/") && route.request().resourceType()==="document" ? route.continue() : route.abort());
     let checkedTitles = 0;
+    const expectedArchiveCards = [];
     for (const filename of await readdir(resolve("_posts"))) {
       const parts = /^(\d{4})-(\d{2})-(\d{2})-(.+)\.md$/.exec(filename);
       if (!parts) continue;
@@ -502,6 +503,8 @@ const server = createServer(async (req, res) => {
       const money = title.match(amountPattern)?.[0];
       if (!money) continue;
       const path = "/articles/"+parts.slice(1).join("/")+"/";
+      const description = /^description: "(.*?)"\s*$/m.exec(front)?.[1];
+      expectedArchiveCards.push({path,title,description});
       await titlePage.goto(origin+path,{waitUntil:"domcontentloaded"});
       const heading = titlePage.locator(".hero h1");
       assert.equal(await heading.textContent(),title,"Rendered title must preserve the exact source title: "+path);
@@ -522,6 +525,47 @@ const server = createServer(async (req, res) => {
     assert(checkedTitles>=34,"Expected all existing compensation cases to be covered");
     console.log("PASS "+checkedTitles+" case headlines and monetary amounts at 320/375/390/414/1440px");
     await titlePage.close();
+    // Test the case archive separately from the case detail. Inspect each amount's
+    // actual text rectangle, not only the page's horizontal scroll width.
+    const archiveAmountPattern = /(?:약\s+)?(?:\d[\d,]*억(?:\s*\d[\d,]*(?:천)?만)?|\d[\d,]*(?:천)?만|\d[\d,]*)\s*원(?:대)?/g;
+    for (const javaScriptEnabled of [true,false]) {
+      const archive = await browser.newPage({viewport:{width:390,height:850},javaScriptEnabled});
+      await archive.route("**/*", route => route.request().url().startsWith(origin+"/") && ["document","stylesheet"].includes(route.request().resourceType()) ? route.continue() : route.abort());
+      await archive.goto(origin+"/articles/",{waitUntil:"load"});
+      const cards = await archive.locator("article.post").evaluateAll(els=>els.map(card=>{
+        const link=card.querySelector("h2 a"), description=card.querySelector("p");
+        return {
+          path:link.getAttribute("href"), title:link.textContent, description:description.textContent,
+          titleAmounts:Array.from(link.querySelectorAll(".case-title-amount"),el=>el.textContent),
+          descriptionAmounts:Array.from(description.querySelectorAll(".case-title-amount"),el=>el.textContent)
+        };
+      }));
+      assert(cards.length>=34,"All case cards must stay in the archive");
+      for (const expected of expectedArchiveCards) {
+        const card=cards.find(c=>c.path===expected.path);
+        assert(card,"Missing case card: "+expected.path);
+        assert.equal(card.title,expected.title,"Archive title text changed: "+expected.path);
+        assert.deepEqual(card.titleAmounts,[...card.title.matchAll(archiveAmountPattern)].map(m=>m[0]),"Archive title amount not fully wrapped: "+expected.path);
+        if (expected.description && expected.description.length<=160) assert.equal(card.description,expected.description,"Archive summary text changed: "+expected.path);
+        if(javaScriptEnabled || /horse-riding|construction-falling-object-transverse|bath-stair|bus-disembark|dog-avoidance|highway-collision/.test(expected.path)){
+          assert.deepEqual(card.descriptionAmounts,[...card.description.matchAll(archiveAmountPattern)].map(m=>m[0]),"Archive summary amount not fully wrapped: "+expected.path);
+        }
+      }
+      for (const screenWidth of [320,360,375,390,414,430,768,1440]) {
+        await archive.setViewportSize({width:screenWidth,height:850});
+        const broken = await archive.locator("article.post .case-title-amount").evaluateAll(els=>els.flatMap(el=>{
+          const r=document.createRange();r.selectNodeContents(el);
+          const rects=r.getClientRects();
+          const box=el.getBoundingClientRect(),parent=el.closest("h2,p").getBoundingClientRect();
+          return rects.length===1 && box.left>=parent.left-1 && box.right<=parent.right+1 && box.left>=-1 && box.right<=innerWidth+1 ? [] : [el.textContent+" ["+box.left+","+box.right+"] in ["+parent.left+","+parent.right+"]"];
+        }));
+        assert.deepEqual(broken,[],"Archive currency wraps or overflows at "+screenWidth+"px (JavaScript "+javaScriptEnabled+")");
+        assert(await archive.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"Archive page overflows at "+screenWidth+"px");
+      }
+      console.log("PASS "+cards.length+" archive cards at 320/360/375/390/414/430/768/1440px; title and summary money intact (JavaScript "+javaScriptEnabled+")");
+      await archive.close();
+    }
+
   } finally { if (browser) await browser.close(); server.close(); }
 })().catch(err => { console.error(err); process.exitCode=1; });
 

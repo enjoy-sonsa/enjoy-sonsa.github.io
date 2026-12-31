@@ -408,6 +408,11 @@ body { color:var(--ink); line-height:1.78; letter-spacing:.005em; }
 /* Clear typography on the case archive as well as the home cards. */
 .post h2{color:#101010;letter-spacing:.002em;line-height:1.55}
 .post p{color:#191919;letter-spacing:.015em;line-height:1.8}
+/* Case archives: keep currency digits, comma groups and the currency unit together. */
+.archive-page:not(.notes-page) .post .case-title-amount{display:inline-block;white-space:nowrap;word-break:keep-all;overflow-wrap:normal}
+@media(max-width:760px){
+  .archive-page:not(.notes-page) .post h2{text-wrap:balance}
+}
 .home-page .case-copy h3{color:#101010;letter-spacing:.002em;line-height:1.5}
 .home-page .case-description{color:#191919;letter-spacing:.018em;line-height:1.85}
 

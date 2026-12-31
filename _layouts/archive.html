@@ -75,8 +75,9 @@
           {% if post.thumbnail and is_note_archive == false %}<a href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}"><img class="post-thumbnail" src="{{ post.thumbnail | relative_url | escape }}" alt="{{ post.thumbnail_alt | default: post.title | escape }}" loading="lazy" decoding="async"></a>{% endif %}
           <div>
             {% if post.category %}<span class="category">{{ post.category | escape }}</span>{% endif %}{% if post.content_type == "information" %}{% if post.category %} · {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">등록일 {{ post.date | date: "%Y.%m.%d" }}</time>{% endif %}
-            <h2><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h2>
-            <p>{{ post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 | escape }}</p>
+            {% assign card_description = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
+            <h2><a href="{{ post.url | relative_url }}">{% if is_note_archive %}{{ post.title | escape }}{% else %}{% include case-title.html text=post.title exact_amount=post.final_compensation %}{% endif %}</a></h2>
+            <p>{% if is_note_archive %}{{ card_description | escape }}{% else %}{% include case-title.html text=card_description exact_amount=post.final_compensation %}{% endif %}</p>
           </div>
         </article>
         {% endfor %}
@@ -102,6 +103,37 @@
   const count = document.getElementById("article-count");
   const empty = document.getElementById("no-results");
   const posts = [...document.querySelectorAll("article.post")];
+  // The main amount is rendered by Liquid. Also keep any other amounts in
+  // future case-card text intact, including multiple amounts in a summary.
+  if (!document.body.classList.contains("notes-page")) {
+    const amountPattern = /(?:약\s+)?(?:\d[\d,]*억(?:\s*\d[\d,]*(?:천)?만)?|\d[\d,]*(?:천)?만|\d[\d,]*)\s*원(?:대)?/g;
+    for (const card of posts) {
+      for (const el of card.querySelectorAll("h2 a, p")) {
+        const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
+        const nodes = [];
+        while (walker.nextNode()) {
+          if (!walker.currentNode.parentElement.closest(".case-title-amount")) nodes.push(walker.currentNode);
+        }
+        for (const node of nodes) {
+          const original = node.textContent;
+          const matches = [...original.matchAll(amountPattern)];
+          if (!matches.length) continue;
+          const fragment = document.createDocumentFragment();
+          let offset = 0;
+          for (const match of matches) {
+            fragment.append(document.createTextNode(original.slice(offset, match.index)));
+            const amount = document.createElement("span");
+            amount.className = "case-title-amount";
+            amount.textContent = match[0];
+            fragment.append(amount);
+            offset = match.index + match[0].length;
+          }
+          fragment.append(document.createTextNode(original.slice(offset)));
+          node.replaceWith(fragment);
+        }
+      }
+    }
+  }
   const normalize = value => value.normalize("NFKC").toLocaleLowerCase("ko-KR");
   const params = new URLSearchParams(location.search);
   query.value = params.get("q") || "";

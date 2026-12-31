@@ -1,5 +1,6 @@
-{%- comment -%}Keep the monetary expression intact in the visible case headline, without changing its text or SEO metadata.{%- endcomment -%}
-{%- assign title_parts = page.title | split: '만 원' -%}
+{%- comment -%}Keep monetary expressions intact in visible case titles and summaries without changing their text or SEO metadata.{%- endcomment -%}
+{%- assign monetary_text = include.text | default: page.title -%}
+{%- assign title_parts = monetary_text | split: '만 원' -%}
 {%- if page.content_type != 'information' and title_parts.size == 2 -%}
   {%- assign title_words = title_parts.first | split: ' ' -%}
   {%- assign amount_index = title_words.size | minus: 1 -%}
@@ -26,5 +27,12 @@
   {%- endif -%}
   {{- title_prefix | escape -}}<span class="case-title-amount">{{- title_amount | escape }}만 원{% if suffix_start == '대' %}대{% assign title_suffix = title_suffix | slice: 1, title_suffix.size %}{% endif %}</span>{{ title_suffix | escape -}}
 {%- else -%}
-  {{- page.title | escape -}}
+  {%- assign exact_amount = include.exact_amount | default: '' | strip -%}
+  {%- if exact_amount != empty and monetary_text contains exact_amount and page.content_type != 'information' -%}
+    {%- assign escaped_amount = exact_amount | escape -%}
+    {%- capture amount_markup -%}<span class="case-title-amount">{{ escaped_amount }}</span>{%- endcapture -%}
+    {{- monetary_text | escape | replace: escaped_amount, amount_markup -}}
+  {%- else -%}
+    {{- monetary_text | escape -}}
+  {%- endif -%}
 {%- endif -%}
