@@ -112,6 +112,15 @@ layout: null
   @media (max-width: 768px) {
     .home-page .faq-list .faq-answer { padding-right: 10px; font-size: 15px; }
   }
+  @media (max-width: 760px) {
+    .home-page .mobile-contact.has-online { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    .home-page .mobile-contact a { white-space: nowrap; }
+    .home-page .mobile-contact a.mobile-contact-kakao { background: #fee500; color: #211c00; }
+    .home-page .mobile-contact a.mobile-contact-online { background: #087b40; color: #fff; }
+  }
+  @media (max-width: 360px) {
+    .home-page .mobile-contact.has-online a { font-size: 13px; }
+  }
 </style>
 </head>
 <body class="home-page">
@@ -404,7 +413,13 @@ layout: null
   </section>
 </main>
 {% include site-footer.html %}
-<div class="mobile-contact" aria-label="빠른 상담"><a href="tel:01028717188">전화 상담</a><a href="https://pf.kakao.com/_IBZAxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a></div>
+<div class="mobile-contact{% if site.data.consultation.enabled and site.data.consultation.form_url != empty %} has-online{% endif %}" aria-label="빠른 상담">
+  <a href="tel:01028717188">전화 상담</a>
+  <a class="mobile-contact-kakao" href="https://pf.kakao.com/_IBZAxj/chat" target="_blank" rel="noopener noreferrer">카카오톡 상담</a>
+  {% if site.data.consultation.enabled and site.data.consultation.form_url != empty %}
+  <a class="mobile-contact-online" href="{{ site.data.consultation.form_url | escape }}" target="_blank" rel="noopener noreferrer" aria-label="네이버 폼 온라인 상담 신청 (새 창)">온라인 상담</a>
+  {% endif %}
+</div>
 </body>
 </html>
 
