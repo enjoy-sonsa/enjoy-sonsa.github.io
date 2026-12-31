@@ -171,6 +171,19 @@
       .article .case-summary-table{font-size:15px;line-height:1.6}
       .article .case-summary-table th,.article .case-summary-table td{padding:10px 8px}
     }
+    /* Keep the three-column lost-income example readable on phone screens. */
+    @media(max-width:640px){
+      .article .lost-income-table{display:table;table-layout:fixed;width:100%;overflow:visible;font-size:clamp(14px,4vw,16px);letter-spacing:0}
+      .article .lost-income-table th,.article .lost-income-table td{padding:9px 5px;line-height:1.6;vertical-align:middle;word-break:keep-all;overflow-wrap:break-word}
+      .article .lost-income-table th:nth-child(1){width:40%}
+      .article .lost-income-table th:nth-child(2){width:29%}
+      .article .lost-income-table th:nth-child(3){width:31%}
+      .article .lost-income-table th{text-align:center!important}
+      .article .lost-income-table td:nth-child(n+2){text-align:center!important;white-space:nowrap;font-variant-numeric:tabular-nums}
+    }
+    @media(max-width:360px){
+      .article .lost-income-table th,.article .lost-income-table td{padding-inline:3px}
+    }
   </style>
   {% include photo-protection.html %}
 </head>

@@ -57,11 +57,16 @@ tags:
 
 월소득 300만 원, 노동능력상실률 20%를 가정한 경우입니다. 호프만계수는 소수점 넷째 자리까지 절사하여 적용합니다.
 
-| 장해 인정 기간 | 호프만계수 | 일실수입(약) |
-|---|---:|---:|
-| 한시장해 3년 | 33.4777 | 2,009만 원 |
-| 한시장해 5년 | 53.4545 | 3,207만 원 |
-| 영구장해·잔여 가동기간 10년 | 97.1451 | 5,829만 원 |
+<table class="lost-income-table">
+  <thead>
+    <tr><th scope="col">장해 인정 기간</th><th scope="col" style="text-align: right">호프만계수</th><th scope="col" style="text-align: right">일실수입(약)</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>한시장해 3년</td><td style="text-align: right">33.4777</td><td style="text-align: right">2,009만 원</td></tr>
+    <tr><td>한시장해 5년</td><td style="text-align: right">53.4545</td><td style="text-align: right">3,207만 원</td></tr>
+    <tr><td>영구장해·잔여 가동기간 10년</td><td style="text-align: right">97.1451</td><td style="text-align: right">5,829만 원</td></tr>
+  </tbody>
+</table>
 
 한시장해 5년의 경우 피해자 과실이 30%라면 일실수입은 약 2,245만 원입니다.
 
