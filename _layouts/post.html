@@ -64,7 +64,7 @@
     a{color:inherit}.wrap{width:min(900px,calc(100% - 40px));margin:auto}.top{background:var(--navy);color:#fff}.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:800;text-decoration:none}.brand span{color:var(--gold)}
     .hero{background:linear-gradient(115deg,#101d32,#243c5d);color:#fff;padding:58px 0}.eyebrow{color:var(--gold);font-size:12px;font-weight:800;letter-spacing:.13em}.hero h1{font-size:clamp(29px,5vw,44px);line-height:1.35;letter-spacing:-.04em;margin:12px 0}.meta{font-size:13px;color:#c5cfdd;margin-top:18px}
     main{padding:42px 0 70px}.article{font-size:16px}.article h2{font-size:25px;line-height:1.4;margin:42px 0 12px}.article h3{font-size:19px;margin:28px 0 8px}.article img{max-width:100%;height:auto}.article blockquote{margin:22px 0;padding:14px 20px;border-left:4px solid var(--gold);background:#faf8f3}.article table{width:100%;border-collapse:collapse}.article th,.article td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}.article th{background:var(--paper)}
-    .article .case-compensation,.article .case-final-amount{color:#b91c1c;font-size:inherit;font-weight:800;line-height:inherit;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+    .article .case-compensation,.article .case-final-amount{color:#b91c1c;font-size:inherit;font-weight:800;line-height:inherit;font-variant-numeric:tabular-nums;white-space:nowrap;word-break:keep-all;overflow-wrap:normal}
     .article-registration{font-size:12px;color:var(--muted);margin:24px 0 0;line-height:1.7}
     .notice{font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:20px;margin-top:45px}.footer{background:#0b1525;color:#aeb8c7;padding:22px 0;font-size:12px}
     .article .video-embed{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:10px;background:#111;margin:24px 0}.video-embed iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.video-caption{font-size:13px;color:var(--muted);text-align:center}.case-video-frame{margin:24px 0;max-width:100%}.article .case-video{display:block;width:100%;max-width:100%;height:auto;aspect-ratio:16/9;object-fit:contain;background:#111;border-radius:10px}.case-video-frame figcaption{margin-top:8px}.case-video-frame a{color:var(--navy);text-underline-offset:3px}
@@ -80,6 +80,7 @@
     .hero{background:linear-gradient(120deg,#091a32,#1e3958);padding:64px 0}
     .eyebrow{color:#e7bd72;letter-spacing:.055em;font-size:13px}
     .hero h1{letter-spacing:-.008em;line-height:1.48;font-weight:800;font-size:clamp(31px,4.6vw,45px)}
+    .case-title-amount{white-space:nowrap;word-break:keep-all;overflow-wrap:normal}
     .meta{color:#d5dce8;font-size:14px;letter-spacing:.02em}
     main{padding:53px 0 78px}
     .article{color:#101010;font-size:18px;font-weight:400;line-height:1.96;letter-spacing:.025em;word-break:keep-all;overflow-wrap:anywhere}
@@ -108,6 +109,7 @@
       body{letter-spacing:.01em}
       .hero{padding:44px 0}
       .hero h1{font-size:clamp(27px,6.8vw,35px);line-height:1.48}
+      body[data-content-type="case"] .hero h1{font-size:clamp(24px,6.5vw,35px);text-wrap:balance}
       main{padding:34px 0 56px}
       .article{font-size:16.5px;line-height:1.94;letter-spacing:.018em}
       .article p{margin-bottom:1.25em}
@@ -189,7 +191,7 @@
 </head>
 <body data-content-type="{% if page.content_type == "information" %}information{% else %}case{% endif %}">
 <header class="top"><div class="wrap nav"><a class="brand" href="/">즐기는 손해사정사 <span>이동윤</span></a><a href="{{ parent_path }}">{{ parent_label }} 전체 보기</a></div></header>
-<section class="hero"><div class="wrap"><div class="eyebrow">{{ page.category | default: "손해사정 실무 노트" | escape }}</div><h1>{{ page.title | escape }}</h1><div class="meta">즐기는 손해사정사 이동윤{% if page.content_type == "information" %} · 등록일 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>{% if page.last_modified_at %}{% assign published_day = page.date | date: "%Y-%m-%d" %}{% assign modified_day = page.last_modified_at | date: "%Y-%m-%d" %}{% if modified_day != published_day %} · 최종 수정일 <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y년 %-m월 %-d일" }}</time>{% endif %}{% endif %}{% endif %}</div></div></section>
+<section class="hero"><div class="wrap"><div class="eyebrow">{{ page.category | default: "손해사정 실무 노트" | escape }}</div><h1>{% include case-title.html %}</h1><div class="meta">즐기는 손해사정사 이동윤{% if page.content_type == "information" %} · 등록일 <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y년 %-m월 %-d일" }}</time>{% if page.last_modified_at %}{% assign published_day = page.date | date: "%Y-%m-%d" %}{% assign modified_day = page.last_modified_at | date: "%Y-%m-%d" %}{% if modified_day != published_day %} · 최종 수정일 <time datetime="{{ page.last_modified_at | date_to_xmlschema }}">{{ page.last_modified_at | date: "%Y년 %-m월 %-d일" }}</time>{% endif %}{% endif %}{% endif %}</div></div></section>
 <main class="wrap">
   <article class="article">
     {{ content }}

@@ -486,6 +486,42 @@ const server = createServer(async (req, res) => {
       }
       await page.close();
     }
+    // All compensation case headlines, including newly published ones, must preserve
+    // exact source text and keep each monetary expression on a single line.
+    const amountPattern = /(?:약 )?(?:\d[\d,]*억 )?\d[\d,]*(?:천)?만 원(?:대)?/;
+    const titlePage = await browser.newPage({viewport:{width:390,height:850}});
+    await titlePage.route("**/*", route => route.request().url().startsWith(origin + "/") && route.request().resourceType()==="document" ? route.continue() : route.abort());
+    let checkedTitles = 0;
+    for (const filename of await readdir(resolve("_posts"))) {
+      const parts = /^(\d{4})-(\d{2})-(\d{2})-(.+)\.md$/.exec(filename);
+      if (!parts) continue;
+      const source = await readFile(resolve("_posts",filename),"utf8");
+      const front = /^---\r?\n([\s\S]*?)\r?\n---/.exec(source)?.[1] || "";
+      const title = /^title: "(.*?)"\s*$/m.exec(front)?.[1];
+      if (!title || !/^final_compensation:/m.test(front) || /^content_type: ["']?information/m.test(front) || /^published: false/m.test(front)) continue;
+      const money = title.match(amountPattern)?.[0];
+      if (!money) continue;
+      const path = "/articles/"+parts.slice(1).join("/")+"/";
+      await titlePage.goto(origin+path,{waitUntil:"domcontentloaded"});
+      const heading = titlePage.locator(".hero h1");
+      assert.equal(await heading.textContent(),title,"Rendered title must preserve the exact source title: "+path);
+      const amount = heading.locator(".case-title-amount");
+      assert.equal(await amount.textContent(),money,"An entire monetary expression must be wrapped: "+path);
+      for (const screenWidth of [320,375,390,414,1440]) {
+        await titlePage.setViewportSize({width:screenWidth,height:850});
+        const intact = await titlePage.locator(".case-title-amount,.case-compensation,.case-final-amount").evaluateAll(els => els.every(el => {
+          const box=el.getBoundingClientRect();
+          const parent=el.parentElement.getBoundingClientRect();
+          return el.getClientRects().length===1 && box.left>=parent.left-1 && box.right<=parent.right+1 && box.left>=-1 && box.right<=innerWidth+1;
+        }));
+        assert(intact,"Monetary amount wraps or overflows at "+screenWidth+"px: "+path);
+        assert(await heading.evaluate(h=>h.scrollWidth<=h.clientWidth+1),"Headline overflows at "+screenWidth+"px: "+path);
+      }
+      checkedTitles++;
+    }
+    assert(checkedTitles>=34,"Expected all existing compensation cases to be covered");
+    console.log("PASS "+checkedTitles+" case headlines and monetary amounts at 320/375/390/414/1440px");
+    await titlePage.close();
   } finally { if (browser) await browser.close(); server.close(); }
 })().catch(err => { console.error(err); process.exitCode=1; });
 
