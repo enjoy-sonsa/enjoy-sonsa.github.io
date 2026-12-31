@@ -214,6 +214,8 @@ const server = createServer(async (req, res) => {
       assert(await page.locator("#article-filters").isVisible());
       assert(await page.locator("#article-category option").evaluateAll(els=>els.some(el=>el.value==="손해액 산정") && els.some(el=>el.value==="판례·분쟁조정")));
       const notePaths = await page.locator(".archive-list article.post h2 a").evaluateAll(links=>links.map(a=>a.getAttribute("href")));
+      assert.equal(await page.locator(".archive-list article.post p").count(),notePaths.length,"Guide summaries must remain visible");
+      assert.equal(await page.locator(".archive-list article.post img").count(),0,"Guide archive must remain without thumbnails");
       assert(!notePaths.some(path=>expectedHomeCases.some(p=>p.url===path)), "Case studies leaked into the information archive");
       if (!notePaths.length) assert(await page.locator("#no-results").isVisible(), "Empty guide archive must show its genuine empty state");
       if (previewDir && [390,1440].includes(width)) await page.screenshot({path:resolve(previewDir,"notes-"+width+".png"),fullPage:true,animations:"disabled"});
@@ -232,6 +234,7 @@ const server = createServer(async (req, res) => {
       await page.waitForURL(origin + "/articles/");
       await fits("Article index");
       await verifyPhotoProtection(".post-thumbnail");
+      assert.equal(await page.locator(".archive-list article.post p").count(),0,"Case archive must show only category, title and thumbnail, without summary paragraphs");
       const input = page.getByRole("searchbox");
       if (previewDir && [390,1440].includes(width)) {
         await page.screenshot({path:resolve(previewDir,"cases-"+width+".png"),fullPage:true,animations:"disabled"});
@@ -533,11 +536,12 @@ const server = createServer(async (req, res) => {
       await archive.route("**/*", route => route.request().url().startsWith(origin+"/") && ["document","stylesheet"].includes(route.request().resourceType()) ? route.continue() : route.abort());
       await archive.goto(origin+"/articles/",{waitUntil:"load"});
       const cards = await archive.locator("article.post").evaluateAll(els=>els.map(card=>{
-        const link=card.querySelector("h2 a"), description=card.querySelector("p");
+        const link=card.querySelector("h2 a");
         return {
-          path:link.getAttribute("href"), title:link.textContent, description:description.textContent,
+          path:link.getAttribute("href"), title:link.textContent, description:card.dataset.description,
           titleAmounts:Array.from(link.querySelectorAll(".case-title-amount"),el=>el.textContent),
-          descriptionAmounts:Array.from(description.querySelectorAll(".case-title-amount"),el=>el.textContent)
+          visibleSummary:card.querySelector("p")!==null,
+          thumbnail:!!card.querySelector(".post-thumbnail"), category:!!card.querySelector(".category")
         };
       }));
       assert(cards.length>=34,"All case cards must stay in the archive");
@@ -546,10 +550,9 @@ const server = createServer(async (req, res) => {
         assert(card,"Missing case card: "+expected.path);
         assert.equal(card.title,expected.title,"Archive title text changed: "+expected.path);
         assert.deepEqual(card.titleAmounts,[...card.title.matchAll(archiveAmountPattern)].map(m=>m[0]),"Archive title amount not fully wrapped: "+expected.path);
-        if (expected.description && expected.description.length<=160) assert.equal(card.description,expected.description,"Archive summary text changed: "+expected.path);
-        if(javaScriptEnabled || /horse-riding|construction-falling-object-transverse|bath-stair|bus-disembark|dog-avoidance|highway-collision/.test(expected.path)){
-          assert.deepEqual(card.descriptionAmounts,[...card.description.matchAll(archiveAmountPattern)].map(m=>m[0]),"Archive summary amount not fully wrapped: "+expected.path);
-        }
+        assert(!card.visibleSummary,"Case card must not display a summary: "+expected.path);
+        assert(card.thumbnail && card.category,"Case card must retain its thumbnail and category: "+expected.path);
+        if (expected.description && expected.description.length<=160) assert.equal(card.description,expected.description,"Archive search description text changed: "+expected.path);
       }
       for (const screenWidth of [320,360,375,390,414,430,768,1440]) {
         await archive.setViewportSize({width:screenWidth,height:850});
@@ -562,7 +565,13 @@ const server = createServer(async (req, res) => {
         assert.deepEqual(broken,[],"Archive currency wraps or overflows at "+screenWidth+"px (JavaScript "+javaScriptEnabled+")");
         assert(await archive.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),"Archive page overflows at "+screenWidth+"px");
       }
-      console.log("PASS "+cards.length+" archive cards at 320/360/375/390/414/430/768/1440px; title and summary money intact (JavaScript "+javaScriptEnabled+")");
+      if (javaScriptEnabled) {
+        await archive.getByRole("searchbox").fill("31,544,000원");
+        assert(await archive.locator("article.post:visible h2 a[href*='horse-riding-fall-tibial-fracture']").isVisible(),"Case summary-only search terms must still find the correct case");
+        await archive.getByRole("searchbox").fill("");
+        assert.equal(await archive.locator("article.post:visible").count(),cards.length);
+      }
+      console.log("PASS "+cards.length+" compact archive cards at 320/360/375/390/414/430/768/1440px; no summaries, title money intact, guide summaries and search preserved (JavaScript "+javaScriptEnabled+")");
       await archive.close();
     }
 

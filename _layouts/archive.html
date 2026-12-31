@@ -71,13 +71,13 @@
       <p id="article-count" class="results" role="status" aria-live="polite" data-noun="{{ archive_noun | escape }}" hidden></p>
       <div class="archive-list">
         {% for post in published_posts %}
-        <article class="post" data-category="{{ post.category | escape }}" data-tags="{{ post.tags | join: ' ' | escape }}">
+        {% assign card_description = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
+        <article class="post" data-category="{{ post.category | escape }}" data-tags="{{ post.tags | join: ' ' | escape }}"{% unless is_note_archive %} data-description="{{ card_description | escape }}"{% endunless %}>
           {% if post.thumbnail and is_note_archive == false %}<a href="{{ post.url | relative_url }}" aria-label="{{ post.title | escape }}"><img class="post-thumbnail" src="{{ post.thumbnail | relative_url | escape }}" alt="{{ post.thumbnail_alt | default: post.title | escape }}" loading="lazy" decoding="async"></a>{% endif %}
           <div>
             {% if post.category %}<span class="category">{{ post.category | escape }}</span>{% endif %}{% if post.content_type == "information" %}{% if post.category %} · {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">등록일 {{ post.date | date: "%Y.%m.%d" }}</time>{% endif %}
-            {% assign card_description = post.description | default: post.excerpt | strip_html | normalize_whitespace | truncate: 160 %}
             <h2><a href="{{ post.url | relative_url }}">{% if is_note_archive %}{{ post.title | escape }}{% else %}{% include case-title.html text=post.title exact_amount=post.final_compensation %}{% endif %}</a></h2>
-            <p>{% if is_note_archive %}{{ card_description | escape }}{% else %}{% include case-title.html text=card_description exact_amount=post.final_compensation %}{% endif %}</p>
+            {% if is_note_archive %}<p>{{ card_description | escape }}</p>{% endif %}
           </div>
         </article>
         {% endfor %}
@@ -103,12 +103,12 @@
   const count = document.getElementById("article-count");
   const empty = document.getElementById("no-results");
   const posts = [...document.querySelectorAll("article.post")];
-  // The main amount is rendered by Liquid. Also keep any other amounts in
-  // future case-card text intact, including multiple amounts in a summary.
+  // The main amount is rendered by Liquid. Also keep other monetary
+  // expressions in future case-card titles intact.
   if (!document.body.classList.contains("notes-page")) {
     const amountPattern = /(?:약\s+)?(?:\d[\d,]*억(?:\s*\d[\d,]*(?:천)?만)?|\d[\d,]*(?:천)?만|\d[\d,]*)\s*원(?:대)?/g;
     for (const card of posts) {
-      for (const el of card.querySelectorAll("h2 a, p")) {
+      for (const el of card.querySelectorAll("h2 a")) {
         const walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
         const nodes = [];
         while (walker.nextNode()) {
@@ -143,7 +143,7 @@
     const words = normalize(query.value).trim().split(/\s+/).filter(Boolean);
     let visible = 0;
     for (const post of posts) {
-      const haystack = normalize(post.textContent + " " + post.dataset.tags);
+      const haystack = normalize(post.textContent + " " + post.dataset.tags + " " + (post.dataset.description || ""));
       post.hidden = Boolean(category.value && post.dataset.category !== category.value) || !words.every(word => haystack.includes(word));
       if (!post.hidden) visible++;
     }
